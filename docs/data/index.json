@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-11-29",
+  "headline": "新規の緊急案件はなく、国内ではGMOペパボの顧客情報漏えいが注目。Drupal・Cacti・SAP等は前日までの続報待ち。全情報源の取得に成功。",
+  "critical": 0,
+  "notable": 2,
+  "other": 5
+ },
+ {
   "date": "2026-11-28",
   "headline": "未修正でPoC公開済みのCacti ゼロデイ（認証不要RCE）が唯一の緊急。GeoServerのKEV追加、SAPのGitHub侵害、Q-Dir等の公式配布物改ざん、国内ではリンベル約72万人の流出が注目。",
   "critical": 1,

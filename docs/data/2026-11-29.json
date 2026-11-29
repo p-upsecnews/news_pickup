@@ -1,0 +1,235 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T10:15:00+09:00",
+ "window_hours": 48,
+ "headline": "新規の緊急案件はなく、国内ではGMOペパボの顧客情報漏えいが注目。Drupal・Cacti・SAP等は前日までの続報待ち。全情報源の取得に成功。",
+ "items": [
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "GMOペパボ",
+   "target": "国内レンタルサーバ",
+   "title": "GMOペパボの内部システムに不正アクセス、ロリポップ！等の顧客情報が漏えい",
+   "what": "GMOペパボが、認証情報を使った内部システムへの不正アクセスにより、データ分析基盤経由で顧客情報が持ち出されたと公表した。",
+   "who": "ロリポップ！レンタルサーバーなどGMOペパボのサービス利用者。",
+   "action": "同社の案内を確認し、該当する場合はパスワード変更と不審なメール・請求への警戒を行う。",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "College Board",
+   "target": "教育",
+   "title": "米College Boardで不正なパスワード変更が発生、登録・奨学金申請システムに侵入",
+   "what": "College Boardが、利用者のパスワードが無断変更される事案を受け、アカウント登録と奨学金申請のシステムへの侵入を認めた。",
+   "who": "同団体のアカウントを持つ米国の学生・保護者。",
+   "action": "該当アカウントのパスワード変更と、使い回している他サービスのパスワード見直しを行う。",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "ヴェレダ通販",
+   "target": "国内EC",
+   "title": "化粧品通販「ヴェレダ公式オンラインショップ」に不正アクセス",
+   "what": "個人情報が流出した可能性があると公表された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193310"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "文科省 調達",
+   "target": "国内官公庁",
+   "title": "文科省の政府調達情報システムのサーバから個人情報流出の可能性",
+   "what": "サーバが侵害され、関係者の個人情報が外部に流出した可能性があると文部科学省が明らかにした。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193439"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "Cacti続報",
+   "target": "監視ツール",
+   "title": "Cacti未修正ゼロデイのPoC公開が続く（認証不要RCE）",
+   "what": "公式修正が未公開のまま、複数媒体が4回のHTTPリクエストでのRCEを報じている。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "PoC公開"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Vinci RAT",
+   "target": "Windows",
+   "title": "Microsoft Store配布アプリ経由でVinci RATが配布",
+   "what": "正規ストア上のアプリがリモート操作可能なマルウェアを配布していたと報じられた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "other",
+   "keyword": "Server 2025",
+   "target": "Windowsサーバ",
+   "title": "Windows Server 2025のクラッシュ修正で緊急ホットパッチ",
+   "what": "Microsoftが臨時の更新でWindows Server 2025のクラッシュを修正した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/"
+    }
+   ]
+  }
+ ],
+ "source_status": [
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "name": "NVD",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 13
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "ITmedia",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "AWS Health",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Cloudflare Status",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "GitHub Status",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "EPSS",
+   "ok": true,
+   "count": 11
+  }
+ ],
+ "stats": {
+  "items": 48,
+  "clusters": 43
+ }
+}
