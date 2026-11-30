@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "新規の緊急案件はなし。国内ではニューバランスジャパンの約374万件の流出が最大の話題で、DrupalとGeoServerの悪用に米当局が注意喚起。全情報源の取得に成功。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "New Balance JP",
+      "target": "EC・小売",
+      "title": "ニューバランスジャパンで委託先経由の漏洩、最大374万件の顧客情報が流出",
+      "what": "ニューバランスジャパンが第三者（委託先）のデータ漏洩により、オンラインストアの顧客情報約374万件が流出したと公表した。",
+      "who": "同社オンラインストアの利用者（国内の大規模な流出）。",
+      "action": "該当者は同社の案内を確認し、同じパスワードを使い回しているサービスは変更する。不審なメール・SMSに注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Drupal/GeoServer",
+      "target": "CMS・GIS",
+      "title": "米当局がDrupalとGeoServerの脆弱性悪用に注意喚起",
+      "what": "DrupalとGeoServerの脆弱性が実際の攻撃に悪用されているとして、米当局が注意喚起を出した。",
+      "who": "Drupal、GeoServerを運用している組織（外部公開しているサーバ）。",
+      "action": "両製品を最新の修正版へ更新し、公開環境のアクセスログに不審な形跡がないか確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193502"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "pCloud Pass",
+      "target": "パスワード管理",
+      "title": "パスワード管理のpCloud Passが攻撃を受け、メールアドレス露出と不審ログイン試行",
+      "what": "pCloud Passが攻撃を受けたことを認め、利用者の知らない端末がアカウントに接続される事象やメールアドレスの露出があった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "米空軍Cloud",
+      "target": "政府クラウド",
+      "title": "米空軍のクラウド基盤に侵入、重要部分は影響なしと説明",
+      "what": "米空軍のクラウド基盤に攻撃者が侵入したが、重要な部分は影響を受けていないとされ、国家安全保障会議などが調査している。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Siemens 11月",
+      "target": "産業制御",
+      "title": "Siemens製品の2026年11月分アドバイザリが公開（JVN）",
+      "what": "Siemensが各製品向けの月例セキュリティアドバイザリを公表し、JVNが日本語で案内している。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU98354779/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "ルータ脆弱性",
+      "target": "家庭用ルータ",
+      "title": "Tenda・D-Link・TRENDnet製ルータにOSコマンドインジェクション等、PoC公開",
+      "what": "Tenda AC10U、D-Link R15、TRENDnet TEW-751DRなどでCVSS 9.3の脆弱性が公開され、攻撃コードも出回っている。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2026-138165",
+        "CVE-2026-138090",
+        "CVE-2026-138005"
+      ],
+      "tags": [
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 23
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "stats": {
+    "items": 34,
+    "clusters": 34
+  }
+}
