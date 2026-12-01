@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T10:05:00+09:00",
+ "window_hours": 48,
+ "headline": "WordPressのWP Rocket悪用とCactiへの攻撃試行観測が緊急。KEVにRejetto HFS・TYPO3が追加され、easyDNS侵害やReact2Keysによる認証情報窃取にも注意。全情報源の取得に成功。",
+ "items": [
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "WP Rocket",
+   "target": "WordPress",
+   "title": "WordPressの人気キャッシュ系プラグインWP Rocketの重大な脆弱性が悪用され、サイト侵害が発生",
+   "what": "WP RocketにPHPコードを実行できる深刻な脆弱性があり、すでに攻撃者による悪用でサイトが乗っ取られている。",
+   "who": "WP Rocketを導入しているWordPressサイト（自社・客先の運用サイト含む）。",
+   "action": "WP Rocketを修正版へ更新し、更新できない場合は一時的に無効化する。改ざんや不審な管理者・ファイルがないかも確認する。",
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "tags": [
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "4HTTP2SHELL",
+   "target": "監視ツール",
+   "title": "Cactiの「4HTTP2SHELL」脆弱性で攻撃の試行を観測、認証不要でコマンド実行の恐れ",
+   "what": "Cactiに存在するSQLインジェクションが原因で、認証なしにサーバ上でコマンドを実行される可能性があり、実際に攻撃の試みが確認された。",
+   "who": "ネットワーク監視にCactiを使っている組織。特に外部から到達できるCactiサーバ。",
+   "action": "修正版の公開状況を確認して更新する。未対応ならCactiの公開を止めるかアクセス元を制限し、ログに不審な通信がないか調べる。",
+   "cves": [],
+   "tags": [
+    "悪用確認済み",
+    "PoC公開"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193556"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Rejetto/TYPO3",
+   "target": "CMS・共有",
+   "title": "米当局がRejetto HFSとTYPO3 CMSの脆弱性悪用を警告、KEVに追加",
+   "what": "Rejetto HFSとTYPO3 CMSの脆弱性が攻撃に使われているとして、米CISAが悪用確認済み脆弱性として登録した。",
+   "who": "Rejetto HFSやTYPO3 CMSを運用している組織。HFSは認証の偽造につながる。",
+   "action": "該当製品の利用有無を確認し、最新版へ更新する。HFSは外部公開を避ける。",
+   "cves": [
+    "CVE-2026-61500",
+    "CVE-2026-125160"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193550"
+    },
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "React2Keys",
+   "target": "開発・クラウド",
+   "title": "AI活用の認証情報窃取キャンペーン「React2Keys」、400組織から5万件超の認証情報",
+   "what": "AIで自動化された攻撃が約1.9万台のホストから5万件超の認証情報を盗んだと報じられた。",
+   "who": "公開されたReact系アプリなどを運用し、環境変数やAPIキーを置いている組織。",
+   "action": "公開サーバの秘密情報（APIキー・トークン）を棚卸しし、漏れた可能性があれば再発行する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "easyDNS",
+   "target": "ドメイン・DNS",
+   "title": "ドメイン事業者easyDNSで侵害、顧客のAWSキーやメールのパスワードハッシュが流出",
+   "what": "easyDNS自身のAWSアカウントへ不正ログインがあり、顧客が登録していたAWSキーや連絡先情報などが盗まれた。",
+   "who": "easyDNSを利用している組織。特にAWS連携のキーを登録していた場合。",
+   "action": "登録済みのAWSキーを無効化して再発行し、利用履歴に不審な操作がないか確認する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Erlang/OTP",
+   "target": "Erlang環境",
+   "title": "Erlang/OTPのTLSクライアントに重大な欠陥、サーバへのなりすましや通信傍受の恐れ",
+   "what": "Erlang/OTPのTLS実装の欠陥により、攻撃者が正規サーバになりすまして暗号化通信を傍受できる可能性がある。",
+   "who": "Erlang/OTPのTLSクライアントを使うアプリや関連製品。",
+   "action": "修正版のOTPへ更新し、自社製品への組み込み有無を確認する。",
+   "cves": [
+    "CVE-2026-124286"
+   ],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "RealVNC",
+   "target": "リモート接続",
+   "title": "RealVNCに深刻なリモートコード実行の脆弱性、アップデートで修正",
+   "what": "RealVNCに深刻なRCEの脆弱性が見つかり、修正版が公開された。",
+   "who": "RealVNCを利用しているPC・サーバ。",
+   "action": "最新版へ更新し、VNCポートを外部へ公開していないか確認する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193514"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "RabbitMQ",
+   "target": "メッセージ基盤",
+   "title": "RabbitMQのOAuth2連携に重大な欠陥、認証なしで管理者権限を得られる恐れ",
+   "what": "OAuth2認証の欠陥により、資格情報なしで管理者権限を取得される可能性がある。",
+   "who": "OAuth2認証を有効にしたRabbitMQ。",
+   "action": "修正版へ更新し、管理画面を外部から到達できないようにする。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "内閣府 MS365",
+   "target": "政府・自治体",
+   "title": "内閣府の沖縄総合事務局でMS 365アカウント15件に不正アクセス",
+   "what": "メールアカウントが不正アクセスを受け、個人情報を含むメールの一部が流出した可能性がある。",
+   "who": "内閣府沖縄総合事務局と、やり取りのあった関係者。",
+   "action": "同種の被害防止のため、Microsoft 365の多要素認証と不審サインインの監視を点検する。",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193490"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "RubyGems",
+   "target": "パッケージ基盤",
+   "title": "RubyGemsに、gem公開者がレジストリ上でコードを実行できる重大な欠陥（修正済み）",
+   "what": "RubyGemsレジストリで任意のgem公開者がコードを実行できた恐れのある欠陥が報じられた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Turnitin",
+   "target": "教育",
+   "title": "教育系プラットフォームのTurnitin、学生データの流出を確認",
+   "what": "Turnitinが、教育向けプラットフォームの侵害で学生データが露出したと認めた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "dm/Bazaarvoice",
+   "target": "小売",
+   "title": "ドイツのdmが、委託先Bazaarvoiceでの顧客データ漏えいを公表",
+   "what": "dmがレビュー管理を委託するBazaarvoiceでの侵害により、顧客情報が露出したと通知した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "サプライチェーン"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "ピックゴー",
+   "target": "物流",
+   "title": "配送マッチングサービス「ピックゴー」で顧客・ドライバーの個人情報流出の可能性",
+   "what": "荷主とドライバーのマッチングサービスで、個人情報が外部へ流出した可能性が判明した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193492"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "六花亭",
+   "target": "通販",
+   "title": "六花亭オンラインショップへの不正アクセスで個人情報流出の恐れ",
+   "what": "通販サイトが不正アクセスを受け、個人情報が流出した可能性がある。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193155"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "大丸松坂屋",
+   "target": "通販",
+   "title": "大丸松坂屋オンラインストアで、アドレス帳の個人情報が流出",
+   "what": "顧客のアドレス帳に登録された個人情報が流出したと公表された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193488"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "other",
+   "keyword": "Android銀行詐欺",
+   "target": "モバイル",
+   "title": "182の銀行を狙うAndroidマルウェア、AIで資産の多い被害者を選別",
+   "what": "銀行アプリを狙うAndroidマルウェアが、AIで資産の多い被害者を選んでいると報じられた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "other",
+   "keyword": "Weight2Shell",
+   "target": "AIモデル",
+   "title": "特定のハードウェアで作動するAIバックドアを隠す攻撃手法「Weight2Shell」",
+   "what": "AIモデルの重みに、特定のハードウェア上でのみ作動するバックドアを仕込む手法が報告された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    }
+   ]
+  }
+ ],
+ "source_status": [
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "NVD",
+   "ok": true,
+   "count": 16
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 11
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 12
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "ITmedia",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "AWS Health",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Cloudflare Status",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "GitHub Status",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "EPSS",
+   "ok": true,
+   "count": 13
+  }
+ ],
+ "stats": {
+  "items": 61,
+  "clusters": 56
+ }
+}

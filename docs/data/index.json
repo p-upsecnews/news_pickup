@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-01",
+  "headline": "WordPressのWP Rocket悪用とCactiへの攻撃試行観測が緊急。KEVにRejetto HFS・TYPO3が追加され、easyDNS侵害やReact2Keysによる認証情報窃取にも注意。全情報源の取得に成功。",
+  "critical": 2,
+  "notable": 7,
+  "other": 8
+ },
+ {
   "date": "2026-11-30",
   "headline": "新規の緊急案件はなし。国内ではニューバランスジャパンの約374万件の流出が最大の話題で、DrupalとGeoServerの悪用に米当局が注意喚起。全情報源の取得に成功。",
   "critical": 0,
