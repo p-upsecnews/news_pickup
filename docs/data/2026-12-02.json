@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T10:05:00+09:00",
+ "window_hours": 48,
+ "headline": "国内で広く使われるMovable Typeに悪用ありの深刻な脆弱性が出ており、今日の最優先。国内電力大手JERAの侵害やStruts 2・OpenSSLの更新も把握しておきたい。全情報源の取得に成功。",
+ "items": [
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "Movable Type",
+   "target": "CMS",
+   "title": "国内で広く使われるMovable Typeに深刻なOSコマンド実行の脆弱性、すでに攻撃も確認",
+   "what": "Movable Typeに、OSコマンドインジェクションの脆弱性（CVSS 9.3）が見つかり、悪用の試みが確認されている。JPCERT/CCとIPAも注意喚起を出した。",
+   "who": "Movable Typeで自社サイトや客先サイトを運用しているすべての環境。",
+   "action": "ベンダー公表の修正版へ早急に更新する。すぐに更新できない場合は管理画面へのアクセスを制限し、改ざんや不審なファイルがないか確認する。",
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "tags": [
+    "悪用確認済み",
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193580"
+    },
+    {
+     "name": "JPCERT/CC",
+     "url": "https://www.jpcert.or.jp/at/2026/at260036.html"
+    },
+    {
+     "name": "IPA",
+     "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "JERA",
+   "target": "国内電力",
+   "title": "国内最大の発電会社JERAが不正アクセスを受け、データが外部へ持ち出された",
+   "what": "JERAがハッカーの侵入を受けてデータを持ち出されたと報じられた。発電などの運用への影響はないとされる。",
+   "who": "JERAおよび取引先・関係者の情報。",
+   "action": "取引先は同社の発表を確認し、自社情報が含まれていないか照会する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Struts 2",
+   "target": "Javaフレーム",
+   "title": "Apache Struts 2に9件の脆弱性、修正版が公開",
+   "what": "Apache Struts 2で複数の脆弱性が公表され、修正版がリリースされた。",
+   "who": "Struts 2を使うJava Webアプリケーション（業務システム、受託開発の資産を含む）。",
+   "action": "利用バージョンを棚卸しし、修正版へ更新する。",
+   "cves": [],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "JVN",
+     "url": "https://jvn.jp/vu/JVNVU91472227/"
+    },
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193563"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "OpenSSL 12月",
+   "target": "暗号ライブラリ",
+   "title": "OpenSSLが2026年12月1日付のセキュリティアドバイザリを公開",
+   "what": "OpenSSL Projectが脆弱性修正を含むアドバイザリを公開した。",
+   "who": "OpenSSLを組み込む製品・サーバ全般。",
+   "action": "アドバイザリで影響バージョンを確認し、該当すればOSやパッケージの更新を適用する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "JVN",
+     "url": "https://jvn.jp/vu/JVNVU93781704/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "UEFI Secure Boot",
+   "target": "ファームウェア",
+   "title": "AIが発見した18年来のUEFI欠陥、Secure Bootを回避される恐れ（CVSS 9.5）",
+   "what": "GoogleとAnthropicのAIが、UEFIにSecure Bootを回避できる古い欠陥を見つけた。",
+   "who": "該当UEFIファームウェアを搭載するPC・サーバ。",
+   "action": "メーカーのファームウェア更新情報を確認し、公開され次第適用する。",
+   "cves": [
+    "CVE-2026-97631"
+   ],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Docker Sandboxes",
+   "target": "開発基盤",
+   "title": "Docker Sandboxesの欠陥で、悪意あるAIエージェント更新から開発者のAPIキーが漏れる恐れ",
+   "what": "Docker Sandboxesに、悪意あるエージェントキットの更新を通じてAPIキーを盗まれる欠陥が見つかった。",
+   "who": "Docker SandboxesでAIエージェントを動かしている開発者・開発チーム。",
+   "action": "修正版へ更新し、信頼できない更新元を使わない。心当たりがあればAPIキーを再発行する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "OpenShift",
+   "target": "コンテナ基盤",
+   "title": "Red Hat OpenShiftにクラスタ管理権限を奪われる脆弱性",
+   "what": "Red Hat OpenShiftで、クラスタの管理権限を奪取されうる脆弱性が公表された。",
+   "who": "OpenShiftでクラスタを運用している組織。",
+   "action": "Red Hatの案内に従い修正版へ更新する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193616"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "カナダ輸出許可",
+   "target": "政府",
+   "title": "カナダ政府の軍用品輸出許可システムが、AIを使ったとみられる攻撃で侵害された",
+   "what": "カナダ政府が、AI支援が疑われる攻撃で輸出許可システムが侵害されたと発表し、一部サービスが停止する可能性があると警告した。",
+   "who": "同システムの利用者（輸出事業者など）。",
+   "action": "取引のある組織は、同国政府からの案内を確認し、不審な連絡に注意する。",
+   "cves": [],
+   "tags": [
+    "サービス停止"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "outage",
+   "keyword": "カゴヤ DC障害",
+   "target": "国内VPS",
+   "title": "カゴヤ・ジャパンのデータセンターで電源設備に障害",
+   "what": "カゴヤ・ジャパンのデータセンターで電源設備の障害が起き、サービスに影響が出た。",
+   "who": "カゴヤのサーバ・VPSを利用する事業者。",
+   "action": "利用中のサービスの稼働状況と、同社の障害情報を確認する。",
+   "cves": [],
+   "tags": [
+    "サービス停止",
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "Joomla",
+   "target": "CMS",
+   "title": "Joomlaに新たな脆弱性、前回から1週間で再度更新",
+   "what": "Joomlaに脆弱性が公表され、1週間で再び更新版が出た。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193621"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "USB2Shell",
+   "target": "Linuxカーネル",
+   "title": "Linuxカーネルの欠陥「USB2Shell」、悪意あるUSB機器でroot取得の恐れ",
+   "what": "細工したUSB機器を接続するだけでログインなしにroot権限を得られる欠陥が報じられた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "WhatsApp iOS",
+   "target": "スマホ",
+   "title": "WhatsAppがiPhoneユーザーにiOS更新を強制へ、Web経由のマルウェア攻撃拡大で",
+   "what": "Web経由のマルウェア攻撃が広がり、WhatsAppがiOSの更新を必須にすると報じられた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "pCloud",
+   "target": "パスワード管理",
+   "title": "pCloudで攻撃者が暗号化済みパスワード管理データにアクセス",
+   "what": "pCloudが、攻撃者に暗号化されたパスワード管理データへアクセスされたと説明した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "ミツカン",
+   "target": "国内サイト",
+   "title": "ミツカンのコミュニティサイトで登録情報の改ざんと情報流出",
+   "what": "ミツカンのコミュニティサイトで、登録情報の改ざんや情報流出が起きた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193576"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "NHK文化センター",
+   "target": "国内教育",
+   "title": "NHK文化センターで、サイバー攻撃により受講者の個人情報が流出",
+   "what": "サイバー攻撃を受け、受講者の個人情報が流出した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193565"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "ThreatBook",
+   "target": "AI攻撃ツール",
+   "title": "攻撃自動化に悪用されたCyberStrikeAIのオープンソース版をThreatBookが公開停止",
+   "what": "ハッカーが攻撃自動化に使ったため、ThreatBookが同ツールのオープンソース版を停止した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "other",
+   "keyword": "RSA-2048 噂",
+   "target": "暗号",
+   "title": "「AIがRSA-2048を破った」との噂と、AnthropicによるPQC攻撃の開示",
+   "what": "AIがRSA-2048を破ったという噂が広まり、実際はPQC（ML-KEM等）への理論的な攻撃で実用には遠いと整理されている。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
+    }
+   ]
+  }
+ ],
+ "source_status": [
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "NVD",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 18
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "count": 22
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "name": "ITmedia",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "AWS Health",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Cloudflare Status",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "GitHub Status",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "name": "EPSS",
+   "ok": true,
+   "count": 13
+  }
+ ],
+ "stats": {
+  "items": 89,
+  "clusters": 76
+ }
+}

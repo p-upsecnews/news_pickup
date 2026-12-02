@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-02",
+  "headline": "国内で広く使われるMovable Typeに悪用ありの深刻な脆弱性が出ており、今日の最優先。国内電力大手JERAの侵害やStruts 2・OpenSSLの更新も把握しておきたい。全情報源の取得に成功。",
+  "critical": 1,
+  "notable": 8,
+  "other": 8
+ },
+ {
   "date": "2026-12-01",
   "headline": "WordPressのWP Rocket悪用とCactiへの攻撃試行観測が緊急。KEVにRejetto HFS・TYPO3が追加され、easyDNS侵害やReact2Keysによる認証情報窃取にも注意。全情報源の取得に成功。",
   "critical": 2,
