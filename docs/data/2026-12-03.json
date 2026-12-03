@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:15:00+09:00",
+  "window_hours": 48,
+  "headline": "新規の緊急案件はなく、🔴は0件。HPE COPの固定認証情報、Chrome 158の229件修正、Synology DSM（CVSS 9.8）、109シネマズの不正アクセスなどが注目。Movable TypeやWP Rocketなど前日までの案件は続報なし。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Rejetto HFS",
+      "target": "ファイル共有",
+      "title": "Rejetto HFSの悪用が拡大、Check Point製サーバも標的に",
+      "what": "KEV掲載済みのRejetto HFSの脆弱性が悪用され、Check Pointサーバへの攻撃にも使われていると報じられた。",
+      "who": "Rejetto HFSを公開しているサーバと、Check Point製品の利用者。",
+      "action": "HFSを最新版へ更新するか外部公開を止め、Check Point側のログも確認する。",
+      "cves": [
+        "CVE-2026-61500"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "HPE COP",
+      "target": "ネットワーク管理",
+      "title": "HPE Networking COPにCVSS10.0の認証情報ハードコード等、計21件を修正",
+      "what": "HPEのオンプレ管理基盤COPで、最大深刻度の固定認証情報の欠陥2件を含む21件の脆弱性が修正された。",
+      "who": "HPE Networking Central On-Premises（COP）を運用する組織。",
+      "action": "修正版へ更新し、管理画面を外部に公開していないか確認する。",
+      "cves": [
+        "CVE-2026-137285"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193627"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Chrome 158",
+      "target": "PCブラウザ",
+      "title": "Chrome 158が229件の脆弱性を修正、うち21件が重大",
+      "what": "GoogleがChrome 158で229件の脆弱性を修正し、重大評価のものが21件含まれる。",
+      "who": "Windows・Mac・LinuxのChromeおよびChromium系ブラウザの利用者。",
+      "action": "ブラウザを最新版へ更新し、再起動を済ませる。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193637"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Synology DSM",
+      "target": "NAS",
+      "title": "Synology DSMのOAuth APIに認証不要でCVSS9.8の脆弱性",
+      "what": "SynologyのDSMとBeeStation OSで、遠隔の攻撃者が任意ファイルの読み書きやDoSを行える欠陥が公表されている。",
+      "who": "DSM・BeeStation OSを使うNAS利用者（外部公開している場合は特に）。",
+      "action": "アドバイザリSynology-SA-26:21に従って更新し、不要な外部公開を止める。",
+      "cves": [
+        "CVE-2026-120382"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/114313"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "109シネマズ",
+      "target": "映画館",
+      "title": "109シネマズに不正アクセス、約9万件の個人情報漏えいの恐れ",
+      "what": "109シネマズのオンラインチケット販売が1日夕から停止し、約9万件の個人情報が漏れた可能性がある。",
+      "who": "同サービスの会員・購入者。",
+      "action": "会員は不審なメールやパスワードの使い回しに注意し、公式発表を確認する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "漢検",
+      "target": "検定サービス",
+      "title": "漢検のウェブサービスにサイバー攻撃、複数サービスを停止",
+      "what": "日本漢字能力検定協会がサイバー攻撃を受け、複数のウェブサービスを止めている。",
+      "who": "漢検のウェブサービス利用者・受検者。",
+      "action": "利用者は公式の案内を確認し、不審な連絡に注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193641"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Osaic Wealth",
+      "target": "金融",
+      "title": "米Osaic Wealthで330万人分の個人情報が流出",
+      "what": "米国の証券・資産運用会社Osaic Wealthで、氏名・社会保障番号・口座番号などが侵害され約330万人に影響した。",
+      "who": "同社の顧客（米国）。",
+      "action": "日本の客先に直接の影響は薄いが、金融関連の取引先がある場合は状況を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Foxconn",
+      "target": "製造",
+      "title": "Foxconnが侵害を認める、攻撃者は55GB窃取を主張し身代金要求",
+      "what": "WhiteArmorを名乗る攻撃者が55GBの窃取を主張し約1500万ドルを要求、Foxconnが侵害を認めた。",
+      "who": "Foxconnおよびその取引先（サプライチェーン関係者）。",
+      "action": "取引がある場合は同社からの連絡を確認し、共有データの範囲を把握する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "NEXCOL",
+      "target": "政府システム",
+      "title": "カナダ輸出許可システム侵害、約12.5万件の文書が流出と確認",
+      "what": "カナダ政府が、AIを使った攻撃でNEXCOLから約12.5万件の文書が盗まれたと認めた。",
+      "who": "カナダ政府のシステム利用者と関連事業者。",
+      "action": "直接対応は不要。AI支援型攻撃の動向として把握する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "AI攻撃",
+      "target": "ISP",
+      "title": "AI診断ツールCyberStrikeAIでISPのLinuxサーバが侵害",
+      "what": "ペネトレーションテスト用AIツールが悪用され、ISPのLinuxサーバから顧客データが盗まれた。Microsoftも同様のAI支援侵入を解説。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "CISA AI警告",
+      "target": "AI攻撃",
+      "title": "CISAがAIエージェント攻撃の高速化・大規模化に注意喚起",
+      "what": "攻撃手法自体は従来と大差ないが、AIで速度と規模が大きく増しているとCISAが警告した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193679"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Django4Shell",
+      "target": "Python環境",
+      "title": "GeoDjangoのフォーム検証経由でRCEとなるDjango4Shell",
+      "what": "Djangoのバリデーション処理を悪用してリモートコード実行に至る脆弱性が報告された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Android 12月",
+      "target": "スマホ",
+      "title": "Android 12月パッチで映像デコーダ等のRCE脆弱性を修正",
+      "what": "Googleが認証不要でRCEとなりうる映像デコーダとIMSの欠陥を修正した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Exim",
+      "target": "メールサーバ",
+      "title": "Eximの脆弱性、修正不十分で再アップデート",
+      "what": "先の修正が不十分だったため、Eximが再度アップデートを公開した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193658"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "TZRat",
+      "target": "Android",
+      "title": "Android RAT「TZRat」が端末画面を盗み見",
+      "what": "新種のAndroid向けRATが、端末画面をリアルタイムで配信できると報告された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "偽チート",
+      "target": "GitHub",
+      "title": "Hugging FaceとGitHubに偽ゲームチートのマルウェア誘導5000件超",
+      "what": "攻撃者が多数の偽チート配布ページを設置し、マルウェアへ誘導している。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "偽MSストア",
+      "target": "Windows",
+      "title": "Microsoft Storeに偽の2FA・AIアプリ、バックドア入り",
+      "what": "2FAツールや画像拡大アプリを装ったアプリにバックドアが仕込まれていた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Proliance他",
+      "target": "医療・保険",
+      "title": "Proliance SurgeonsとOmni Insuranceで各100万人超の情報漏えい",
+      "what": "米国の医療機関と保険会社でそれぞれ100万人超が影響を受けた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "メディカルノート",
+      "target": "医療情報",
+      "title": "メディカルノートへの不正アクセス",
+      "what": "医療情報サイトのメディカルノートで不正アクセスが発生した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "三井SPアプリ",
+      "target": "小売",
+      "title": "三井ショッピングパークアプリで会員情報が流出",
+      "what": "会員向けアプリで会員情報が外部に漏れた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193159"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "MBS",
+      "target": "放送",
+      "title": "MBSの映像素材受渡システムが侵害、個人情報流出の恐れ",
+      "what": "毎日放送の映像素材受渡システムが侵害を受けた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193632"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Perplexity攻撃",
+      "target": "AI",
+      "title": "自律型AI攻撃がPerplexityのクラウド認証情報を狙う",
+      "what": "自律型AIによる攻撃が、Perplexityのクラウド認証情報の窃取を試みた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "stats": {
+    "items": 92,
+    "clusters": 81
+  }
+}

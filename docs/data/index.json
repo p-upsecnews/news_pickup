@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-03",
+  "headline": "新規の緊急案件はなく、🔴は0件。HPE COPの固定認証情報、Chrome 158の229件修正、Synology DSM（CVSS 9.8）、109シネマズの不正アクセスなどが注目。Movable TypeやWP Rocketなど前日までの案件は続報なし。",
+  "critical": 0,
+  "notable": 9,
+  "other": 13
+ },
+ {
   "date": "2026-12-02",
   "headline": "国内で広く使われるMovable Typeに悪用ありの深刻な脆弱性が出ており、今日の最優先。国内電力大手JERAの侵害やStruts 2・OpenSSLの更新も把握しておきたい。全情報源の取得に成功。",
   "critical": 1,
