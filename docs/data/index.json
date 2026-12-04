@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-04",
+  "headline": "Acronis Backupの悪用確認（KEV）とvBulletinのPoC公開RCEが🔴。TeamCityやLinuxのIPv6ファイアウォール回避、109シネマズの漏えいも把握しておきたい。全情報源の取得に成功。",
+  "critical": 2,
+  "notable": 6,
+  "other": 7
+ },
+ {
   "date": "2026-12-03",
   "headline": "新規の緊急案件はなく、🔴は0件。HPE COPの固定認証情報、Chrome 158の229件修正、Synology DSM（CVSS 9.8）、109シネマズの不正アクセスなどが注目。Movable TypeやWP Rocketなど前日までの案件は続報なし。",
   "critical": 0,

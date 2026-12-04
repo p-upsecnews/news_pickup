@@ -1,0 +1,419 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T10:10:00+09:00",
+ "window_hours": 48,
+ "headline": "Acronis Backupの悪用確認（KEV）とvBulletinのPoC公開RCEが🔴。TeamCityやLinuxのIPv6ファイアウォール回避、109シネマズの漏えいも把握しておきたい。全情報源の取得に成功。",
+ "items": [
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "Acronis Backup",
+   "target": "ホスティング",
+   "title": "Acronis Backupのプラグインに認可不備、標的型攻撃で悪用を確認（KEV掲載）",
+   "what": "cPanel/WHMおよびPlesk向けのAcronis Backup拡張に認可の不備があり、すでに標的型攻撃で悪用されCISAのKEVにも追加された。",
+   "who": "cPanel/WHMやPleskのホスティング環境でAcronis Backup拡張を使っている事業者・サーバ。",
+   "action": "ベンダーの修正版へ更新し、更新できない間は拡張の無効化や管理画面の公開制限を検討する。",
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193746"
+    },
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "vBulletin",
+   "target": "掲示板",
+   "title": "vBulletinに認証不要のRCE（CVSS 9.3）、PoCが公開済み",
+   "what": "vBulletinのBBCode添付処理にPHPオブジェクト注入の欠陥があり、アカウントなしでOSコマンドを実行できるPoCが公開された。",
+   "who": "vBulletin 6.2.2/6.2.3/6.2.4 の修正パッチ未適用のフォーラム運営者。",
+   "action": "各版のPatch Level 1を直ちに適用し、公開中のフォーラムは侵害の痕跡を確認する。",
+   "cves": [
+    "CVE-2026-137330"
+   ],
+   "tags": [
+    "PoC公開"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    },
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "TeamCity",
+   "target": "開発基盤",
+   "title": "JetBrains TeamCityに深刻な脆弱性、認証回避やビルド成果物の改ざんのおそれ",
+   "what": "オンプレミス版TeamCityに認証を回避できる深刻な欠陥が見つかり、機密情報の漏洩や成果物の改ざんにつながる。",
+   "who": "オンプレミス版TeamCityを運用しているCI/CD管理者。",
+   "action": "修正版へ更新し、更新まではサーバの外部公開を絞る。",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193718"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Linux Netfilter",
+   "target": "Linux",
+   "title": "21年前から存在するLinuxカーネルの欠陥、細工したIPv6パケットでFW回避",
+   "what": "Netfilterの接続追跡の欠陥により、リモートから細工したIPv6通信でステートフルなファイアウォール規則をすり抜けられる。",
+   "who": "IPv6を有効にしNetfilter（iptables/nftables）で制御しているLinuxサーバ・機器。",
+   "action": "ディストリビューションの修正カーネルを適用し、IPv6が不要な環境では無効化を検討する。",
+   "cves": [
+    "CVE-2026-139281"
+   ],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Django4Shell",
+   "target": "Python環境",
+   "title": "Django4Shell：GeoDjangoのフォーム検証経由でRCE、PoCも公開",
+   "what": "Djangoが7件の脆弱性を修正し、うち1件（通称Django4Shell）はGeoDjangoのフォーム検証経由でコード実行に至り、PoCが公開されている。",
+   "who": "GeoDjangoを使うDjangoアプリ（6.1/6.0/5.2系）。",
+   "action": "6.1.4・6.0.11・5.2.20 以降に更新する。",
+   "cves": [
+    "CVE-2026-124827"
+   ],
+   "tags": [
+    "PoC公開"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193690"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "CODESYS",
+   "target": "産業制御",
+   "title": "CODESYS Controlに認証不要で制御を奪える深刻な欠陥",
+   "what": "多くのPLCに組み込まれるCODESYS Controlランタイムに、パスワードなしで制御を乗っ取れる欠陥が見つかった。",
+   "who": "CODESYS Controlを搭載するPLC・産業制御機器の利用者。",
+   "action": "各機器ベンダーの修正ファームウェアを確認し、制御系ネットワークを外部から隔離する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "Entra偽装登録",
+   "target": "M365",
+   "title": "デバイスコードフィッシングで305のEntraテナントに不正デバイス登録",
+   "what": "デバイスコード認証を悪用したフィッシングが継続中で、305組織のEntra IDに400台超の不正なWindowsデバイスが登録された。",
+   "who": "Microsoft Entra ID／Microsoft 365を利用する組織。",
+   "action": "デバイスコード認証フローを条件付きアクセスで制限し、見覚えのない登録デバイスを点検する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "109シネマズ",
+   "target": "映画館",
+   "title": "109シネマズのサイト侵害、9万件の情報漏えいの恐れでネット販売停止が続く",
+   "what": "東急レクリエーションが公式サイトの侵害を公表し、約9万件の個人情報が流出した可能性があり、チケットのオンライン販売は停止したまま。",
+   "who": "109シネマズの会員・チケット購入者。",
+   "action": "同サービスで使ったパスワードを変更し、不審なメールやカード請求に注意する。",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩",
+    "サービス停止"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193709"
+    },
+    {
+     "name": "ITmedia",
+     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Accenture",
+   "target": "IT",
+   "title": "AccentureがINCランサムの窃取主張に回答、一顧客の環境に限定と説明",
+   "what": "Accentureは35GB窃取を主張するINCに対し、被害は1顧客向けの業務環境に限られると説明した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "イラン系ICS攻撃",
+   "target": "水道・電力",
+   "title": "イラン系グループが米英の水道・エネルギー制御システムへの攻撃を拡大",
+   "what": "ネットに露出した産業制御システムを狙う持続的な攻撃キャンペーンが確認された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Neural Override",
+   "target": "Windows",
+   "title": "LLMに攻撃手順を選ばせるRAT「Neural Override」をUnit 42が解析",
+   "what": "実行する攻撃をLLMに判断させるWindows向けRATの解析結果が公表された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Rotterdam港",
+   "target": "海運",
+   "title": "ロッテルダム港湾局がサイバー攻撃で従業員情報の流出を公表",
+   "what": "港湾局が攻撃を受け、従業員の個人情報に不正アクセスがあったと発表した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "DoorDash",
+   "target": "配達",
+   "title": "DoorDashがAI自動化ツールによる攻撃で顧客情報漏えいを通知",
+   "what": "攻撃者が自動化されたAIツールで侵入し顧客情報を盗んだとして、利用者への通知が始まった。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "WatchGuard",
+   "target": "EDR",
+   "title": "WatchGuardのエンドポイント保護製品に深刻な脆弱性",
+   "what": "WatchGuardのエンドポイント保護製品に深刻な脆弱性が公表された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193697"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "GitDoor",
+   "target": "中国系APT",
+   "title": "GitHubの履歴から中国系攻撃者の2年分の指示が判明、23カ国が標的",
+   "what": "公開リポジトリでインプラントを管理していた攻撃者の活動が、GitDoor・GraphDoorとともに明らかになった。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+    }
+   ]
+  }
+ ],
+ "source_status": [
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "NVD",
+   "ok": true,
+   "count": 23
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 18
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "count": 19
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "ITmedia",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "AWS Health",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Cloudflare Status",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "GitHub Status",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "name": "EPSS",
+   "ok": true,
+   "count": 19
+  }
+ ],
+ "stats": {
+  "items": 103,
+  "clusters": 93
+ }
+}
