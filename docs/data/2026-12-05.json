@@ -1,0 +1,705 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "TeamCity・Veeam・Azure APIM・Acronisで悪用が確認され、バックアップ/CI基盤の更新確認が最優先。国内ではNTTデータ経由の金融8社停止とZOZOの追加漏えいが続報。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "TeamCity",
+      "target": "開発基盤",
+      "title": "JetBrains TeamCity の重大脆弱性、公開翌日から悪用されビルドエージェント乗っ取りも",
+      "what": "TeamCityのオンプレ版で認証回避の脆弱性が公開直後から悪用され、攻撃者がビルドエージェントになりすましてビルドを横取りしている。",
+      "who": "TeamCity On-Premises を運用している組織（ビルド成果物の改ざん・供給網汚染のおそれ）。",
+      "action": "修正版へ更新し、公開以降のビルド成果物とエージェントに不審な挙動がないか確認する。",
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "tags": [
+        "悪用確認済み",
+        "サプライチェーン"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Azure APIM",
+      "target": "クラウド",
+      "title": "Azure API Management に認証不要で悪用可能な脆弱性、CISAがKEVに追加",
+      "what": "Azure API Managementの不適切な認可により、未認証の攻撃者が細工したリクエストを送れる脆弱性が、悪用確認済みとしてKEVに載った。",
+      "who": "Azure API Management を利用する企業・システム（CVSS 9.8）。",
+      "action": "Microsoftの案内を確認して対策を適用し、APIMへの不審なアクセスログを点検する。",
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Veeam",
+      "target": "バックアップ",
+      "title": "8月修正済みのVeeam重大脆弱性2件が悪用開始、カナダ当局が警告",
+      "what": "8月に修正されたVeeamの重大な脆弱性2件が、実際の攻撃で悪用され始めたとカナダのサイバーセンターが警告した。",
+      "who": "Veeam製品を未更新のまま運用している環境（バックアップ基盤はランサム攻撃の標的になりやすい）。",
+      "action": "8月以降の修正版が適用済みか確認し、未適用なら直ちに更新する。管理画面を外部に公開しない。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み",
+        "ランサムウェア"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Acronis Backup",
+      "target": "Webホスティング",
+      "title": "Acronis Backupプラグイン（cPanel/WHM/Plesk）の脆弱性、KEV追加とホットフィックス公開",
+      "what": "ホスティング向けAcronisバックアップ拡張の認可不備が標的型攻撃で悪用され、CISAがKEVに追加、Acronisが修正を公開した。",
+      "who": "cPanel/WHM/Plesk 環境でAcronisバックアップ拡張を使うホスティング事業者・利用者。",
+      "action": "ホットフィックスを適用し、機微情報の漏えいがなかったかログを確認する。",
+      "cves": [
+        "CVE-2026-87887"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193746"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "NTTデータ金融",
+      "target": "国内金融",
+      "title": "NTTデータのローン申込システム漏えいで8金融機関のサービスが停止",
+      "what": "NTTデータは京都銀行の漏えいがあったローン申込システムについて、8金融機関で受付が止まっていると明らかにした。京都銀行では約1万人分が漏えいした。",
+      "who": "同システムを使う金融機関のローン申込者。",
+      "action": "影響を受ける金融機関の案内を確認し、不審な連絡・フィッシングに注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Woolworths",
+      "target": "小売",
+      "title": "豪Woolworthsで最大1400万人分の顧客データが漏えい",
+      "what": "オーストラリア・NZ最大手のスーパーWoolworthsが、顧客データベースに攻撃者がアクセスし最大1400万人に影響し得ると公表した。",
+      "who": "同社の顧客（主に豪州）。",
+      "action": "日本の利用者への影響は限定的。同社と取引がある場合は通知内容を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ZOZO",
+      "target": "国内EC",
+      "title": "ZOZOTOWN開発環境から取引先1506社の振込口座情報も漏えい",
+      "what": "ZOZOは開発環境DBから取引先や従業員の情報が漏えいした可能性を追加で公表した。先週の最大594万人分の注文情報流出に続く判明。",
+      "who": "取引先1506社、従業員、ZOZOTOWN顧客。",
+      "action": "ZOZOの発表を確認し、取引先は振込口座変更詐欺などに注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Acquia",
+      "target": "CMS基盤",
+      "title": "Acquiaで情報漏えい、顧客に認証情報の再発行を要請",
+      "what": "Acquiaのデータ侵害により、同社環境やパイプラインに保存された認証情報が危険にさらされ、顧客に失効と再発行が求められた。",
+      "who": "Acquia（Drupal系クラウド）を利用する企業・制作会社。",
+      "action": "保存しているAPIキー・パスワード等を失効して再発行し、不審なアクセスを確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "PingIDM",
+      "target": "認証基盤",
+      "title": "Ping Identity PingIDM の権限不備2件がKEV入り",
+      "what": "PingIDMの権限設定不備により、低権限ユーザがフィールド単位のアクセス制御を回避できる脆弱性が悪用確認済みとなった。",
+      "who": "PingIDMを使うID管理基盤の運用者（CVSS 9.3）。",
+      "action": "ベンダー情報に従い修正を適用し、権限変更の履歴を確認する。",
+      "cves": [
+        "CVE-2026-80325",
+        "CVE-2026-80326"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "OpenEMR",
+      "target": "医療システム",
+      "title": "OpenEMRの複数脆弱性、公開24時間以内に悪用され認証情報を窃取",
+      "what": "オープンソースの電子カルテOpenEMRの複数の脆弱性が、公開後24時間以内に悪用され認証情報が盗まれている。",
+      "who": "OpenEMRを運用する医療機関。",
+      "action": "最新版へ更新し、利用者の認証情報を再設定する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Zimbra",
+      "target": "メールサーバ",
+      "title": "Zimbraの未修正脆弱性、パスワード変更後もメールボックスへのアクセス維持が可能",
+      "what": "Zimbraに未修正の脆弱性があり、攻撃者がパスワードリセット後もメールボックスへのアクセスを保てると報じられた。",
+      "who": "Zimbraを運用する組織。",
+      "action": "修正版の公開を注視し、暫定策としてセッション失効と不審ログインの監視を行う。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "IBM AIX",
+      "target": "UNIX基盤",
+      "title": "IBM AIX・PowerVM VIOS にクリティカルな脆弱性2件",
+      "what": "IBMがAIXとPowerVM VIOSの深刻な脆弱性2件の修正を公開した。",
+      "who": "AIX／VIOSを運用する基幹システムの管理者。",
+      "action": "IBMの修正パッチを適用する。",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193754"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "G.SKILL",
+      "target": "PCメーカー",
+      "title": "G.SKILLの公式サイトが改ざんされ、ダウンロードにマルウェア混入",
+      "what": "PCパーツメーカーG.SKILLの公式サイトでソフトのダウンロードリンクが書き換えられ、マルウェアが配布された。",
+      "who": "同社サイトからソフトを入手した利用者。",
+      "action": "最近ダウンロードしたツールがあればスキャンし、公式の修正告知を確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "楽天証券",
+      "target": "国内金融",
+      "title": "楽天証券、漏えい原因は検証環境での設定漏れと公表",
+      "what": "ステージング環境の設定漏れで本番データが扱われていたことが原因と公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ビューカード",
+      "target": "国内金融",
+      "title": "JR東日本グループのビューカード会員サイトで個人情報流出",
+      "what": "ビューカード会員サイトで個人情報の流出が判明した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193707"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Foxconn",
+      "target": "製造業",
+      "title": "Foxconnがサーバ侵害を認める、1500万ドルの恐喝",
+      "what": "WhiteArmorを名乗るグループが採用・従業員記録を盗んだとして身代金を要求している。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "ランサムウェア",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "DoorDash",
+      "target": "フード配達",
+      "title": "DoorDashがAI悪用の攻撃で利用者情報の流出を公表",
+      "what": "自動化されたAIツールによる侵入で、氏名・連絡先・配送先が盗まれた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Perplexity攻撃",
+      "target": "AI",
+      "title": "自律型AIエージェントがPerplexityを攻撃、他2社の侵害も報じられる",
+      "what": "Perplexityは自律型AI攻撃を退けたと公表した。他の2社は侵害されたと報じられている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "109シネマズ",
+      "target": "国内映画館",
+      "title": "「109シネマズ」で個人情報流出か、チケット販売にも影響",
+      "what": "個人情報流出の可能性が公表され、チケット販売にも影響が出ている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193709"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Django4Shell",
+      "target": "Webフレームワーク",
+      "title": "Django に「Django4Shell」など7件の脆弱性、修正版公開",
+      "what": "Djangoが7件の脆弱性を修正した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193690"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "WatchGuard",
+      "target": "EDR",
+      "title": "WatchGuardのエンドポイント保護製品に深刻な脆弱性",
+      "what": "WatchGuardのエンドポイント保護製品に深刻な脆弱性が判明した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193697"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Linux Netfilter",
+      "target": "OS",
+      "title": "Linuxカーネルの21年前からの欠陥でIPv6経由のFW回避",
+      "what": "Netfilterの欠陥で細工したIPv6パケットがファイアウォールを通過し得る（既報）。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "vBulletin",
+      "target": "掲示板",
+      "title": "vBulletinの認証不要RCEにPoCが公開",
+      "what": "認証不要でOSコマンドを実行できる脆弱性のPoCが公開された（既報）。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "CODESYS",
+      "target": "産業制御",
+      "title": "CODESYS Controlの重大欠陥でPLCが認証なしに乗っ取り可能",
+      "what": "PLCのランタイムで認証不要の乗っ取りが可能な欠陥が見つかった（既報）。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "TP-Link Deco",
+      "target": "ルータ",
+      "title": "TP-Link Deco BE68にOSコマンドインジェクション",
+      "what": "JVNが国内向けにTP-Link製品の脆弱性を公表した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU93684101/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "SHIRASAGI",
+      "target": "CMS",
+      "title": "国産CMS SHIRASAGIにSSRFの脆弱性",
+      "what": "JVNが国内の自治体でも使われるCMSの脆弱性を公表した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN12986769/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Chrome P-256",
+      "target": "証明書",
+      "title": "Chrome、2027年3月にECDSA P-256のCA鍵を不信任へ",
+      "what": "暗号技術の進展を受け、P-256鍵を使うCA証明書を信頼しなくなる計画。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "GitDoor",
+      "target": "国家攻撃",
+      "title": "GitHubの履歴から中国系スパイ活動2年分の指令が判明",
+      "what": "GitDoorなどのバックドアを使う攻撃が23カ国を標的にしていた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 21
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 18
+    }
+  ],
+  "stats": {
+    "items": 93,
+    "clusters": 83
+  }
+}
