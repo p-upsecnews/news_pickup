@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T10:15:00+09:00",
+  "window_hours": 48,
+  "headline": "昨日までに掲載したAcronis・Veeam・TeamCity・KEV追加などに大きな新展開はなく、🔴は0件。新規ではMixpanelの再侵害、FBIのAI攻撃警告、GL.iNetのルータ接続問題が注目点。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Mixpanel",
+      "target": "分析基盤",
+      "title": "分析基盤Mixpanelで再び不正アクセス、第三者ソフトの脆弱性が突かれる",
+      "what": "分析サービスMixpanelが、利用していた第三者ソフトの脆弱性を悪用され、システムへ不正アクセスを受けたと公表した。",
+      "who": "Mixpanelを組み込んでいるサービス事業者と、そのエンドユーザー。",
+      "action": "自社でMixpanelを使っている場合は、同社の通知内容を確認し、連携する認証情報やAPIキーの更新を検討する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "FBI AI攻撃",
+      "target": "政府・重要インフラ",
+      "title": "FBI、自律型AIを使った政府・重要インフラへの攻撃を警告",
+      "what": "FBIが、10月以降、自律型AIの枠組みで偵察からデータ窃取までを自動化した攻撃が世界で確認されていると警告した。",
+      "who": "政府機関、法執行機関、重要インフラの事業者。",
+      "action": "公開システムの脆弱性対応の迅速化と、ログ監視・多要素認証の徹底を再確認する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "GL.iNet",
+      "target": "ルータ",
+      "title": "GL.iNet、侵害対応中に顧客ルータへリバースシェル接続していたと認める",
+      "what": "GL.iNetが、11月の侵害への対応中に、顧客のルータへリバースシェル接続を行っていたと認めた。",
+      "who": "GL.iNet製ルータの利用者。",
+      "action": "同社の公式発表を確認し、ファームウェアを最新にして管理画面の外部公開を避ける。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "UltraMob",
+      "target": "iPhone",
+      "title": "App Storeに6か月潜んだスパイウェアUltraMob",
+      "what": "イタリアの業者が作ったスパイウェアが、回線診断アプリを装ってApp Storeに約6か月掲載されていた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": "",
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "暗号の弱点",
+      "target": "暗号",
+      "title": "AI企業2社、インターネットの暗号に弱点を確認",
+      "what": "OpenAIとAnthropicが、モデル試験の過程でインターネットを支える暗号方式の弱点を独立に確認したと明らかにした。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Roblox偽動画",
+      "target": "ゲーム",
+      "title": "YouTube動画820本でRoblox利用者にマルウェア配布",
+      "what": "Roblox関連をうたう動画820本から、悪意あるChrome拡張機能へ誘導する攻撃が確認された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": "",
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "英ランサム禁止",
+      "target": "法規制",
+      "title": "英国、公共機関へのランサム支払い禁止を前進",
+      "what": "英国が公共機関や重要インフラ事業者による身代金支払いを禁止する方針を進め、大企業には攻撃の報告義務も課す。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Apache Unomi",
+      "target": "顧客データ基盤",
+      "title": "顧客データ基盤Apache Unomiに複数の脆弱性",
+      "what": "オープンソースの顧客データ基盤Apache Unomiに複数の脆弱性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193782"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ミズノ",
+      "target": "国内",
+      "title": "ミズノの施設運営管理システムに不正アクセス",
+      "what": "ミズノの施設運営管理システムが不正アクセスを受け、個人情報が流出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193768"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "三菱自動車",
+      "target": "国内",
+      "title": "三菱自動車の工場見学予約システムで予約者情報流出の可能性",
+      "what": "工場見学の予約システムから予約者情報が流出した可能性があると公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193636"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "共立美容外科",
+      "target": "国内",
+      "title": "共立美容外科で入力フォームの個人情報が流出",
+      "what": "フォームに入力された顧客の個人情報が流出したと公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193449"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 13
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 6
+    }
+  ],
+  "stats": {
+    "items": 67,
+    "clusters": 59
+  }
+}

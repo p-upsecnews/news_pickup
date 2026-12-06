@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-06",
+  "headline": "昨日までに掲載したAcronis・Veeam・TeamCity・KEV追加などに大きな新展開はなく、🔴は0件。新規ではMixpanelの再侵害、FBIのAI攻撃警告、GL.iNetのルータ接続問題が注目点。",
+  "critical": 0,
+  "notable": 3,
+  "other": 8
+ },
+ {
   "date": "2026-12-05",
   "headline": "TeamCity・Veeam・Azure APIM・Acronisで悪用が確認され、バックアップ/CI基盤の更新確認が最優先。国内ではNTTデータ経由の金融8社停止とZOZOの追加漏えいが続報。",
   "critical": 4,
