@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-07",
+  "headline": "🔴は0件。Azure APIM・PingIDMのKEV追加やVeeam悪用など直近の話題に大きな進展はなし。新規では米Principal Financialのシステム停止と、LiteLLMの認証不要ファイル読取り(CVSS 10.0)が注目点。",
+  "critical": 0,
+  "notable": 2,
+  "other": 4
+ },
+ {
   "date": "2026-12-06",
   "headline": "昨日までに掲載したAcronis・Veeam・TeamCity・KEV追加などに大きな新展開はなく、🔴は0件。新規ではMixpanelの再侵害、FBIのAI攻撃警告、GL.iNetのルータ接続問題が注目点。",
   "critical": 0,

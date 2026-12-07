@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "🔴は0件。Azure APIM・PingIDMのKEV追加やVeeam悪用など直近の話題に大きな進展はなし。新規では米Principal Financialのシステム停止と、LiteLLMの認証不要ファイル読取り(CVSS 10.0)が注目点。",
+  "items": [
+    {
+      "level": "notable", "kind": "incident", "keyword": "Principal Fin.", "target": "金融",
+      "title": "米Principal Financial Group、サイバー攻撃で全システムを停止し数日間サービスに支障",
+      "what": "米金融大手が不正アクセスを受け、全システムをオフラインにしたため、ここ数日顧客向けサービスに障害が出ている。",
+      "who": "同社のサービスを利用する顧客と、同社と取引・連携する企業。",
+      "action": "取引先に同社が含まれる場合は連携システムの状況と通知内容を確認し、続報を注視する。",
+      "cves": [], "tags": ["サービス停止"], "is_update": false,
+      "sources": [{"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"}]
+    },
+    {
+      "level": "notable", "kind": "vulnerability", "keyword": "LiteLLM", "target": "AI基盤",
+      "title": "LiteLLMに認証不要でファイルを読み取れる脆弱性（CVSS 10.0）、修正版が公開",
+      "what": "AI向けゲートウェイ LiteLLM のEnterprise機能に、認証なしでサーバ上のファイルを読める脆弱性が見つかった。",
+      "who": "LiteLLM 1.103.10 未満など、複数系統の古いバージョンを公開運用している環境。",
+      "action": "1.103.10 以降（各系統の修正版）へ更新し、外部公開している場合は到達制限も検討する。",
+      "cves": ["CVE-2026-145672"], "tags": [], "is_update": false,
+      "sources": [{"name": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"}]
+    },
+    {
+      "level": "other", "kind": "incident", "keyword": "Liberty Mutual", "target": "保険",
+      "title": "米保険Liberty Mutual、委託先経由の漏洩を調査 恐喝グループが顧客へメール",
+      "what": "新たな恐喝グループが顧客に直接メールを送り、個人情報を盗んだと主張している。",
+      "who": "", "action": "", "cves": [], "tags": ["情報漏洩"], "is_update": false,
+      "sources": [{"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"}]
+    },
+    {
+      "level": "other", "kind": "incident", "keyword": "Monash IVF", "target": "医療",
+      "title": "豪Monash IVF、不妊治療を含む患者情報が流出",
+      "what": "豪医療グループがネットワーク侵害を公表し、一部患者の健康・治療情報が盗まれた。",
+      "who": "", "action": "", "cves": [], "tags": ["情報漏洩"], "is_update": false,
+      "sources": [{"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"}]
+    },
+    {
+      "level": "other", "kind": "vulnerability", "keyword": "pnpm", "target": "開発基盤",
+      "title": "pnpm 12系にパス走査の脆弱性（CVSS 10.0）、12.10.0で修正",
+      "what": "悪意ある依存パッケージが細工したバージョン文字列で、ストア外にファイルを書き込める。",
+      "who": "", "action": "", "cves": ["CVE-2026-145650"], "tags": [], "is_update": false,
+      "sources": [{"name": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"}]
+    },
+    {
+      "level": "other", "kind": "vulnerability", "keyword": "TOTOLINK CA1200", "target": "ルータ",
+      "title": "TOTOLINK CA1200-PoEに複数の重大脆弱性（CVSS 9.3）",
+      "what": "認証処理やCGIなど複数箇所に脆弱性が報告された。",
+      "who": "", "action": "", "cves": ["CVE-2026-144990", "CVE-2026-144994", "CVE-2026-144988"], "tags": [], "is_update": false,
+      "sources": [{"name": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"}]
+    }
+  ],
+  "source_status": [{"name": "CISA KEV", "ok": true, "count": 0}, {"name": "NVD", "ok": true, "count": 16}, {"name": "JPCERT/CC", "ok": true, "count": 0}, {"name": "IPA", "ok": true, "count": 0}, {"name": "Security NEXT", "ok": true, "count": 2}, {"name": "piyolog", "ok": true, "count": 1}, {"name": "BleepingComputer", "ok": true, "count": 9}, {"name": "The Hacker News", "ok": true, "count": 7}, {"name": "SecurityWeek", "ok": true, "count": 1}, {"name": "JVN", "ok": true, "count": 0}, {"name": "ITmedia", "ok": true, "count": 1}, {"name": "AWS Health", "ok": true, "count": 0}, {"name": "Cloudflare Status", "ok": true, "count": 0}, {"name": "GitHub Status", "ok": true, "count": 0}, {"name": "EPSS", "ok": true, "count": 12}],
+  "stats": {"items": 37, "clusters": 35}
+}
