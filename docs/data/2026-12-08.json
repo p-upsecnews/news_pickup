@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "🔴はExchange Serverのゼロデイ悪用(修正版未公開)の1件。TeamViewerのCVSS 10.0、HashiCorpのGitHub侵害、国内SaaS「applog」の漏えいが注目点。全情報源の取得に成功。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Exchange 0-day",
+      "target": "メールサーバ",
+      "title": "Exchange Serverのゼロデイ脆弱性が悪用中、修正版は未公開でCISAも緩和策を要請",
+      "what": "Exchange ServerのOWAを狙うXSS系ゼロデイ(CVE-2026-145693)が悪用され、Microsoftが暫定の緩和策を公表、CISAのKEVにも追加された。",
+      "who": "オンプレミスでExchange Serverを運用し、OWAを使っている組織。",
+      "action": "Microsoftの緩和策を直ちに適用し、OWAの不審なアクセスや侵害の痕跡を確認する。修正プログラムの公開を待って更新する。",
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193871"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "TeamViewer",
+      "target": "リモート接続",
+      "title": "TeamViewerクライアントにCVSS 10.0のRCE脆弱性連鎖、全対応環境向けに更新公開",
+      "what": "TeamViewerのクライアントに、ネットワーク経由でコード実行が可能になる脆弱性の連鎖(CVE-2026-125690)が見つかり、修正版が公開された。",
+      "who": "TeamViewerクライアントを利用している全ての対応プラットフォームのユーザー。",
+      "action": "最新版へ更新する。更新できない端末は外部からの接続を制限する。",
+      "cves": [
+        "CVE-2026-125690"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193881"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "HashiCorp",
+      "target": "開発基盤",
+      "title": "HashiCorpのGitHub botアカウントが侵害され、リリース署名用の鍵が流出した恐れ",
+      "what": "HashiCorpのbotアカウント2件が乗っ取られ、VaultやTerraform関連など12リポジトリで認証情報を盗むワークフローが動かされた。",
+      "who": "HashiCorp製品やTerraformプロバイダを利用・配布している組織。",
+      "action": "公式の続報を確認し、取得した成果物の署名・ハッシュを検証する。CIで使う認証情報の棚卸しも行う。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "applog",
+      "target": "SaaS管理",
+      "title": "SaaS管理「applog」に不正アクセス、連携先サービスのID・パスワードやAPIキーが漏えい",
+      "what": "オロが提供するSaaS・IT資産管理サービスapplogが不正アクセスを受け、連携サービスの認証情報などが漏えいし、サービスは停止中。",
+      "who": "applogを利用し、他のSaaSと連携させている企業。",
+      "action": "連携していたサービスのパスワードとAPIキーを再発行し、不審なログインがないか確認する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "NHN Cloud",
+      "target": "クラウド",
+      "title": "NHN CloudのハイパーバイザがNVIDIA GPUドライバの脆弱性を突かれ侵害",
+      "what": "韓国のNHN Cloudが、NVIDIA GPUドライバの脆弱性を悪用されて基盤が侵害されたことを認めた。",
+      "who": "NHN Cloudの利用者、およびGPU基盤を運用する事業者。",
+      "action": "利用者はNHN Cloudからの通知を確認する。GPUサーバを運用する場合はドライバを更新する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "DoorDash",
+      "target": "配達サービス",
+      "title": "DoorDashの侵害で2.74億件のメールアドレスがHIBPに登録",
+      "what": "先週公表されたDoorDashの侵害で得られたとされる2.74億件のメールアドレスが、漏えい確認サービスHave I Been Pwnedに登録された。",
+      "who": "DoorDashの利用者。",
+      "action": "HIBPで自分のアドレスを確認し、フィッシングメールへの警戒とパスワード変更を行う。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "オートスタイル",
+      "target": "通販サイト",
+      "title": "オートバックスの通販サイトで個人情報流出の可能性、不正なメール配信も",
+      "what": "オートバックスセブン運営の通販サイト「オートスタイル」が不正アクセスを受け、会員情報が流出した可能性がある。",
+      "who": "オートスタイルの会員。",
+      "action": "会員は不審なメールに注意し、同じパスワードを使い回している他サービスのパスワードも変更する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193813"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "NRG Energy",
+      "target": "エネルギー",
+      "title": "米NRG Energyで顧客情報が流出、LockBitが子会社への侵入を主張",
+      "what": "米電力大手NRGが顧客の個人情報流出を公表し、LockBitが子会社Direct Energyへの侵入を主張している。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "ランサムウェア",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Apereo CAS",
+      "target": "認証基盤",
+      "title": "AI支援の攻撃者がApereo CASサーバを侵害、約9,000件のMFA秘密情報を窃取",
+      "what": "CrowdStrikeが、LLMを使った攻撃手法でApereo CASが侵害され、MFAの秘密情報が盗まれたと報告した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Apache Submarine",
+      "target": "機械学習基盤",
+      "title": "Apache Submarineに認証不備の脆弱性(CVSS 9.8)、修正版の予定なし",
+      "what": "Apacheが機械学習基盤Submarineの認証不備(CVE-2026-129817)を公表したが、修正版は予定されていない。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2026-129817"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "甲賀市",
+      "target": "自治体",
+      "title": "滋賀県甲賀市の音声放送システムがランサム被害、仮復旧して放送再開",
+      "what": "甲賀市の音声放送システムのサーバがランサムウェアに感染し、端末や屋外拡声器が一時使えなくなった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "ランサムウェア",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193816"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Principal Fin.",
+      "target": "金融",
+      "title": "米Principal Financialの停止に関する続報",
+      "what": "システム停止を伴うサイバー攻撃の続報が出ている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Patchwork",
+      "target": "標的型攻撃",
+      "title": "Patchworkが123組織を標的にBADNEWSバックドアで諜報活動",
+      "what": "インド系とされる攻撃グループPatchworkが、パキスタンや中国などの組織にスピアフィッシングを仕掛けている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 10
+    }
+  ],
+  "stats": {
+    "items": 62,
+    "clusters": 53
+  }
+}
