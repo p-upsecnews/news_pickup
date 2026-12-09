@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-09",
+  "headline": "Exchange Serverのゼロデイが月例パッチでも未修正のまま悪用中で、緩和策の適用と侵害確認が最優先。HashiCorp・Fortra・Apereo CASなど開発・認証基盤を狙う侵害や、Australia Postの500万人規模漏洩も報じられた。",
+  "critical": 1,
+  "notable": 8,
+  "other": 11
+ },
+ {
   "date": "2026-12-08",
   "headline": "🔴はExchange Serverのゼロデイ悪用(修正版未公開)の1件。TeamViewerのCVSS 10.0、HashiCorpのGitHub侵害、国内SaaS「applog」の漏えいが注目点。全情報源の取得に成功。",
   "critical": 1,

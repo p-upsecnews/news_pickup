@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "Exchange Serverのゼロデイが月例パッチでも未修正のまま悪用中で、緩和策の適用と侵害確認が最優先。HashiCorp・Fortra・Apereo CASなど開発・認証基盤を狙う侵害や、Australia Postの500万人規模漏洩も報じられた。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Exchange 0-day",
+      "target": "メールサーバ",
+      "title": "Exchange Serverのゼロデイが悪用中、月例パッチでも未修正でCISAがKEV追加・期限設定",
+      "what": "悪用が確認されたExchange Serverのゼロデイ（CVSS 9.3）に対し、12月の月例パッチでも修正が出ず、CISAが連邦機関に木曜までの緩和を命じた。",
+      "who": "オンプレミスのExchange Serverを運用している組織。",
+      "action": "公式の緩和策を直ちに適用し、侵害の痕跡（不審なログ・Webシェル）を確認する。修正版の公開を待って更新する。",
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193871"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Cobalt Strike",
+      "target": "攻撃ツール",
+      "title": "Fortraが「AI駆動の攻撃」を受けCobalt Strikeの全ライセンスキーを失効",
+      "what": "FortraがAI駆動とする不正アクセスを受け、ダウンロードサーバを停止して全ライセンスキーを失効させた。",
+      "who": "Cobalt Strikeの正規ユーザー（レッドチーム等）。顧客情報やツール流出の可能性も調査中。",
+      "action": "ライセンス再発行の案内を確認し、Fortraの続報を追う。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Apereo CAS",
+      "target": "SSO基盤",
+      "title": "LLM支援の攻撃者がApereo CASを侵害、MFA秘密情報約9千件を窃取",
+      "what": "LLMを使った攻撃手法で3組織のSSO基盤Apereo CASが侵害され、約9,000件のMFA秘密情報が盗まれた。",
+      "who": "Apereo CAS（オープンソースSSO）を運用する組織。",
+      "action": "CASのバージョンと公開範囲を点検し、侵害が疑われる場合はMFA秘密情報を再発行する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ExtendThemes",
+      "target": "WordPress",
+      "title": "ExtendThemesの8プラグインで供給網攻撃、不正な管理者アカウントが作成される",
+      "what": "ExtendThemes製8プラグインの通知フィードが改ざんされ、悪意あるJSの実行と不正管理者の作成が行われた。",
+      "who": "当該プラグインを使うWordPressサイト。",
+      "action": "該当プラグインを更新または停止し、管理者アカウントの不審な追加がないか確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "HashiCorp",
+      "target": "開発基盤",
+      "title": "HashiCorpのCI侵害で新規リリースを制限、TerraformやVaultの自動更新停止を要請",
+      "what": "CI侵害の調査に伴い、署名鍵への不正アクセス可能性が評価され、ソフトウェア新規リリースが制限された。",
+      "who": "Terraform・Vaultなど同社製品の利用者。",
+      "action": "自動アップグレードを一時停止し、公式の続報（HCSEC-2026-64）を確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "NHN テコラス",
+      "target": "国内DC",
+      "title": "NHN テコラスの管理サーバーに不正アクセス、一部顧客環境にも影響",
+      "what": "データセンターの管理サーバーへの不正アクセスが確認され、一部顧客の環境でも不正アクセスが確認された。監視・通信サービスの一部が停止している。",
+      "who": "DATAHOTELなど同社のホスティング利用者。",
+      "action": "同社の公表を確認し、自社・客先の利用有無と認証情報の更新要否を確認する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "サービス停止"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Australia Post",
+      "target": "豪郵便",
+      "title": "Australia Postで顧客500万人・元従業員含む情報が流出",
+      "what": "Australia Postが不正アクセスで顧客約500万人と従業員約33.5万人分のデータ窃取を公表した。",
+      "who": "同社の顧客・現旧従業員。",
+      "action": "同社の通知を待ち、フィッシング等の二次被害に注意する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "月例パッチ12月",
+      "target": "Windows",
+      "title": "Microsoft 12月月例で過去最多の1,541件を修正、ゼロデイ2件が悪用",
+      "what": "12月の月例更新が記録的な件数の脆弱性を修正し、悪用済みのゼロデイ2件を含む（Exchangeのゼロデイは未修正）。",
+      "who": "Windows・Office等のMicrosoft製品利用者。",
+      "action": "検証の上で月例パッチを適用する。優先度は悪用済みのものから。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193939"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Chrome 159",
+      "target": "PCブラウザ",
+      "title": "Chrome 159公開、273件の脆弱性を修正（クリティカル6件）",
+      "what": "Chrome 159が多数の脆弱性を修正し、うち6件が最高深刻度。",
+      "who": "Chromeおよび同系ブラウザ利用者。",
+      "action": "Chromeを最新版に更新し再起動する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193953"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Submarine",
+      "target": "ML基盤",
+      "title": "Apache Submarineに未修正のCVSS 9.8認証不備、修正予定なし",
+      "what": "API制限を回避できる認証不備が公表されたが修正予定はない。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Latitude",
+      "target": "クラウド",
+      "title": "Latitude、インシデントでVMを停止し認証情報の更新を要請",
+      "what": "クラウド事業者Latitudeがインシデント後にVMを停止し、利用者に認証情報のローテーションを促した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Nestlé",
+      "target": "食品",
+      "title": "ネスレがサイバー攻撃を調査、約98.7万件の窃取を2グループが主張",
+      "what": "従業員・取引先の記録窃取を主張するグループがあり、同社が調査中。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Woolworths",
+      "target": "小売",
+      "title": "Woolworthsが新たな侵害でWebサイトとオンライン販売を停止",
+      "what": "豪小売大手が新たな侵害を受け、Webサイトと通販を停止した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "LGES",
+      "target": "製造",
+      "title": "LG Energy Solutionがサイバー攻撃後に生産を再開",
+      "what": "外部攻撃を受けシステムを停止していたが生産を再開した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Texas TWC",
+      "target": "行政",
+      "title": "テキサス州の労働委員会ポータルがアカウント乗っ取り報告の中で数日停止",
+      "what": "失業給付ポータル等が緊急メンテナンスで数日停止し、アカウント改ざんの報告も出ている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Shibboleth SP",
+      "target": "SSO基盤",
+      "title": "Shibboleth SPに深刻な脆弱性、修正版を提供",
+      "what": "SSO基盤Shibboleth SPの深刻な脆弱性が修正された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193829"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Ivanti",
+      "target": "ITSM",
+      "title": "IvantiがITSM・VTMの深刻な脆弱性を修正",
+      "what": "ITSMとVTMの深刻な脆弱性に修正版が出た。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193944"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "SAP 12月",
+      "target": "ERP",
+      "title": "SAPが12月のパッチデーで重大な脆弱性を修正",
+      "what": "SAPが月例でクリティカルな脆弱性を修正した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Tera Term",
+      "target": "Windows",
+      "title": "Tera Termに複数の脆弱性（JVN）",
+      "what": "国内で広く使われる端末エミュレータに複数の脆弱性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN95360045/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "国内漏えい13倍",
+      "target": "統計",
+      "title": "国内の漏えい情報が1年で13倍超、約6.7億件に",
+      "what": "年間の漏えい件数が急増し、下半期に96%が集中したとする調査。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 31
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 17
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 16
+    }
+  ],
+  "stats": {
+    "items": 109,
+    "clusters": 102
+  }
+}
