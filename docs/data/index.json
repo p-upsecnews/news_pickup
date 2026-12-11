@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-11",
+  "headline": "悪用が確認された境界機器・基盤製品の脆弱性が相次いだ。NemesIIS（IIS）の被害拡大に加え、FortiManager・PAN-OS・Cisco ESAが悪用されており、該当環境は更新と侵害確認を急ぎたい。全情報源から取得できた。",
+  "critical": 4,
+  "notable": 10,
+  "other": 14
+ },
+ {
   "date": "2026-12-10",
   "headline": "IIS/ASP.NETのNemesIISが公開直後から悪用され最優先。Ivanti ITSMの最大深刻度RCE、F5 BIG-IP APMのKEV追加も要確認。HashiCorpはHCP Terraform停止に拡大。取得失敗した情報源はなし。",
   "critical": 3,

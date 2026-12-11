@@ -1,0 +1,750 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T10:10:00+09:00",
+ "window_hours": 48,
+ "headline": "悪用が確認された境界機器・基盤製品の脆弱性が相次いだ。NemesIIS（IIS）の被害拡大に加え、FortiManager・PAN-OS・Cisco ESAが悪用されており、該当環境は更新と侵害確認を急ぎたい。全情報源から取得できた。",
+ "items": [
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "NemesIIS",
+   "target": "IIS",
+   "title": "NemesIIS悪用が拡大、MSが定例外パッチ。2,200台超が被害",
+   "what": "IIS上のASP.NETの認証不要RCE「NemesIIS」の悪用が急増し、Microsoftが新たなIISゼロデイに定例外の修正を出した。",
+   "who": "ASP.NETを動かすWindows Server（IIS）全般。2,000組織・2,200台超で影響が確認されている。",
+   "action": "定例外を含む最新の更新プログラムを直ちに適用し、公開IISサーバの侵害痕跡（不審なモジュール・Webシェル）を確認する。",
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705",
+    "CVE-2026-105519"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み",
+    "国内"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194044"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+     "name": "JPCERT/CC",
+     "url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "FortiManager",
+   "target": "管理基盤",
+   "title": "FortiManager/FortiAnalyzerの認証回避（CVSS 9.6）を悪用",
+   "what": "FortiManagerとFortiAnalyzerに、細工したHTTP(S)要求で管理コマンドを実行できる認証回避があり、悪用が確認された。",
+   "who": "FortiManager／FortiAnalyzerを運用する組織。Fortinet機器の一括管理基盤なので配下の機器にも波及しうる。",
+   "action": "修正版へ更新し、管理画面を外部公開していないか確認する。",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "PAN-OS",
+   "target": "ファイアウォール",
+   "title": "PAN-OSのSAML署名検証不備を悪用、FWの停止や不正要求のおそれ",
+   "what": "PAN-OSのSAML認証で署名検証が不十分で、認証不要でDoSや内部への不正リクエストを引き起こせ、悪用の試みが観測された。",
+   "who": "SAML認証を使うPAN-OSファイアウォール（GlobalProtect等）の利用者。",
+   "action": "ベンダー案内の修正版へ更新する。直ちに更新できない場合は緩和策を適用する。",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194051"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "Cisco ESA",
+   "target": "メールGW",
+   "title": "Cisco Secure Email Gatewayに新たなゼロデイ、root権限奪取を悪用",
+   "what": "Cisco Secure Email Gateway（AsyncOS）の脆弱性が悪用され、認証不要でroot権限のコード実行が可能とされる。",
+   "who": "Cisco Secure Email Gatewayの利用組織。",
+   "action": "修正版へ更新し、機器の不審なログ・設定変更を確認する。",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+    },
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193997"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "F5 BIG-IP APM",
+   "target": "ロードバランサ",
+   "title": "F5のBIG-IP APMとAIガードレール製品の脆弱性2件が悪用",
+   "what": "F5がBIG-IP APM（VDI構成）とAI Guardrails等の脆弱性2件の悪用を警告し、KEVにも追加された。",
+   "who": "VDIプロファイルを設定したBIG-IP APM、およびAI Guardrails/AI Red Teamの利用者。",
+   "action": "修正版へ更新する。",
+   "cves": [
+    "CVE-2026-145717",
+    "CVE-2026-144435"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "TeamCity",
+   "target": "CI/CD",
+   "title": "JetBrains TeamCityの認可回避がKEV入り、ビルドエージェント乗っ取り",
+   "what": "TeamCity On-Premisesのビルドエージェント登録に認可回避があり、未認証で正規エージェントになりすませる。悪用が確認された。",
+   "who": "オンプレミス版TeamCityの利用者。ビルド成果物への混入などサプライチェーン上の懸念がある。",
+   "action": "最新版へ更新し、エージェント登録とビルド履歴を確認する。",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み",
+    "サプライチェーン"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Linux Kernel",
+   "target": "Linux",
+   "title": "BPF reuseportの競合状態をLLM支援の攻撃で悪用、KEV追加",
+   "what": "Linuxカーネルの競合状態がrootでのコード実行につながり、LLMを使った攻撃での悪用が確認されてKEVに加わった。",
+   "who": "未修正のLinuxサーバ・コンテナホスト（ローカル権限昇格）。",
+   "action": "ディストリビューションのカーネル更新を適用する。",
+   "cves": [
+    "CVE-2026-52910"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Ivanti ITSM",
+   "target": "ITSM",
+   "title": "Ivanti ITSMのCVSS 10.0 RCE、パッチ翌日に攻撃試行",
+   "what": "IvantiのITSMで認証不要のコード実行（CVSS 10.0）が修正された翌日に攻撃の試みが観測された。",
+   "who": "Ivanti ITSMの利用組織。",
+   "action": "修正版へ更新する。",
+   "cves": [],
+   "tags": [
+    "悪用確認済み"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Movable Type",
+   "target": "CMS",
+   "title": "Movable TypeのOSコマンドインジェクション、JPCERT/CCが注意喚起を更新",
+   "what": "Movable Typeに任意のOSコマンドを実行されるおそれのある脆弱性があり、JPCERT/CCが注意喚起を更新した。",
+   "who": "Movable Typeでサイトを運営する国内の組織。",
+   "action": "修正版へ更新する。",
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "JPCERT/CC",
+     "url": "https://www.jpcert.or.jp/at/2026/at260036.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "HashiCorp",
+   "target": "開発基盤",
+   "title": "HashiCorpがTerraform Cloudの侵害を認め、サービスを停止",
+   "what": "HashiCorpがTerraform Cloudへの侵害を確認し、一部サービスを一時停止した。",
+   "who": "Terraform Cloudを使うインフラ運用チーム。保存した認証情報が影響を受けるおそれがある。",
+   "action": "認証情報・APIトークン・ワークスペース変数を再発行し、公式の続報を確認する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "サービス停止",
+    "サプライチェーン"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "LG ES",
+   "target": "製造",
+   "title": "LGエネルギーソリューションがサイバー攻撃で全生産施設を停止",
+   "what": "LGESが攻撃を検知後にネットワークを先制遮断し、国内外の全生産施設で生産を中断した。",
+   "who": "LGESのバッテリー供給先（自動車・蓄電池メーカー）。",
+   "action": "取引先は供給への影響と連絡経路の乗っ取りに注意する。",
+   "cves": [],
+   "tags": [
+    "サービス停止"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/215225"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "失業保険サイト",
+   "target": "行政",
+   "title": "米17州の失業保険システムがAI攻撃を受け、7州で停止",
+   "what": "AIを使った攻撃で米17州以上の失業保険システムが被害を受け、7州のポータルがオフラインになった。",
+   "who": "米国の行政サービス。国内への直接影響は不明。",
+   "action": "同種の自動化攻撃に備え、認証・申請フォームのレート制限と監視を確認する。",
+   "cves": [],
+   "tags": [
+    "サービス停止"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "月例パッチ12月",
+   "target": "Microsoft",
+   "title": "Microsoft 12月の月例更新が過去最多の1,329件、2件は公知",
+   "what": "Microsoftが月例で1,329件の脆弱性を修正し、うち2件は公開済みだった。JPCERT/CCとIPAも注意喚起した。",
+   "who": "Windowsなどマイクロソフト製品の利用者全般。",
+   "action": "検証後、計画的に適用する。",
+   "cves": [],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+    },
+    {
+     "name": "JPCERT/CC",
+     "url": "https://www.jpcert.or.jp/at/2026/at260037.html"
+    },
+    {
+     "name": "IPA",
+     "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "Nestlé",
+   "target": "食品",
+   "title": "ネスレが不正アクセスを認め、従業員・顧客・取引先データに影響",
+   "what": "ネスレが外部からの不正アクセスで従業員・顧客・パートナーのデータが閲覧されたと認めた。",
+   "who": "ネスレの従業員・顧客・取引先。",
+   "action": "取引先は届く不審メールに注意し、公式の通知を確認する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "orjson",
+   "target": "Python環境",
+   "title": "Pythonのorjsonに未修正のコード実行の欠陥（月間2.38億DL）",
+   "what": "広く使われるJSONライブラリorjsonに、未修正のコード実行などの欠陥が見つかった。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "Adobe Reader",
+   "target": "PDF",
+   "title": "Adobe Acrobat/Readerの脆弱性、JPCERT/CCが注意喚起",
+   "what": "AdobeがAcrobatとReaderの脆弱性を修正し、JPCERT/CCが注意喚起を出した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "JPCERT/CC",
+     "url": "https://www.jpcert.or.jp/at/2026/at260038.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "FortiGate 238台",
+   "target": "VPN機器",
+   "title": "ランサム攻撃者のサーバ露出で、侵害済みFortiGate 238台が判明",
+   "what": "攻撃者側のサーバが露出し、侵害されたFortiGateファイアウォール238台の一覧が明らかになった。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "ランサムウェア"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "ShinyHunters FBI",
+   "target": "漏洩",
+   "title": "ShinyHuntersによるFBI関連侵害で10万人超の情報が露出",
+   "what": "FBI関連の侵害で少なくとも10万人の機微な情報が露出したと報じられた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "Apache HTTPD",
+   "target": "Webサーバ",
+   "title": "Apache HTTP Server 2.4に複数の脆弱性、HTTP/2のRCEも",
+   "what": "Apache HTTP Server 2.4で複数の脆弱性が修正された。最新版へ更新する。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "JVN",
+     "url": "https://jvn.jp/vu/JVNVU94419353/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "Linux TCP/IP",
+   "target": "Linux",
+   "title": "Linux TCP/IPの2件の欠陥で一般ユーザがroot権限を取得",
+   "what": "カーネルTCP/IP処理の欠陥2件で、ローカルの一般ユーザがrootを取得できる。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "TurnTag",
+   "target": "ICS",
+   "title": "ICSマルウェア「TurnTag」がRockwell製PLCの設定を改変",
+   "what": "インターネットに露出したPLCの警報・安全設定を書き換える新種マルウェアが確認された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "SAP 12月",
+   "target": "ERP",
+   "title": "SAPが新規アドバイザリ34件を公開、7件がクリティカル",
+   "what": "SAPの月例更新で34件のアドバイザリが公開された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193980"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "ColdFusion",
+   "target": "Adobe",
+   "title": "Adobe ColdFusionに深刻な脆弱性、修正版を公開",
+   "what": "Adobe ColdFusionの深刻な脆弱性が修正された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/193961"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "WordPress通知",
+   "target": "WordPress",
+   "title": "WordPressプラグインの通知フィード汚染で隠し管理者を作成",
+   "what": "プラグインの通知フィードが悪用され、隠し管理者アカウントが作られる攻撃が確認された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "モンベル",
+   "target": "国内漏洩",
+   "title": "モンベルのウェブサイトで顧客の個人情報が流出",
+   "what": "モンベルのウェブサイトから顧客の個人情報が流出した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194002"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "other",
+   "keyword": "楽天証券余波",
+   "target": "国内金融",
+   "title": "楽天証券の漏えい後、SBI・松井証券へ口座移管が急増",
+   "what": "楽天証券の漏えい発表後、他社への株式の移管額が数倍に増えた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "ITmedia",
+     "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "outage",
+   "keyword": "GitHub障害",
+   "target": "開発基盤",
+   "title": "GitHubの一部サービスで障害",
+   "what": "GitHubの一部サービスで障害が発生した（公式発表）。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "GitHub Status",
+     "url": "https://www.githubstatus.com/incidents/07jlls0lbzmr"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "outage",
+   "keyword": "ChatGPT/Codex",
+   "target": "AIサービス",
+   "title": "ChatGPTとCodexで障害、OpenAIが修正を展開",
+   "what": "ChatGPTのWeb版とCodexで障害が発生し、修復が進められた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+    }
+   ]
+  }
+ ],
+ "source_status": [
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "NVD",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 16
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "count": 24
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "ITmedia",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "name": "AWS Health",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Cloudflare Status",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "GitHub Status",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "name": "EPSS",
+   "ok": true,
+   "count": 16
+  }
+ ],
+ "stats": {
+  "items": 116,
+  "clusters": 91
+ }
+}
