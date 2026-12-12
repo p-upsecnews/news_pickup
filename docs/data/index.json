@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-12",
+  "headline": "IISを狙うNemesIISの被害が3,200台超に拡大し、新たにViteの悪用（KEV追加）が確認された。GitHubの5月の侵害でリポジトリ約4,300件と顧客データの流出も判明。昨日までのPAN-OS・Fortinet・Cisco・F5の悪用は新たな進展が少なく再掲していない。",
+  "critical": 2,
+  "notable": 7,
+  "other": 10
+ },
+ {
   "date": "2026-12-11",
   "headline": "悪用が確認された境界機器・基盤製品の脆弱性が相次いだ。NemesIIS（IIS）の被害拡大に加え、FortiManager・PAN-OS・Cisco ESAが悪用されており、該当環境は更新と侵害確認を急ぎたい。全情報源から取得できた。",
   "critical": 4,

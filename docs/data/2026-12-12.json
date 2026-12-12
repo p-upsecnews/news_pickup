@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "IISを狙うNemesIISの被害が3,200台超に拡大し、新たにViteの悪用（KEV追加）が確認された。GitHubの5月の侵害でリポジトリ約4,300件と顧客データの流出も判明。昨日までのPAN-OS・Fortinet・Cisco・F5の悪用は新たな進展が少なく再掲していない。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Vite",
+      "target": "開発基盤",
+      "title": "Vite の重大脆弱性が悪用、隠しシェルコードで Havoc を展開",
+      "what": "Vite の重大な脆弱性が実際の攻撃で悪用され、細工したデータにシェルコードを隠して C2 フレームワーク Havoc が展開されている。CISA KEV にも追加された。",
+      "who": "Vite の開発サーバを外部から到達できる状態で動かしている開発環境・CI環境。",
+      "action": "修正版へ更新し、開発サーバをインターネットに公開しない。公開していた場合は侵害の有無を調査する。",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "NemesIIS",
+      "target": "Webサーバ",
+      "title": "NemesIIS被害は3,200台超に、IIS2Bleedの探索も開始",
+      "what": "NemesIIS による IIS サーバへの攻撃被害が3,200台超に拡大し、別の IIS 脆弱性（IIS2Bleed）への探索も始まった。昨日の2,200台から増加している。",
+      "who": "Windows の IIS / ASP.NET を公開している組織。",
+      "action": "定例外パッチを適用し、IISサーバの不審なモジュールやWebシェルの有無を確認する。",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+          "name": "JPCERT/CC",
+          "url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "NetScaler",
+      "target": "ADC/VPN",
+      "title": "Citrix NetScaler に重大脆弱性6件、別途ファームウェア残存型ブートキットの報告も",
+      "what": "Citrix が NetScaler の RCE・認証回避を含む重大な脆弱性6件を修正した。ファームウェア更新でも消えないブートキットが確認されたとの報告もある。",
+      "who": "NetScaler ADC / Gateway を運用している組織。",
+      "action": "修正版へ更新し、境界機器の改ざんや不審な通信を点検する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "SharePoint",
+      "target": "社内ポータル",
+      "title": "SharePoint のゼロデイ、修正の2か月前から悪用されていた",
+      "what": "SharePoint の脆弱性が、パッチ公開より約2か月前から悪用されていたことが判明した。",
+      "who": "オンプレミスの SharePoint を使う組織。",
+      "action": "最新の更新を適用し、過去2か月分のログに不審なアクセスがないか確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "GitHub内部",
+      "target": "開発基盤",
+      "title": "GitHub が5月の侵害で内部リポジトリ約4,300件と顧客データの流出を確認",
+      "what": "GitHub が5月の攻撃で内部リポジトリ約4,300件が侵害され、企業顧客のデータも含まれていたと認めた。",
+      "who": "GitHub Enterprise の顧客。",
+      "action": "GitHub からの通知を確認し、共有していた秘密情報やトークンがあれば再発行する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Amadeus",
+      "target": "航空",
+      "title": "Amadeus のシステム障害で国内線が多数欠航",
+      "what": "航空予約システム Amadeus の障害により、国内線で多数の欠航が発生した。",
+      "who": "国内航空会社の利用者と関連業務。",
+      "action": "利用予定の便の運航状況を確認する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "orjson",
+      "target": "Python環境",
+      "title": "Python の orjson に未修正のコード実行脆弱性、月間2.38億DL",
+      "what": "月間2.38億回ダウンロードされる Python ライブラリ orjson に、修正されていないコード実行の欠陥が報告された。",
+      "who": "orjson を使う Python アプリケーション。",
+      "action": "公開される修正情報を注視し、信頼できないデータの処理箇所を洗い出す。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Avant",
+      "target": "金融",
+      "title": "米Avantの情報漏洩、約1,100万人に影響",
+      "what": "米国の金融サービス Avant で約1,100万人規模の個人情報漏洩が判明した。",
+      "who": "Avant の利用者。",
+      "action": "国内利用者は少ないが、同社と取引のある場合は通知を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "あんしんWP",
+      "target": "国内VPS",
+      "title": "GMO系「あんしんWPサーバー」で不正アクセス、顧客DBなど漏えい",
+      "what": "GMO系のWordPress向けホスティングで管理者権限が奪われ、顧客のデータベースなどが漏えいした。",
+      "who": "同サービスの利用者とそのサイト訪問者。",
+      "action": "利用者は事業者の案内に従いパスワード変更等を行う。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Linux TCP/IP",
+      "target": "OS",
+      "title": "Linux の TCP/IP の欠陥2件で一般ユーザーがroot権限を取得可能",
+      "what": "Linux の TCP/IP 実装に2件の欠陥が見つかり、権限の低いアカウントから root 権限を得られる。",
+      "who": "Linux サーバ全般。",
+      "action": "カーネルの更新情報を確認する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Chaos摘発",
+      "target": "ランサム",
+      "title": "当局がChaosランサムウェアの基盤を摘発",
+      "what": "当局が Chaos ランサムウェアのサイトを押収し、BlackSuit との関連も確認された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "ランサムウェア"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "FortiGate 238台",
+      "target": "ネットワーク",
+      "title": "露出したランサムサーバから FortiGate 238台の侵害が判明",
+      "what": "攻撃者のサーバが露出し、侵害された FortiGate ファイアウォール238台が判明した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Ryanair",
+      "target": "航空",
+      "title": "決済事業者経由でRyanair旅客50万人の情報漏洩",
+      "what": "決済事業者の侵害により Ryanair の旅客約50万人の情報が漏れた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "全銀協",
+      "target": "金融",
+      "title": "全銀協の信用情報センターで個人情報流出の可能性",
+      "what": "全国銀行協会の信用情報センターで個人情報が流出した可能性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194095"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "テレ朝",
+      "target": "国内放送",
+      "title": "テレビ朝日の業務システムで情報流出の可能性",
+      "what": "業務システムで情報流出の可能性があるが、放送への影響は確認されていない。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194064"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Czech政府",
+      "target": "行政",
+      "title": "チェコ政府がサイバー攻撃を受けIT系統を停止",
+      "what": "チェコ政府がサイバー攻撃の封じ込めのため IT システムを停止した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Apache HTTPD",
+      "target": "Webサーバ",
+      "title": "Apache HTTP Server に複数の脆弱性、重大なものも",
+      "what": "Apache HTTPD の更新で HTTP/2 の重大な欠陥を含む複数の脆弱性が修正された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194023"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "GitLab AI",
+      "target": "開発基盤",
+      "title": "GitLab が AI エージェント向けの隠し指示を同梱していた",
+      "what": "GitLab が AI エージェントを自社管理のファイルに誘導する隠し指示を配布物に含めていた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194076"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "GitHub障害",
+      "target": "開発基盤",
+      "title": "GitHub の一部サービスで障害",
+      "what": "GitHub の一部サービスで障害が発生した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "GitHub Status",
+          "url": "https://www.githubstatus.com/incidents/07jlls0lbzmr"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 22
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 19
+    }
+  ],
+  "stats": {
+    "items": 108,
+    "clusters": 91
+  }
+}
