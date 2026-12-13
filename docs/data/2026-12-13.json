@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "IISの悪用が続き、新たに定例外パッチが出た（NemesIIS側は鍵窃取も判明）。HashiCorp HCP Terraformの侵害が確認された。他の大きな既報案件（Vite・PAN-OS・F5・Fortinet等）は進展が少なく再掲していない。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "IIS 緊急パッチ",
+      "target": "Webサーバ",
+      "title": "Microsoft、悪用中のIIS RCEに定例外パッチ。NemesIIS側はASP.NET鍵の窃取も判明",
+      "what": "IIS の重大なRCE（CVE-2026-105519）が実際に悪用され、Microsoft が定例外の修正を出した。NemesIIS の攻撃者はAIツールで ASP.NET のマシンキー等を探し、パッチ後も侵入を維持しようとしていた。",
+      "who": "インターネットに公開された IIS / ASP.NET サーバ全般（公開IISは200万台超とされる）。",
+      "action": "定例外パッチを適用し、侵害の疑いがあるサーバは ASP.NET マシンキーや DB 認証情報を更新する。",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "HCP Terraform",
+      "target": "開発基盤",
+      "title": "HashiCorp、HCP Terraform の侵害で一部顧客に影響と確認、サービスは停止中",
+      "what": "HashiCorp が HCP Terraform の侵害で一部の顧客に影響が出たと認め、対象顧客へは直接連絡した。サービスは引き続き停止している。",
+      "who": "HCP Terraform を IaC の実行基盤にしている組織。",
+      "action": "連絡の有無にかかわらず、保存している認証情報・変数・APIトークンを更新し、復旧情報を確認する。",
+      "cves": [],
+      "tags": [
+        "サービス停止",
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ShadowWraith",
+      "target": "Windows",
+      "title": "Turla系とみられる Windows バックドア「ShadowWraith」をMicrosoftが解説",
+      "what": "攻撃者から送られたC#コードを感染端末のメモリ上でコンパイル・実行するバックドアで、ロシア系のスパイ集団が使っているとされる。",
+      "who": "標的型攻撃を受けうる政府・重要インフラ・大企業のWindows環境。",
+      "action": "Microsoft が公開した検知情報（IoC）でEDRやログを点検する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Ledger",
+      "target": "暗号資産",
+      "title": "Ledger、署名の欠陥で8つの暗号資産アプリの秘密鍵が漏れるおそれと警告",
+      "what": "署名処理の欠陥により、対象アプリで秘密鍵が推測されうるとして、Ledger が資産の移動を促している。",
+      "who": "Ledger と対象の暗号資産アプリを使う利用者。",
+      "action": "公式の案内に従い、資産を新しいウォレットへ移す。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "GROWI/東芝テック",
+      "target": "国内製品",
+      "title": "国内製品の脆弱性：GROWIの権限チェック欠如、東芝テック複合機の安全でない初期設定",
+      "what": "JVN が GROWI の権限チェック欠如と、東芝テック製複合機の初期設定の問題を公表した。",
+      "who": "GROWI や東芝テック製複合機を利用する組織。",
+      "action": "JVN の対策情報を確認し、更新と初期設定の見直しを行う。",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN08613919/"
+        },
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU95465400/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Cyber Command",
+      "target": "米政府",
+      "title": "米サイバー軍が侵害されたと報道",
+      "what": "米サイバー軍（USCYBERCOM）が侵害されたと報じられた。詳細は未確定。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "EVE Online",
+      "target": "ゲーム",
+      "title": "EVE Online でプレイヤーの実名が結び付く漏洩",
+      "what": "運営元が、キャラクターと実世界の身元を結び付けられる漏洩を警告した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Chrome拡張",
+      "target": "金融",
+      "title": "悪意ある拡張機能でネット銀行の送金が改ざん",
+      "what": "拡張機能がオンラインバンキングのセッションを乗っ取り、送金先を書き換える。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Chaos摘発",
+      "target": "ランサム",
+      "title": "Chaos ランサムウェアの基盤を押収",
+      "what": "独当局が Tor サイトを押収し、BlackSuit との関係も確認した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Thai iPhone",
+      "target": "スパイウェア",
+      "title": "タイの野党党首のiPhoneにスパイウェア",
+      "what": "再起動やiOS更新後も残るスパイウェアが確認された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "楽天証券",
+      "target": "金融",
+      "title": "楽天証券、「テスト環境に本番データ」の原因を会見で説明",
+      "what": "初報から3週間後の会見で原因が語られた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Etherscape",
+      "target": "仮想化",
+      "title": "Intel NICを使ったVM脱出攻撃「Etherscape」",
+      "what": "ネットワークカード経由で仮想マシンから抜け出す攻撃が発表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "Logitech",
+      "target": "家電",
+      "title": "Logitech Harmony のクラウド障害が数日継続",
+      "what": "12月9日から広範囲でリモコンが使えない。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Windows Hello",
+      "target": "Windows",
+      "title": "12月の更新後に Windows Hello の不具合",
+      "what": "Microsoft が不具合を認めた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 17
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 16
+    }
+  ],
+  "stats": {
+    "items": 69,
+    "clusters": 65
+  }
+}
