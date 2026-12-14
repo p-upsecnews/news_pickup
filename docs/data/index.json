@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-14",
+  "headline": "緊急対応が必要な新規事案はなく、静かな日。NemesIISの続報（侵入後に秘密情報を探索）とSambaの修正版公開が主な話題。全情報源の取得に成功。",
+  "critical": 0,
+  "notable": 2,
+  "other": 6
+ },
+ {
   "date": "2026-12-13",
   "headline": "IISの悪用が続き、新たに定例外パッチが出た（NemesIIS側は鍵窃取も判明）。HashiCorp HCP Terraformの侵害が確認された。他の大きな既報案件（Vite・PAN-OS・F5・Fortinet等）は進展が少なく再掲していない。",
   "critical": 1,

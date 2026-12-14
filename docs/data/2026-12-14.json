@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "緊急対応が必要な新規事案はなく、静かな日。NemesIISの続報（侵入後に秘密情報を探索）とSambaの修正版公開が主な話題。全情報源の取得に成功。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "NemesIIS続報",
+      "target": "IIS",
+      "title": "NemesIIS侵入後、AI基盤「ARTEX」でASP.NETのキー等を探索とMicrosoftが報告",
+      "what": "NemesIISの欠陥で侵入したサーバで、攻撃者がAIフレームワークを使い、マシンキーやDB認証情報などの秘密情報を短時間に探索していたとMicrosoftが明らかにした。",
+      "who": "クラシックASP.NETを使うIISサーバの運用者。パッチ適用後もキーが盗まれていれば再侵入の恐れがある。",
+      "action": "パッチ適用に加え、マシンキーとDB認証情報などの秘密情報を更新し、不審なコード実行の痕跡を確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Samba",
+      "target": "ファイル共有",
+      "title": "Samba に深刻な脆弱性、修正版が公開",
+      "what": "Samba の開発チームが脆弱性を修正するセキュリティアップデートを公開した。深刻度は高いとされる。",
+      "who": "Samba を使うファイルサーバ、NAS、Linux/UNIX環境。",
+      "action": "公式の告知で影響バージョンを確認し、修正版へ更新する。",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194113"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "東芝テック複合機",
+      "target": "複合機",
+      "title": "東芝テック製複合機「e-STUDIO」の初期設定に問題、原稿が読み取られる恐れ",
+      "what": "初期設定の問題により、複合機にセットされた原稿を第三者に読み取られる恐れがある。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194128"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "StormBamboo",
+      "target": "標的型攻撃",
+      "title": "中国系グループがネパール・チベット洪水を題材にしたフィッシングでSliverを配布",
+      "what": "中国系とされる攻撃者が、洪水に関する誘い文句でチベット関連組織200超を狙い、攻撃ツールSliverを送り込もうとしている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "1.1.1.1 ベルギー",
+      "target": "DNS",
+      "title": "Cloudflare、ベルギーでの1.1.1.1提供を1月2日に停止",
+      "what": "裁判所の命令を受け、Cloudflare は2027年1月2日にベルギーでの公開DNS 1.1.1.1の提供を終了する。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "GitHub Webhooks",
+      "target": "開発基盤",
+      "title": "GitHub で Webhooks に障害、フェイルオーバーで復旧",
+      "what": "Webhooks が劣化したが、システムのフェイルオーバーにより緩和され、解決済みとなった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "GitHub Status",
+          "url": "https://www.githubstatus.com/incidents/3frb6d8ttxj6"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "CVE-2025-8387",
+      "target": "WordPress",
+      "title": "WordPress の Zombify プラグインに任意ファイルアップロードの脆弱性（CVSS 9.8）",
+      "what": "Zombify プラグインでファイル種別の検証が欠けており、任意のファイルをアップロードされる恐れがある。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2025-8387"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "external-secrets",
+      "target": "Kubernetes",
+      "title": "external-secrets-operator に権限昇格の脆弱性（CVSS 9.9）",
+      "what": "認証済みユーザがsecret管理権限を使って権限昇格できる欠陥が報告された。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2026-130877"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 10
+    }
+  ],
+  "stats": {
+    "items": 28,
+    "clusters": 28
+  }
+}
