@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-15",
+  "headline": "NemesIIS（IIS）の悪用が拡大しEtherscanや米政府機関も被害。Mailbird公式インストーラやPopup Makerなどサプライチェーン攻撃も相次ぎ、国内でははてなブログとNTT西の証明書サービスで侵害が公表された。",
+  "critical": 1,
+  "notable": 9,
+  "other": 12
+ },
+ {
   "date": "2026-12-14",
   "headline": "緊急対応が必要な新規事案はなく、静かな日。NemesIISの続報（侵入後に秘密情報を探索）とSambaの修正版公開が主な話題。全情報源の取得に成功。",
   "critical": 0,
