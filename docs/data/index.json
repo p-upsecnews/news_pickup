@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-16",
+  "headline": "IIS/ASP.NETの「NemesIIS」が自己増殖ワーム化しトレンドマイクロも被害に。vCenterのKEV追加やCitrix NetScaler SVMの攻撃も重なり、本日は公開サーバの修正適用確認を優先したい。",
+  "critical": 3,
+  "notable": 8,
+  "other": 7
+ },
+ {
   "date": "2026-12-15",
   "headline": "NemesIIS（IIS）の悪用が拡大しEtherscanや米政府機関も被害。Mailbird公式インストーラやPopup Makerなどサプライチェーン攻撃も相次ぎ、国内でははてなブログとNTT西の証明書サービスで侵害が公表された。",
   "critical": 1,

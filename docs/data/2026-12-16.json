@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:15:00+09:00",
+  "window_hours": 48,
+  "headline": "IIS/ASP.NETの「NemesIIS」が自己増殖ワーム化しトレンドマイクロも被害に。vCenterのKEV追加やCitrix NetScaler SVMの攻撃も重なり、本日は公開サーバの修正適用確認を優先したい。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "NemesIIS",
+      "target": "IIS/.NET",
+      "title": "NemesIIS：自己増殖ワームが出現、トレンドマイクロも侵害され顧客情報が漏洩",
+      "what": "ASP.NET/IISの認証不要RCE「NemesIIS」を悪用する自己増殖型ワームが確認され、トレンドマイクロも侵害されて顧客情報（パスワード含む）が漏れた。",
+      "who": "パッチ未適用のIIS上でASP.NETアプリを公開している全サーバ。JPCERT/CCも注意喚起済み。",
+      "action": "修正パッチを即時適用し、未適用の公開サーバはIISの外部公開を止める。侵害の痕跡（不審なプロセス・Webシェル）も確認する。",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み",
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194244"
+        },
+        {
+          "name": "JPCERT/CC",
+          "url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "vCenter他",
+      "target": "仮想基盤",
+      "title": "VMware vCenterとONLYOFFICEの脆弱性がKEVに追加、悪用を確認",
+      "what": "CISAがvCenter Serverの認証不備（CVSS 9.8）とONLYOFFICE Workspaceの脆弱性を悪用確認済みとしてKEVに追加した。",
+      "who": "vCenter Server（vmdir）を使う仮想化基盤、Linux上のMonoで動かすONLYOFFICE Workspace。",
+      "action": "各ベンダーの修正版へ更新し、管理インターフェースを外部に公開していないか確認する。",
+      "cves": [
+        "CVE-2026-123903",
+        "CVE-2026-142119"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194258"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "NetScaler SVM",
+      "target": "ADC管理",
+      "title": "Citrix NetScaler SVMの認証バイパスをAIエージェント型攻撃者が悪用",
+      "what": "修正されたばかりのNetScaler SVMの認証バイパス（CVSS 9.4）が悪用され、約6時間で設定情報が窃取されたとDefused Cyberが報告した。",
+      "who": "Citrix NetScaler Service Virtual Machine（SVM）を運用している組織。",
+      "action": "修正版へ更新し、SVMの管理画面を外部に出さない。設定情報が漏れた可能性があれば認証情報を更新する。",
+      "cves": [
+        "CVE-2026-141110"
+      ],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "DEUTZ SerDia",
+      "target": "サプライチェーン",
+      "title": "エンジン診断ソフト「SerDia」の更新基盤が侵害、数百組織に情報窃取マルウェア",
+      "what": "DEUTZ製エンジン診断ソフトSerDiaの更新インフラが乗っ取られ、情報窃取マルウェアが配布された。",
+      "who": "SerDiaを使う整備事業者・メーカーなど数百組織。",
+      "action": "最近の更新を行った端末を調査し、必要に応じて保存パスワードを変更する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Chrome 159/Apple",
+      "target": "ブラウザ/OS",
+      "title": "Chrome 159で悪用済み脆弱性を修正、Appleも347件を修正",
+      "what": "Chrome 159が200件超を修正（Critical 22件）し、悪用が確認された脆弱性も含む。Appleも347件を修正した。",
+      "who": "ChromeとmacOS・iOS等のApple製品の利用者全般。",
+      "action": "Chromeを最新に更新し、Apple製品にも最新アップデートを適用する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194253"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ジョーシス/コロプラ",
+      "target": "SaaS管理",
+      "title": "ジョーシスへの不正アクセスがコロプラへ波及",
+      "what": "SaaS管理サービス「ジョーシス」への不正アクセスが、利用企業のコロプラにも波及した。",
+      "who": "ジョーシス利用企業（連携先の情報が影響を受ける可能性）。",
+      "action": "ジョーシス連携の認証情報・権限を点検し、公表情報を確認する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "HashiCorp",
+      "target": "開発基盤",
+      "title": "HashiCorp、社内開発システムとクラウドへの不正アクセスを検知",
+      "what": "HashiCorpが社内の開発システムとクラウドサービスへの不正アクセスを検知し、利用者に設定・監視の強化を呼びかけた。",
+      "who": "HashiCorp製品（Terraform、Vault等）の利用者。",
+      "action": "公式の案内を確認し、シークレットの棚卸しと監査ログの監視を強化する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Redsys",
+      "target": "決済",
+      "title": "スペインの決済基盤Redsysが侵害、カード約50万件が流出か",
+      "what": "スペインの決済処理事業者Redsysが侵害され、約50万件のカード情報が漏れたと報じられた。",
+      "who": "Redsys経由で決済した欧州のカード利用者・加盟店。",
+      "action": "自社・客先がRedsysを使う場合は影響範囲を確認し、不審な請求に注意する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "FortiOS",
+      "target": "FW/VPN",
+      "title": "FortiOSに4件の脆弱性、一部は修正版待ち",
+      "what": "FortiOSに4件の脆弱性が公表され、一部はまだ修正版が出ていない。",
+      "who": "FortiOSを使うFW/VPN機器。",
+      "action": "修正済みのものは更新し、未修正分は回避策と公式情報を確認する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194124"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "GitLab",
+      "target": "開発基盤",
+      "title": "GitLabが緊急アップデート、同梱ライブラリの脆弱性に対応",
+      "what": "GitLabが同梱ライブラリの脆弱性に対応する緊急更新を公開した。",
+      "who": "セルフホストのGitLab環境。",
+      "action": "最新版へ更新する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194234"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Cisco ASA/FTD",
+      "target": "FW",
+      "title": "Cisco ASA・FTDの修正版が公開予定",
+      "what": "CiscoがASA/FTDの脆弱性に対する修正版を公開予定と案内した。",
+      "who": "Cisco ASA/FTDを使うファイアウォール。",
+      "action": "公開後に速やかに更新できるよう準備し、案内を確認する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194225"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Woolworths",
+      "target": "小売",
+      "title": "豪Woolworthsがサイバー攻撃で約1.8億ドルの売上損失",
+      "what": "サイバー攻撃で店舗の品切れやオンライン販売停止が起き、売上損失が約1.8億ドルに上った。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Barnes & Noble",
+      "target": "小売",
+      "title": "米書店Barnes & Nobleで顧客情報が流出",
+      "what": "委託先の侵害により顧客情報が流出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "0day Rubbish",
+      "target": "研究",
+      "title": "AIで脆弱性を探索する集団が基盤「Plumb」を公開",
+      "what": "AIで見つけた脆弱性をPoC付きで公開してきた集団が、探索用エージェント基盤をGitHubで公開した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "M365なりすまし",
+      "target": "メール",
+      "title": "Microsoft 365の欠陥で100超のブランドを装うなりすましが可能に",
+      "what": "メール認証を回避して100以上のブランドを装える欠陥が報告された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Hostile Harbor",
+      "target": "フィッシング",
+      "title": "フィッシングキットがM365アカウント約2,800件を乗っ取り",
+      "what": "自動化されたフィッシングキットで約2,800のMicrosoft 365アカウントが乗っ取られた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "決済ナビEC-CUBE",
+      "target": "EC",
+      "title": "EC-CUBE向け「決済ナビ」モジュールにクレカ関連情報を平文保存などの脆弱性",
+      "what": "国内ECで使われる決済モジュールに複数の脆弱性があり、カード関連情報の平文保存が指摘された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN40700717/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Firefox拡張",
+      "target": "ブラウザ",
+      "title": "悪意あるFirefox拡張19件が法人ネットバンキング情報を狙う",
+      "what": "法人ネットバンキングのパスワードやワンタイムコードを盗む拡張機能が見つかった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 41
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 21
+    }
+  ],
+  "stats": {
+    "items": 115,
+    "clusters": 102
+  }
+}
