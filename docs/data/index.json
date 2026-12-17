@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-17",
+  "headline": "SAP NetWeaverとFortiWebの悪用、VMwareのランサム悪用が今日の対応候補。Cisco ASA悪用やOracle24Shell、NemesIIS続報も確認を。取得失敗の情報源はなし。",
+  "critical": 3,
+  "notable": 6,
+  "other": 8
+ },
+ {
   "date": "2026-12-16",
   "headline": "IIS/ASP.NETの「NemesIIS」が自己増殖ワーム化しトレンドマイクロも被害に。vCenterのKEV追加やCitrix NetScaler SVMの攻撃も重なり、本日は公開サーバの修正適用確認を優先したい。",
   "critical": 3,

@@ -1,0 +1,500 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T10:10:00+09:00",
+ "window_hours": 48,
+ "headline": "SAP NetWeaverとFortiWebの悪用、VMwareのランサム悪用が今日の対応候補。Cisco ASA悪用やOracle24Shell、NemesIIS続報も確認を。取得失敗の情報源はなし。",
+ "items": [
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "SAP NetWeaver",
+   "target": "業務基盤",
+   "title": "CVSS 10.0のSAP NetWeaver脆弱性が悪用され、特権アカウントが狙われる",
+   "what": "SAP NetWeaverの最大深刻度の脆弱性が実際の攻撃で悪用され、CISA KEVにも追加された。",
+   "who": "SAP NetWeaverを運用している企業（基幹系・業務システム）。",
+   "action": "SAPの修正パッチを直ちに適用し、公開範囲の制限と特権アカウントの不審な動きの確認を行う。",
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "FortiWeb",
+   "target": "WAF",
+   "title": "FortiWebの重大な脆弱性が悪用され、不正な管理者アカウントが作られる",
+   "what": "修正済みのFortiWebの脆弱性を突く攻撃が確認され、攻撃者が管理者アカウントを作成している。",
+   "who": "FortiWebの未更新版を使うWAF利用組織。",
+   "action": "最新版へ更新し、管理者アカウントに見覚えのないものがないか確認する。",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "VMware認証回避",
+   "target": "仮想化基盤",
+   "title": "VMwareの認証回避の脆弱性、ランサムウェア集団による悪用をCISAが警告",
+   "what": "CISAが、VMwareの認証回避の脆弱性がランサムウェア攻撃で悪用されていると警告した。",
+   "who": "VMware製品を運用している組織（仮想化基盤）。",
+   "action": "修正版を適用し、管理画面を外部に公開していないか確認する。",
+   "cves": [],
+   "tags": [
+    "悪用確認済み",
+    "ランサムウェア"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Oracle24Shell",
+   "target": "データベース",
+   "title": "24年前から存在するOracle DBの欠陥「Oracle24Shell」、認証なしでコマンド実行",
+   "what": "Oracle Databaseに長年潜んでいた欠陥で、ログイン不要でサーバ上のコマンドを実行できる。",
+   "who": "Oracle Databaseを使う組織。ネットワークから到達できる環境は特に注意。",
+   "action": "12月のCSPUを適用し、DBへのアクセス元を制限する。",
+   "cves": [
+    "CVE-2026-127506",
+    "CVE-2026-127507",
+    "CVE-2026-127508"
+   ],
+   "tags": [
+    "PoC公開"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Cisco ASA/FTD",
+   "target": "ファイアウォール",
+   "title": "Cisco ASA/FTDの最大深刻度の脆弱性、悪用が確認されKEVに追加",
+   "what": "CiscoのASA・FTDの脆弱性（CVSS 10.0）が攻撃で悪用されていることが確認された。修正版は順次公開予定。",
+   "who": "ASA・FTDを使うファイアウォール／VPN利用組織。",
+   "action": "Ciscoの案内を確認し、修正版の公開後すぐに更新する。それまでは公開範囲を絞る。",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194225"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "NemesIIS続報",
+   "target": "IIS／Trend",
+   "title": "NemesIISの悪用でトレンドマイクロから顧客情報が流出",
+   "what": "IISの脆弱性を悪用するワームの攻撃で、トレンドマイクロが侵害され顧客情報が流出したと報じられた。",
+   "who": "トレンドマイクロの顧客、およびIISサーバの運用者。",
+   "action": "IISサーバの修正を適用し、同社の案内を確認する。",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [
+    "情報漏洩",
+    "悪用確認済み"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194244"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Chrome 159",
+   "target": "PCブラウザ",
+   "title": "「Chrome 159」で236件の脆弱性を修正、うち22件がクリティカル",
+   "what": "Chromeの大型更新で多数の脆弱性が修正された。",
+   "who": "ChromeおよびChromium系ブラウザの利用者全般。",
+   "action": "ブラウザを最新版に更新し、再起動する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194253"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "米保険各社",
+   "target": "金融",
+   "title": "MetLifeなど米保険会社で相次ぎ侵害が判明、Allstateは障害をAI攻撃のせいと説明",
+   "what": "MetLifeやAllstateなど米国の保険各社でサイバー攻撃の被害が相次いで公表された。",
+   "who": "対象各社の契約者・給付ポータル利用者、同業の保険関連企業。",
+   "action": "取引先の保険関連サービスの案内を確認し、不審な連絡に注意する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "お名前.com RS",
+   "target": "国内レンタルサーバ",
+   "title": "お名前.comレンタルサーバーへの不正アクセスについて",
+   "what": "国内の大手レンタルサーバへの不正アクセスが報じられ、経過がまとめられている。",
+   "who": "同サービスの利用者。",
+   "action": "公式の案内を確認し、パスワードの変更や不審なアクセスの確認を行う。",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Hostelworld",
+   "target": "旅行予約",
+   "title": "Hostelworldで予約情報・連絡先が漏えい",
+   "what": "宿泊予約サービスで宿泊客の予約情報と連絡先が流出した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "OMEGA",
+   "target": "高級時計",
+   "title": "高級時計OMEGAが顧客に影響するデータ漏えいを公表",
+   "what": "時計メーカーのOMEGAが顧客情報に関わる漏えいを公表した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "Zyxel/Next.js",
+   "target": "FW・Web",
+   "title": "Zyxel FWとNext.jsの脆弱性がKEVに追加",
+   "what": "Zyxelのファイアウォール（2022年）とVercel Next.js（CVE-2025-29927）の欠陥が悪用確認としてKEVに追加された。",
+   "who": "",
+   "action": "",
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2025-29927"
+   ],
+   "tags": [
+    "KEV"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+    },
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "Veeam VSPC",
+   "target": "バックアップ",
+   "title": "Veeam Service Provider Consoleのパストラバーサルが悪用確認でKEV追加",
+   "what": "Veeamの管理基盤の脆弱性が悪用されている。",
+   "who": "",
+   "action": "",
+   "cves": [
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+   ],
+   "tags": [
+    "KEV"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "KEV追加まとめ",
+   "target": "複数製品",
+   "title": "Chromium・Grafana・Windows・F5 BIG-IP・Tomcatなど多数がKEVに追加",
+   "what": "米CISAが悪用確認済みの脆弱性22件に注意喚起し、18件は3日後が対応期限。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "KEV"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194322"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Redis署名鍵",
+   "target": "開発基盤",
+   "title": "Redisエンジニア2名のGitHubが乗っ取られLinux署名鍵が狙われる",
+   "what": "Redisの開発者アカウントが乗っ取られ、パッケージ署名鍵を狙う攻撃があった。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "サプライチェーン"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Julia CI",
+   "target": "開発基盤",
+   "title": "Juliaの CI環境が侵害され、AWSキーとPyPIトークンが盗まれる",
+   "what": "プログラミング言語JuliaのCI系が侵害され、認証情報が窃取された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "サプライチェーン"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "outage",
+   "keyword": "GitHub/Docker",
+   "target": "開発基盤",
+   "title": "DockerのOutageでGitHubの一部サービスに影響",
+   "what": "Dockerの障害によりGitHubの一部機能が一時影響を受けた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "サービス停止"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "GitHub Status",
+     "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n"
+    }
+   ]
+  }
+ ],
+ "source_status": [
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 24
+  },
+  {
+   "name": "NVD",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 17
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "ITmedia",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "AWS Health",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Cloudflare Status",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "GitHub Status",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "EPSS",
+   "ok": true,
+   "count": 55
+  }
+ ],
+ "stats": {
+  "items": 141,
+  "clusters": 115
+ }
+}
