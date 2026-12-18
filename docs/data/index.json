@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-18",
+  "headline": "Cisco ASA/FTD・Barracuda ESG・Windows HTTP.sysの悪用が確認され、NemesIISは米司法省侵害まで拡大。境界機器とIISを優先して確認を。",
+  "critical": 4,
+  "notable": 7,
+  "other": 12
+ },
+ {
   "date": "2026-12-17",
   "headline": "SAP NetWeaverとFortiWebの悪用、VMwareのランサム悪用が今日の対応候補。Cisco ASA悪用やOracle24Shell、NemesIIS続報も確認を。取得失敗の情報源はなし。",
   "critical": 3,

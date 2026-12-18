@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "Cisco ASA/FTD・Barracuda ESG・Windows HTTP.sysの悪用が確認され、NemesIISは米司法省侵害まで拡大。境界機器とIISを優先して確認を。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "incident",
+      "keyword": "NemesIIS",
+      "target": "IISサーバ",
+      "title": "IISの脆弱性NemesIISで米司法省の緊急通報系が侵害、ランサム展開にも発展",
+      "what": "IISの脆弱性「NemesIIS」を突く攻撃が拡大し、米司法省の危機通信システムからDBバックアップが盗まれたと報じられ、ランサムウェア展開の例も出ている。IPAも注意喚起を出した。",
+      "who": "パッチ未適用、または修正後も侵害済みのままIISを再稼働させたWindowsサーバ。",
+      "action": "修正を適用し、侵害の有無を調査する。侵害済みの可能性がある環境は再構築を検討する。",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み",
+        "ランサムウェア",
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Cisco ASA/FTD",
+      "target": "VPN機器",
+      "title": "Cisco ASA/FTDのVPN RCE（CVSS 10.0）がKEV入り、JPCERT/CCも注意喚起",
+      "what": "認証不要でroot権限のコード実行が可能な脆弱性が攻撃で悪用され、CISA KEVに追加、JPCERT/CCも注意喚起を出した。",
+      "who": "VPN機能を有効にしたCisco ASA・FTDファイアウォール。",
+      "action": "公開済みの修正版へ更新し、未対応の場合はVPN Webサーバの公開を制限して侵害の痕跡を確認する。",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み",
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Barracuda ESG",
+      "target": "メールGW",
+      "title": "Barracuda ESGに認証不要のOSコマンド実行、悪用されroot奪取・ログ消去",
+      "what": "Barracuda Email Security Gatewayの脆弱性が悪用され、root権限の取得やログ削除が確認された。KEVにも掲載。",
+      "who": "Barracuda ESG 9.4.0.033より前のバージョンの利用者。",
+      "action": "修正版へ更新し、侵害の有無とログの欠落を調査する。",
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194356"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "IIS2Bleed",
+      "target": "Windows",
+      "title": "Windows HTTP.sysの情報漏えい「IIS2Bleed」を悪用する攻撃、Microsoftが確認",
+      "what": "HTTP.sysの脆弱性により、認証なしで特権プロセスのメモリ内容を読み取られる。悪用が確認されKEVに追加された。",
+      "who": "HTTP.sysを使うWindows Server／IISを公開している環境。",
+      "action": "Microsoftの更新プログラムを適用する。",
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Drupal",
+      "target": "CMS",
+      "title": "Drupal CoreのJSON:APIに情報漏えい脆弱性、悪用を確認",
+      "what": "JSON:APIモジュールで認証なしに制限情報が取得できる脆弱性が悪用されている。サポート終了直後のDrupal 10にも修正版が出た。",
+      "who": "JSON:APIを有効にしているDrupalサイト。",
+      "action": "修正版へ更新する。更新できない場合はJSON:APIを無効化する。",
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194335"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "PHP 8.6.1他",
+      "target": "Webサーバ",
+      "title": "PHPが定例更新で重大な脆弱性を修正、Apacheでのリモートコード実行も",
+      "what": "PHP 8.6.1・8.5.14・8.4.29・8.3.38・8.2.37を公開。重大度Criticalは5件で、一部はApache環境での認証不要のコード実行につながる。",
+      "who": "PHPを利用するサーバ全般。特にApache連携環境。ただしCriticalは非既定設定が条件。",
+      "action": "最新版へ更新し、設定が該当するか確認する。",
+      "cves": [
+        "CVE-2026-128988",
+        "CVE-2026-129292"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194396"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "VMware ESX他",
+      "target": "仮想基盤",
+      "title": "VMware ESXなど複数製品にクリティカルな脆弱性、修正版公開",
+      "what": "VMware ESXなど複数製品でクリティカルな脆弱性が公表され、修正版が公開された。",
+      "who": "VMware ESX等を使う仮想化基盤。",
+      "action": "Broadcomの案内に従い修正版へ更新する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194393"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Abbott",
+      "target": "医療",
+      "title": "米Abbottで最大1450万人規模の情報漏洩か",
+      "what": "医療機器大手Abbottで約1450万人に影響するデータ漏洩があったと報じられた。",
+      "who": "同社の顧客・利用者。",
+      "action": "公式の通知を確認し、不審な連絡に注意する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Redis",
+      "target": "開発基盤",
+      "title": "Redisの開発系が侵害され顧客DBバックアップが流出、署名鍵狙いの攻撃も",
+      "what": "Redisの開発環境が侵害されて顧客データのバックアップが露出し、エンジニアのGitHubアカウント乗っ取りも報じられた。",
+      "who": "Redis社のサービス・パッケージ利用者。",
+      "action": "公式発表を確認し、パッケージ署名や認証情報の扱いを点検する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Dirty Wrap",
+      "target": "Linux",
+      "title": "主要Linuxディストリビューションで一般ユーザがrootを取れる「Dirty Wrap」",
+      "what": "権限のないユーザがroot権限を得られる脆弱性が主要ディストリビューションで見つかった。",
+      "who": "主要Linuxディストリビューションの利用者。",
+      "action": "各ディストリビューションの修正パッケージを適用する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "other",
+      "keyword": "セコムトラスト",
+      "target": "証明書",
+      "title": "セコムトラストの電子証明書約14万件が失効対象、JPRSやNII分も",
+      "what": "約14万件の電子証明書が失効対象となり、JPRSやNII関連の証明書も含まれる。",
+      "who": "対象の証明書を利用するサイト・システム。",
+      "action": "対象か確認し、再発行・入れ替えを行う。",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194365"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Booking.com",
+      "target": "旅行",
+      "title": "Booking.comが第三者経由の漏洩で本人確認データ露出を警告",
+      "what": "第三者の侵害により本人確認関連データが露出したと警告した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Node.js 26",
+      "target": "Node.js",
+      "title": "Node.js 26のJSON.parseに認証不要RCEの恐れ",
+      "what": "重大なJSON.parseの欠陥により認証なしでコード実行できる可能性が報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "iOS 27.3",
+      "target": "iPhone",
+      "title": "iOS 27.3が137件の脆弱性を修正、悪用確認済みも",
+      "what": "iOS 27.3で137件の脆弱性が修正され、悪用が確認されたものを含む。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194262"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "GitLab",
+      "target": "開発基盤",
+      "title": "GitLabがExifToolの重大欠陥を修正",
+      "what": "細工した画像でコード実行できる欠陥にGitLabが修正を出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Oracle CSPU",
+      "target": "DB/ERP",
+      "title": "Oracleが12月の定例更新で多数の脆弱性を修正",
+      "what": "月例更新で多数の脆弱性が修正された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194378"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Resy",
+      "target": "飲食予約",
+      "title": "予約サービスResyがインシデントでオフライン",
+      "what": "セキュリティインシデントにより予約サービスが停止した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Just MyShop",
+      "target": "国内EC",
+      "title": "ジャストシステムのECサイトで個人情報流出の可能性",
+      "what": "ECサイトで個人情報が流出した可能性があると公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194213"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "SoftBank Air",
+      "target": "国内ルータ",
+      "title": "SoftBank製Airターミナル6にOSコマンドインジェクション",
+      "what": "国内向けルータにOSコマンドインジェクションの脆弱性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN64740097/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Yamaha AP",
+      "target": "国内AP",
+      "title": "ヤマハ製無線LANアクセスポイントに複数の脆弱性",
+      "what": "国内向け無線LANアクセスポイントに複数の脆弱性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN33903110/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "GX Works3",
+      "target": "産業制御",
+      "title": "三菱電機GX Works3に認証回避の脆弱性",
+      "what": "産業制御向けの設定ソフトで認証回避の脆弱性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU91053774/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "GitHub/Docker",
+      "target": "開発基盤",
+      "title": "Docker障害でGitHubの一部サービスに影響",
+      "what": "Docker側の障害によりGitHubの一部サービスが乱れた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "GitHub Status",
+          "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "協会けんぽ",
+      "target": "国内医療",
+      "title": "協会けんぽの委託先が個人情報を再委託先へ提供",
+      "what": "委託先が個人情報を再委託先へ提供していたことが判明した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194349"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 25
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 27
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 44
+    }
+  ],
+  "stats": {
+    "items": 141,
+    "clusters": 114
+  }
+}
