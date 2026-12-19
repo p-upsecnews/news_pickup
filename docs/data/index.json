@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-19",
+  "headline": "Mitel・FortiWeb・SonicWall SMA 1000・Cisco ASA/FTDなど境界機器・通話基盤の悪用が相次ぐ。DrupalとPingAMも悪用が確認され、証明書の失効対応にも注意が必要。",
+  "critical": 4,
+  "notable": 9,
+  "other": 8
+ },
+ {
   "date": "2026-12-18",
   "headline": "Cisco ASA/FTD・Barracuda ESG・Windows HTTP.sysの悪用が確認され、NemesIISは米司法省侵害まで拡大。境界機器とIISを優先して確認を。",
   "critical": 4,

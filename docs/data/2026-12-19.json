@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "Mitel・FortiWeb・SonicWall SMA 1000・Cisco ASA/FTDなど境界機器・通話基盤の悪用が相次ぐ。DrupalとPingAMも悪用が確認され、証明書の失効対応にも注意が必要。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Mitel MiCollab",
+      "target": "通話基盤",
+      "title": "Mitel MiCollab/MiVoiceの脆弱性8件が悪用中、認証不要のコマンド実行を含む",
+      "what": "Mitelが、MiCollabとMiVoice Business仮想版の脆弱性8件で実際に攻撃を受けていると認め、CISAもKEVに追加した。",
+      "who": "MiCollab・MiVoice Business（仮想インスタンス）を使う企業の通話・連携基盤。",
+      "action": "Mitelの修正版へ更新し、管理画面をインターネットに公開していないか確認する。",
+      "cves": [
+        "CVE-2026-146888",
+        "CVE-2026-146868"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Cisco ASA/FTD",
+      "target": "FW・VPN",
+      "title": "Cisco ASA/FTDのヒープ溢れ脆弱性（CVSS 10.0）、JPCERT/CCとIPAが注意喚起",
+      "what": "Cisco Secure Firewall ASAとFTDにCVSS 10.0のバッファーオーバーフローがあり、国内機関が揃って注意喚起を出した。",
+      "who": "ASA・FTDを境界防御やVPNに使う組織。",
+      "action": "Ciscoの修正版に更新し、更新までは管理・VPN用インターフェースの公開範囲を絞る。",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "tags": [
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "JPCERT/CC",
+          "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
+        },
+        {
+          "name": "IPA",
+          "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "FortiWeb",
+      "target": "WAF",
+      "title": "FortiWebの重大脆弱性が悪用、更新後も残る管理者バックドアを設置",
+      "what": "修正されたばかりのFortiWebの重大な欠陥が実際に悪用され、パッチ適用後も残る管理者用バックドアが仕込まれている。",
+      "who": "FortiWebを運用している組織。更新前に侵害された機器は更新だけでは安全にならない。",
+      "action": "修正版へ更新したうえで、不審な管理者アカウントや設定変更がないか点検する。",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "SonicWall SMA",
+      "target": "リモート接続",
+      "title": "SonicWall SMA 1000に認証回避の重大脆弱性、悪用の試みを確認",
+      "what": "SMA 1000の認証回避により、未認証の攻撃者が設定の読み取りやOS乗っ取りを行える可能性があり、悪用の試みも疑われる。",
+      "who": "SMA 1000シリーズをリモートアクセスに使う組織。",
+      "action": "SonicWallの修正版を直ちに適用し、ログに不審なアクセスがないか確認する。",
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "tags": [
+        "悪用確認済み",
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194436"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Drupal続報",
+      "target": "CMS",
+      "title": "Drupalで2件目の悪用、JSON:APIから未認証で非公開データ読み取り",
+      "what": "DrupalのJSON:APIモジュールの欠陥で、未認証の攻撃者が制限データを読めるとして攻撃が始まっている。",
+      "who": "JSON:APIを有効にしたDrupalサイト。",
+      "action": "修正版へ更新し、不要ならJSON:APIを無効化する。",
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194458"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "PingAM",
+      "target": "認証基盤",
+      "title": "Ping Identity PingAMの検証不備が悪用、CISAがKEVに追加",
+      "what": "既定設定のままの自己管理型PingAMで入力検証の不備があり、権限昇格につながる攻撃が確認された。",
+      "who": "自社運用のPingAM（PingIDM連携構成を含む）。",
+      "action": "修正版を適用し、強化（hardening）設定を見直す。",
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Node.js 26",
+      "target": "開発基盤",
+      "title": "Node.js 26のJSON.parseに重大欠陥、未認証でRCEの恐れ",
+      "what": "Node.js 26のJSON.parse()に深刻な欠陥があり、細工したJSONの送信でクラッシュや遠隔コード実行につながり得る。",
+      "who": "Node.js 26系でJSONを受け付けるアプリケーション。",
+      "action": "開発元の修正版に更新する。",
+      "cves": [
+        "CVE-2026-143945"
+      ],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JPCERT/CC",
+          "url": "https://www.jpcert.or.jp/at/2026/at260041.html"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194426"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "1Password",
+      "target": "パスワード管理",
+      "title": "1Password侵害は偽の面接が発端、開発者のトークン窃取で顧客データ流出",
+      "what": "開発者が偽の採用面接でマルウェアに感染し、GitHubのトークンを盗まれて未審査コードの投入と顧客アカウント情報の取得に至った。",
+      "who": "1Passwordの顧客と、同様の標的型採用詐欺を受け得る開発者。",
+      "action": "利用者は同社の案内を確認する。開発者向けに面接を装った攻撃への注意を共有する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Quest Diag.",
+      "target": "医療",
+      "title": "米Quest Diagnosticsで患者245万人分の医療情報が流出",
+      "what": "10月に公表された侵害で、患者の個人情報と医療情報が約245万人分流出したことが確定した。",
+      "who": "同社の検査を受けた米国の患者。",
+      "action": "取引先に該当があれば、通知内容と影響範囲を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "ServiceNow",
+      "target": "SaaS基盤",
+      "title": "ServiceNow AI Platformの重大欠陥が悪用、未認証でコード実行",
+      "what": "ServiceNowが3件の欠陥を修正し、うち重大な1件は未認証でコード実行でき、攻撃で悪用されている。",
+      "who": "自社ホスト型のServiceNow AI Platform利用組織。",
+      "action": "修正を適用し、クラウド版は提供元の対応状況を確認する。",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Acronis/cPanel",
+      "target": "ホスティング",
+      "title": "cPanel向けAcronis Backupの欠陥2件が追加で悪用",
+      "what": "cPanel/WHM用のAcronis Backupプラグインの欠陥が、限定的な標的型攻撃で追加で悪用された。",
+      "who": "cPanel/WHMにAcronis Backupを導入しているホスティング事業者。",
+      "action": "プラグインを最新版に更新し、権限昇格の痕跡を確認する。",
+      "cves": [
+        "CVE-2026-152079",
+        "CVE-2026-152070"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "証明書一斉失効",
+      "target": "証明書",
+      "title": "セコムトラストの証明書約14万件が失効、JPRSは一部を22日に延期",
+      "what": "シリアル番号の不備で電子証明書約14万件が失効対象となり、JPRSのサーバ証明書の一斉失効は一部が22日へ延期された。",
+      "who": "セコムトラスト発行の証明書を使うサイトや機器の管理者。",
+      "action": "証明書を確認し、失効前に再発行品へ差し替える。",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194365"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "outage",
+      "keyword": "Azure障害",
+      "target": "クラウド",
+      "title": "Microsoftのセキュリティスキャンが引き金で大規模なAzure障害",
+      "what": "Microsoft自身のセキュリティスキャンが原因で、Azureに大きな障害が起きたと報じられた。",
+      "who": "Azureを使うサービス全般。",
+      "action": "自社サービスへの影響があれば、障害報告を確認して再発防止に反映する。",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Deloitte",
+      "target": "会計・給与",
+      "title": "Deloitteで従業員約39万人分の給与関連情報が流出",
+      "what": "Deloitteの侵害により、約39万人の従業員の給与関連データが流出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "米司法省警報",
+      "target": "政府",
+      "title": "米司法省の緊急警報システムが侵入される",
+      "what": "AI支援の攻撃ツールで米司法省の緊急警報システムが侵害されたと報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ポーランドGS",
+      "target": "エネルギー",
+      "title": "ポーランドのエネルギー大手にサイバー攻撃、給油所の販売に支障",
+      "what": "ポーランドのエネルギー大手が攻撃を受け、ガソリンスタンドの販売業務が妨げられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "FreshBooks",
+      "target": "会計SaaS",
+      "title": "FreshBooks、セキュリティ上の脅威を受け一時オフライン",
+      "what": "会計サービスのFreshBooksが脅威を受けてプラットフォームを停止した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "LiteLLM",
+      "target": "AI基盤",
+      "title": "LiteLLM Proxyに管理者乗っ取りとAPIキー窃取の重大欠陥",
+      "what": "LiteLLM Proxyの重大な欠陥により、管理者権限の奪取とAIプロバイダのAPIキー窃取が可能になる。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "コナミスタイル",
+      "target": "EC",
+      "title": "「コナミスタイル」で登録者や配送先が流出した可能性",
+      "what": "ECサイトで登録者情報や配送先情報が流出した可能性がある。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194414"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "北陸電力G会社",
+      "target": "電力",
+      "title": "北陸電力グループ会社の申込システムから本人確認書類が流出",
+      "what": "サービス申込システムから本人確認書類が流出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194020"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "macOS更新",
+      "target": "OS",
+      "title": "macOSの更新で200件超の脆弱性を修正",
+      "what": "AppleがmacOSの更新で200件を超える脆弱性を修正した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194391"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 13
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 17
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 27
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 37
+    }
+  ],
+  "stats": {
+    "items": 120,
+    "clusters": 91
+  }
+}
