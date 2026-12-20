@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-20",
+  "headline": "週末で新規の緊急事案は少なめ。昨日掲載のMitel・Barracuda・SonicWall・Drupalなど悪用確認済みの脆弱性は引き続き対応が必要で、新規ではコナミスタイルの流出規模拡大（最大224万件）とApache Traffic Serverの39件修正が目立つ。取得失敗の情報源はなし。",
+  "critical": 0,
+  "notable": 4,
+  "other": 5
+ },
+ {
   "date": "2026-12-19",
   "headline": "Mitel・FortiWeb・SonicWall SMA 1000・Cisco ASA/FTDなど境界機器・通話基盤の悪用が相次ぐ。DrupalとPingAMも悪用が確認され、証明書の失効対応にも注意が必要。",
   "critical": 4,

@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "週末で新規の緊急事案は少なめ。昨日掲載のMitel・Barracuda・SonicWall・Drupalなど悪用確認済みの脆弱性は引き続き対応が必要で、新規ではコナミスタイルの流出規模拡大（最大224万件）とApache Traffic Serverの39件修正が目立つ。取得失敗の情報源はなし。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "コナミスタイル",
+      "target": "国内EC",
+      "title": "「コナミスタイル」の不正アクセス、流出対象は最大224万アカウントに拡大",
+      "what": "コナミの通販サイトが不正アクセスを受け、2003年以降の会員データを保管する基盤に侵入され、影響は最大約224万アカウントと判明した。",
+      "who": "コナミスタイルの会員（2003年以降の登録者を含む）。",
+      "action": "利用者は同じパスワードを使い回していないか確認し、不審なメールや配送連絡に注意する。",
+      "cves": [],
+      "tags": [],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194414"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Apache TS",
+      "target": "プロキシ",
+      "title": "Apache Traffic Serverが39件の脆弱性を修正、CVSS 10.0のリクエスト密輸を含む",
+      "what": "Apache Traffic Serverで39件の欠陥が修正され、うち2件はプロキシをすり抜けて隠したリクエストを通せる最高深刻度のもの。",
+      "who": "Apache Traffic Serverをリバースプロキシ・CDNとして使う事業者や企業。",
+      "action": "最新の修正版へ更新し、更新できない間はプロキシ背後の認証・アクセス制御を見直す。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Linux TCP",
+      "target": "Linuxカーネル",
+      "title": "Linuxカーネルの重大なTCP欠陥、通常のTCP接続1本で発動可能と判明",
+      "what": "GoogleのProject Zero研究者が、Linuxカーネルの重大な欠陥をMultipath TCPなしでも通常のTCP接続1本で発動できることを示した。",
+      "who": "LinuxカーネルのTCP機能を使うサーバ全般。",
+      "action": "ディストリビューションの修正版カーネルを確認して適用する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "偽修正コメント",
+      "target": "開発基盤",
+      "title": "GitHubのIssueに偽の修正案を投稿しマルウェアを仕込む手口、CodexやClaude Codeのリポジトリでも確認",
+      "what": "攻撃者がバグ報告へ細工した偽の修正案を返信し、PowerShellコマンドを実行させてマルウェアに感染させている。",
+      "who": "GitHubのIssueで見つけた手順をそのまま実行する開発者。",
+      "action": "Issueのコメントに書かれたコマンドは内容を理解するまで実行しない。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "VMware K8s",
+      "target": "仮想基盤",
+      "title": "VMware製品にKubernetes由来のクリティカル脆弱性、パッチ前の回避策を案内",
+      "what": "BroadcomがKubernetes由来の脆弱性が複数のVMware製品に影響すると公表し、修正前の回避策を案内した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": "",
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194446"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Chrome更新",
+      "target": "PCブラウザ",
+      "title": "Chromeにセキュリティ更新、クリティカルの脆弱性を含む",
+      "what": "Googleが前回から2日でデスクトップ版Chromeを更新し、クリティカルの脆弱性を修正した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": "",
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194409"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "SUOMIRAT",
+      "target": "マルウェア",
+      "title": "Rust製バックドア「SUOMIRAT」、ClickFix攻撃で拡散",
+      "what": "ワーム機能を持つRust製の新しいバックドアが、ClickFix型の攻撃で配布されている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": "",
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "偽メディアサイト",
+      "target": "標的型攻撃",
+      "title": "イラン系とみられる攻撃者、偽のシンクタンク・報道サイトでバックドアを配布",
+      "what": "Atlantic CouncilやCBS Newsを装った偽サイトでバックドアを配る攻撃が確認された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": "",
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "偽Meta Museアプリ",
+      "target": "iOS",
+      "title": "App Storeの偽「Meta Muse」アプリ5本、2要素認証下でもFacebookアカウントを乗っ取り",
+      "what": "App Store上の偽アプリ5本がFacebookアカウントを乗っ取る事例が報告された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": "",
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 26
+    }
+  ],
+  "stats": {
+    "items": 75,
+    "clusters": 67
+  }
+}
