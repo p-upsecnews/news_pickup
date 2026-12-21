@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "新規の🔴はMitel MiCollabの悪用済み8件のKEV追加（続報）のみ。1Passwordの調査結果公表とTRENDnet APのPoC公開脆弱性が新規の注目点で、他は前日までの続報が中心。取得失敗の情報源はなし。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Mitel MiCollab",
+      "target": "通話基盤",
+      "title": "Mitel MiCollabの悪用済み脆弱性8件がCISA KEVに追加、3日以内の対処を要請",
+      "what": "MiCollabの悪用が確認された8件の欠陥が、CISAのKEVカタログにまとめて追加された。",
+      "who": "MiCollab（ユニファイドコミュニケーション基盤）を運用している組織。",
+      "action": "ベンダーの修正版を直ちに適用し、外部公開している場合は侵害の痕跡を確認する。",
+      "cves": [],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "1Password",
+      "target": "SaaS",
+      "title": "1Password、不正アクセスの調査結果を公表 保管庫の流出なし",
+      "what": "偽の採用面接を装う攻撃が発端で、GitHubトークンが悪用され一部顧客の氏名・メールアドレスが流出した。",
+      "who": "一部の1Password顧客。暗号化された保管庫やパスワードへの影響はないとされる。",
+      "action": "フィッシング（偽の連絡）に注意し、開発者向けトークンの権限と保管方法を見直す。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "TRENDnet AP",
+      "target": "無線AP",
+      "title": "TRENDnet TEW-921DAPに認証不備・コマンド注入が多数、PoC公開でベンダー未対応",
+      "what": "TEW-921DAPに遠隔から悪用可能なOSコマンド注入や認証欠如の脆弱性が複数公開され、攻略コードも出回っている。",
+      "who": "TRENDnet TEW-921DAPを使用している組織・拠点。",
+      "action": "管理画面を外部公開しない。ネットワーク分離を行い、代替機への置き換えも検討する。",
+      "cves": [
+        "CVE-2026-155981",
+        "CVE-2026-155980",
+        "CVE-2026-155983",
+        "CVE-2026-155984"
+      ],
+      "tags": [
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155981"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Linksys MR6350",
+      "target": "ルータ",
+      "title": "Linksys MR6350にOSコマンド注入の脆弱性、PoC公開",
+      "what": "遠隔から悪用できるコマンド注入が公開され、攻略コードも出ている。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2026-155989"
+      ],
+      "tags": [
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155989"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "SonicWall ESA",
+      "target": "メール対策",
+      "title": "SonicWall Email Securityに判定結果改ざん等の脆弱性",
+      "what": "検体の判定結果を改ざんされたり、機密情報を取得されたりするおそれがある。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194376"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Cente MQTTc",
+      "target": "IoT機器",
+      "title": "Cente MQTTcに境界外読み取りの脆弱性（JVN）",
+      "what": "DMG MORI Digital開発のCente MQTTcに境界外読み取りの脆弱性が見つかった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU99894117/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "Cloudflare GRU",
+      "target": "CDN",
+      "title": "Cloudflare、サンパウロで約1日のネットワーク性能問題（復旧済み）",
+      "what": "ブラジル・サンパウロ拠点で性能低下が発生し、20日に解消した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Sector16",
+      "target": "制御系",
+      "title": "露政府系グループとエネルギー施設を攻撃した男に禁錮100か月",
+      "what": "米国の石油・ガス施設への攻撃に関与した人物に実刑判決が出た。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 25
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 22
+    }
+  ],
+  "stats": {
+    "items": 42,
+    "clusters": 41
+  }
+}
