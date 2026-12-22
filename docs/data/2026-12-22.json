@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "Keycloakの認証バイパスが悪用され、Ivantiはクラウド型ITSMを停止（連携認証情報の窃取）。国内では損保ジャパン最大2757万件、NTT西日本の大学証明書サービス12万人分の漏えいが目立つ。取得失敗の情報源はなし。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Keycloak",
+      "target": "認証基盤",
+      "title": "Keycloakの認証バイパス脆弱性が悪用され、管理者含むアカウント乗っ取りの報告",
+      "what": "Keycloakの重大な認証バイパスが攻撃で悪用され、パスワードもMFAも不要でアカウントを奪取されると報じられている。",
+      "who": "Keycloak をSSO・ID基盤として使う組織（管理者アカウントも対象）。",
+      "action": "公式の修正版へ更新し、管理コンソールの公開範囲とセッション・不審ログインを確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "incident",
+      "keyword": "Ivanti ITSM",
+      "target": "クラウドSaaS",
+      "title": "Ivanti、顧客が預けた認証情報の窃取を受けクラウドITSMを停止",
+      "what": "Ivantiのクラウド型ITSMで、顧客が連携用に共有した認証情報のDBに攻撃者がアクセスし、一部顧客環境への不正利用も確認された。",
+      "who": "Ivanti クラウドITSMを利用し、外部システムの認証情報を連携している組織。",
+      "action": "ITSMに登録した連携用の認証情報・APIキーを全て失効・再発行し、関連システムのログを確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン",
+        "情報漏洩",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "損保ジャパン",
+      "target": "国内金融",
+      "title": "損保ジャパン、委託先経由で最大2757万件の顧客情報漏えいの恐れ",
+      "what": "外部委託先のアンケートシステムへの不正アクセスで、顧客情報が最大約2757万件漏えいした可能性があり、同じ委託先で2度目の被害となる。",
+      "who": "損保ジャパンの顧客と、同委託先を使う企業。健康情報を含む回答もある。",
+      "action": "自社の委託先アンケート・外部システムの管理状況を点検し、顧客は不審な連絡に注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "NTT西 証明書",
+      "target": "国内大学",
+      "title": "NTT西日本の大学向け証明書発行サービスに不正アクセス、9大学12万人分が流出",
+      "what": "コンビニ受取の証明書発行サービスが侵害され、9大学約12万人分の情報が漏えいし、サービスは緊急停止された。",
+      "who": "同サービスを使う大学の学生・卒業生。",
+      "action": "対象大学の通知を確認し、不審なメールや連絡に注意する。同種の委託サービスの権限と監視を見直す。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004247/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Gemini CLI他CI",
+      "target": "開発基盤",
+      "title": "未マージのプルリクでGemini CLIなどのビルドに攻撃コードが実行される",
+      "what": "OSSのCIが未マージのプルリクエストのコードを実行する設定の弱点を突かれ、Gemini CLI、tRPCなど複数プロジェクトで攻撃者のコードが走った。",
+      "who": "GitHub Actions等でPR起点のワークフローを使う開発プロジェクト。",
+      "action": "PR起点ワークフローの権限とシークレット露出を点検し、不審なビルドがないか履歴を確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "other",
+      "keyword": "証明書失効",
+      "target": "証明書",
+      "title": "サーバ証明書の一斉失効、一部が22日に延期（JPRS）",
+      "what": "JPRSが、サーバ証明書の一斉失効の一部を22日に延期すると案内した。重要インフラ等への影響が懸念されている。",
+      "who": "対象の証明書を使う国内のWebサイト・システム運用者。",
+      "action": "対象証明書の失効日を確認し、再発行と入替えを済ませる。",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "ConnectWise",
+      "target": "バックアップ",
+      "title": "ConnectWiseのバックアップ製品に認証回避の深刻な脆弱性",
+      "what": "ConnectWiseのバックアップ製品に、認証を回避される恐れのある深刻な脆弱性が見つかった。",
+      "who": "当該バックアップ製品を使う企業・MSP。",
+      "action": "ベンダー情報を確認して修正版へ更新し、管理画面の公開を制限する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194509"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Yazio",
+      "target": "食事管理アプリ",
+      "title": "カロリー管理アプリYazioで約2650万人分の個人情報が流出",
+      "what": "内部のデータ分析環境が侵害され、2600万人超の利用者の個人情報が流出した。",
+      "who": "Yazioの利用者。",
+      "action": "同じパスワードを使い回していれば変更し、フィッシングに注意する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "英HMRC",
+      "target": "英税務当局",
+      "title": "英国税務当局HMRCで850万人に影響、既知のWebLogic脆弱性が原因",
+      "what": "2023年に既知のOracle WebLogic脆弱性が未修正のまま侵害され、850万人に影響したと公表された。",
+      "who": "HMRCの納税者。WebLogicを使う組織にも教訓となる。",
+      "action": "WebLogicの既知脆弱性が未適用でないか棚卸しして適用する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "偽AIスキル",
+      "target": "AIエージェント",
+      "title": "skills.shに約5000件の偽AIエージェントスキル、Windows用情報窃取マルウェアを配布",
+      "what": "AIコーディングエージェント向けスキルのディレクトリに偽スキルが大量に投入され、ランキングを操作して情報窃取マルウェアを広めていた。",
+      "who": "AIコーディングエージェントのスキルを導入する開発者。",
+      "action": "素性不明のスキルを入れない。導入済みなら出所を確認し、必要なら認証情報を更新する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Guitar Center",
+      "target": "米小売",
+      "title": "Guitar Centerで約440万人に影響、決済カード情報が流出",
+      "what": "米楽器小売Guitar Centerが約440万人に影響したと州当局に報告した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Nestlé",
+      "target": "食品",
+      "title": "ネスレの約100万アカウントの情報が流出（HIBPが報告）",
+      "what": "ネスレのシステム侵害で約100万アカウントのメールアドレス等が盗まれたとHIBPが報告した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Coinbase KYC",
+      "target": "暗号資産",
+      "title": "Coinbase、本人確認委託先AU10TIXの侵害でKYC情報が流出",
+      "what": "Coinbaseが、本人確認委託先AU10TIXの侵害により一部顧客のKYC情報が流出したと公表した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サプライチェーン",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Eurostar",
+      "target": "欧州鉄道",
+      "title": "欧州の鉄道Eurostarで顧客情報が流出",
+      "what": "Eurostarがハッカーにより顧客情報が盗まれたと公表した（件数は未公表）。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ラコステ",
+      "target": "国内EC",
+      "title": "ラコステジャパンの通販サイトで個人情報が流出",
+      "what": "ラコステジャパンの公式通販で顧客情報が流出した。大半は2013年以前のデータ。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194208"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Snipe-IT",
+      "target": "資産管理",
+      "title": "Snipe-ITに認証回避の脆弱性（CVSS 9.3）",
+      "what": "Snipe-IT 8.8.1未満で、HTTPヘッダ偽装により認証なしで任意ユーザとしてログインできる。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2026-156125"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Google Messages",
+      "target": "Android",
+      "title": "Google MessagesのRCS添付の脆弱性がゼロクリックRCEに連鎖",
+      "what": "研究者がRCS添付ファイルの欠陥を連鎖させ、Google Messagesでゼロクリックのコード実行を実証した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Dell ThinOS",
+      "target": "シンクライアント",
+      "title": "Dell ThinOSに深刻な脆弱性、10月の更新で対処済み",
+      "what": "Dell ThinOSの深刻な脆弱性が公表された。10月の更新で対処済み。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194501"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "mackerel-agent",
+      "target": "監視エージェント",
+      "title": "mackerel-agentにアクセス制限不備の脆弱性（JVN）",
+      "what": "はてなのmackerel-agentにアクセス制限不備の脆弱性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU96673373/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "LastPass",
+      "target": "パスワード管理",
+      "title": "LastPassがマスターパスワードを狙う新たなフィッシングを警告",
+      "what": "LastPassが、マスターパスワードを狙う新たなフィッシングキャンペーンを警告した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ARTEX",
+      "target": "米半導体・政府",
+      "title": "AI活用の攻撃「ARTEX」が米半導体企業・連邦機関を標的に",
+      "what": "AIを活用した攻撃「ARTEX」が米国の半導体企業や連邦機関を狙っていると報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 32
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 24
+    }
+  ],
+  "stats": {
+    "items": 80,
+    "clusters": 78
+  }
+}

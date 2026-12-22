@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-22",
+  "headline": "Keycloakの認証バイパスが悪用され、Ivantiはクラウド型ITSMを停止（連携認証情報の窃取）。国内では損保ジャパン最大2757万件、NTT西日本の大学証明書サービス12万人分の漏えいが目立つ。取得失敗の情報源はなし。",
+  "critical": 2,
+  "notable": 8,
+  "other": 11
+ },
+ {
   "date": "2026-12-21",
   "headline": "新規の🔴はMitel MiCollabの悪用済み8件のKEV追加（続報）のみ。1Passwordの調査結果公表とTRENDnet APのPoC公開脆弱性が新規の注目点で、他は前日までの続報が中心。取得失敗の情報源はなし。",
   "critical": 1,
