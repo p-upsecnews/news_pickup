@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "国内ではMovable Typeの悪用確認済み脆弱性（JPCERT/CC・IPA注意喚起）と、CISA KEVに追加されたiOS・ServiceNowが最優先。Ivanti関連はMicrosoftがAI支援攻撃と関連付ける続報、PyMilvusやClickDimensionsなどサプライチェーン系の事案も続く。取得失敗の情報源はなし。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Movable Type",
+      "target": "CMS",
+      "title": "Movable Typeの脆弱性4件、Data APIの情報漏えいは悪用を観測（今月2度目）",
+      "what": "シックス・アパートがMovable Typeの脆弱性4件を修正し、うちData APIの情報漏えい脆弱性(CVE-2026-144980)で攻撃を観測したと公表した。",
+      "who": "Movable Typeを利用するWebサイト（国内の企業・自治体サイトを含む）。",
+      "action": "最新版へ更新し、更新できない場合はData APIの無効化やアクセス制限を検討する。JPCERT/CCとIPAも注意喚起を出している。",
+      "cves": [
+        "CVE-2026-139968",
+        "CVE-2026-144980",
+        "CVE-2026-150519",
+        "CVE-2026-154040"
+      ],
+      "tags": [
+        "悪用確認済み",
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194555"
+        },
+        {
+          "name": "JPCERT/CC",
+          "url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+        },
+        {
+          "name": "IPA",
+          "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "iOS/ServiceNow",
+      "target": "スマホ/SaaS",
+      "title": "AppleのiOSゼロデイとServiceNowの認証不要RCEがKEVに追加、悪用確認",
+      "what": "CISAが悪用確認済みとしてiOS/iPadOSのMobileBackup脆弱性(CVE-2026-145459)とServiceNow AI Platformのサンドボックス回避RCE(CVE-2026-138442)をKEVに追加した。",
+      "who": "iPhone/iPad利用者、およびServiceNow AI Platformを運用する組織。国内では旧iOSで三井住友銀行アプリの不正送金被害も報じられている。",
+      "action": "iOS/iPadOSを最新版に更新する。ServiceNowはベンダーの修正を適用し、未適用なら公開範囲の制限を検討する。",
+      "cves": [
+        "CVE-2026-145459",
+        "CVE-2026-138442"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み",
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194588"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Ivanti ITSM",
+      "target": "SaaS",
+      "title": "Ivantiクラウド停止の続報、Microsoftが「AI支援とみられる攻撃」と関連付け",
+      "what": "IvantiがクラウドITSMを停止した件で、Microsoftが窃取された認証情報の悪用を疑わしいAI支援キャンペーン(Storm-3429)と関連付けたと報じられた。",
+      "who": "Ivanti クラウドITSMの利用組織と、連携先のMicrosoft環境。",
+      "action": "連携用の認証情報・トークンを無効化して再発行し、不審なサインインを確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン",
+        "サービス停止"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "PyMilvus",
+      "target": "Python環境",
+      "title": "PyMilvusのリリース経路が悪用され、クラウド・AI開発者の認証情報を狙う攻撃",
+      "what": "PyMilvusのリリースパイプラインが悪用され、開発者のクラウド認証情報を狙う不正なコードが配布されたと報じられた。",
+      "who": "PyMilvusを利用するPython/AI開発環境。",
+      "action": "該当期間に導入した場合は認証情報をローテーションし、導入バージョンを確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ClickDimensions",
+      "target": "SaaS",
+      "title": "ClickDimensionsが停止、18テナントでアプリのシークレットが悪用",
+      "what": "Microsoft Dynamics連携のClickDimensionsがアプリのシークレット悪用を受けて基盤を停止した。",
+      "who": "ClickDimensionsを利用しMicrosoft 365/Dynamicsと連携している組織。",
+      "action": "連携アプリの資格情報を再発行し、アクセスログを確認する。",
+      "cves": [],
+      "tags": [
+        "サービス停止",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Sompo",
+      "target": "国内保険",
+      "title": "損保ジャパン、委託先経由の漏えい最大2757万件（同じ委託先で2度目）",
+      "what": "損保ジャパンが同じ委託先で2度目の不正アクセスにより最大2757万件が漏えいした可能性を公表した。",
+      "who": "同社の顧客。委託先管理を行う金融・保険業界。",
+      "action": "委託先のセキュリティ評価と契約・監査の見直しを行う。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Yazio",
+      "target": "ヘルスアプリ",
+      "title": "カロリー管理アプリYazio、約2650万人分のデータ流出が正式に判明",
+      "what": "Yazioが不正アクセスで約2650万人のユーザー情報が流出したことを確認した。",
+      "who": "Yazioの利用者。",
+      "action": "同サービスのパスワードを変更し、同じパスワードを使い回していないか確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Dicker Data",
+      "target": "MSP",
+      "title": "Microsoftクラウドパートナーのチャネル企業Dicker Dataが侵害される",
+      "what": "Microsoftクラウドパートナーの環境がハッカーに侵害されたと報じられた。",
+      "who": "同社経由でMicrosoftクラウドを調達している再販事業者・顧客。",
+      "action": "パートナー経由の管理権限（GDAP等）と不審な操作を確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Webmin",
+      "target": "管理ツール",
+      "title": "システム管理ツールWebminに認証回避の脆弱性",
+      "what": "Webminに認証を回避できる脆弱性が公表され、修正版が出ている。",
+      "who": "Webminを運用するサーバ管理者。",
+      "action": "修正版へ更新し、管理画面を外部に公開しない。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194534"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "OpenWrt",
+      "target": "ルータ",
+      "title": "OpenWrtに13年前から存在するWeb管理画面の脆弱性、root奪取の恐れ",
+      "what": "OpenWrtのルータ管理画面の脆弱性が修正され、攻撃者がroot権限を得られる恐れがある。",
+      "who": "OpenWrt搭載のルータ・ネットワーク機器。",
+      "action": "修正版へ更新し、管理画面をWAN側に公開しない。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "NHK ONE",
+      "target": "国内放送",
+      "title": "NHK ONEへの不正アクセス",
+      "what": "NHK ONEで不正アクセスが発生した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "マイナポータル",
+      "target": "国内行政",
+      "title": "マイナポータル関連システムへの不正アクセス",
+      "what": "マイナポータル関連システムで不正アクセスが報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Nestle",
+      "target": "食品",
+      "title": "Nestleで約100万件のメールアドレスが流出",
+      "what": "Nestleのデータ侵害で約100万件のメールアドレスが露出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "USPS",
+      "target": "郵便",
+      "title": "米USPSがサイバー攻撃を確認",
+      "what": "攻撃グループ「The Cabal」がデータ窃取を主張し、USPSが攻撃を確認した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Coinbase",
+      "target": "暗号資産",
+      "title": "Coinbase、委託先経由でKYC情報が流出",
+      "what": "委託先の侵害によりKYC確認情報が露出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "W3C",
+      "target": "Web標準",
+      "title": "W3CのHTML Validator脆弱性で侵害、ハッシュ窃取",
+      "what": "HTML Validatorの重大な脆弱性が悪用されアカウントのパスワードハッシュが盗まれた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "ShinyHunters",
+      "target": "犯罪組織",
+      "title": "ShinyHunters関係者2名を米国が起訴",
+      "what": "フランスで拘束された2名が起訴され、起訴状が公開された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Samba",
+      "target": "ファイル共有",
+      "title": "Sambaが今月2度目のセキュリティ更新",
+      "what": "深刻な脆弱性などを修正した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194582"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "ヤマハAP",
+      "target": "無線LAN",
+      "title": "ヤマハ製無線LANアクセスポイント7モデルに脆弱性",
+      "what": "7モデルに脆弱性が見つかった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194515"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "OpenSSL",
+      "target": "暗号基盤",
+      "title": "OpenSSLの脆弱性アップデート（12/22）",
+      "what": "OpenSSLが脆弱性修正のアップデートを公開した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU99579794/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Netezza",
+      "target": "DWH",
+      "title": "IBM系Netezza Applianceで200件超の脆弱性を修正",
+      "what": "200件を超える脆弱性が修正された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194507"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 36
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 20
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 22
+    }
+  ],
+  "stats": {
+    "items": 119,
+    "clusters": 106
+  }
+}
