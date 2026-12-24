@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-24",
+  "headline": "Movable TypeはRCEもKEV入りし、ServiceNowのゼロデイ悪用もベンダーが正式警告。Trellix HXやQuantum CatDVの悪用、決済スクリプト改ざん、NHK ONE不正アクセスも注目。",
+  "critical": 2,
+  "notable": 9,
+  "other": 14
+ },
+ {
   "date": "2026-12-23",
   "headline": "国内ではMovable Typeの悪用確認済み脆弱性（JPCERT/CC・IPA注意喚起）と、CISA KEVに追加されたiOS・ServiceNowが最優先。Ivanti関連はMicrosoftがAI支援攻撃と関連付ける続報、PyMilvusやClickDimensionsなどサプライチェーン系の事案も続く。取得失敗の情報源はなし。",
   "critical": 2,

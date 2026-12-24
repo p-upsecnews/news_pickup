@@ -1,0 +1,623 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T10:10:00+09:00",
+ "window_hours": 48,
+ "headline": "Movable TypeはRCEもKEV入りし、ServiceNowのゼロデイ悪用もベンダーが正式警告。Trellix HXやQuantum CatDVの悪用、決済スクリプト改ざん、NHK ONE不正アクセスも注目。",
+ "items": [
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "Movable Type",
+   "target": "CMS",
+   "title": "Movable Type、認証不要のOSコマンド実行（mt-wizard.cgi）もKEVに追加",
+   "what": "Movable Typeで先に悪用が確認されたData APIの情報漏えいに加え、認証不要でOSコマンドを実行できる脆弱性もCISAのKEVに追加された。",
+   "who": "Movable Typeを運用しているサイト（国内の企業・自治体サイトに多い）。",
+   "action": "修正版（シックス・アパートが12/22に公開）へ更新し、mt-wizard.cgi の削除・アクセス制限も確認する。",
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み",
+    "国内"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112"
+    },
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    }
+   ]
+  },
+  {
+   "level": "critical",
+   "kind": "vulnerability",
+   "keyword": "ServiceNow",
+   "target": "業務基盤",
+   "title": "ServiceNow AI Platformのゼロデイ悪用、ベンダーが顧客に警告",
+   "what": "ServiceNowが、認証不要でサンドボックスを回避しコードを実行できる脆弱性が実際に悪用されていると顧客に通知し、CISAも至急の適用を呼びかけた。",
+   "who": "ServiceNow AI Platformを利用する企業（自社運用・クラウド双方）。",
+   "action": "ベンダー提供のパッチ／ホットフィックスを直ちに適用し、不審なアクセスや設定変更の痕跡を確認する。",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194593"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Trellix HX",
+   "target": "セキュリティ製品",
+   "title": "Trellix HXアプライアンスに重大な脆弱性3件、ゼロデイ攻撃との関連",
+   "what": "TrellixがHXアプライアンスの重大な脆弱性3件を修正した。修正前に一部が悪用された可能性があるが、範囲は不明。",
+   "who": "Trellix HXアプライアンスの利用組織。",
+   "action": "最新の修正版へ更新し、管理画面の公開有無とログを確認する。",
+   "cves": [],
+   "tags": [
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Quantum CatDV",
+   "target": "映像管理",
+   "title": "Quantum CatDV ServerがKEVに追加、認証不要で管理者作成も",
+   "what": "映像資産管理のCatDV Serverで、認証なしに管理者アカウントを作成できる欠陥などが悪用されているとしてKEVに追加された。",
+   "who": "CatDV Serverを使う制作・放送関連組織。",
+   "action": "ベンダーの修正版へ更新し、不審な管理者アカウントがないか確認する。",
+   "cves": [
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "tags": [
+    "KEV",
+    "悪用確認済み"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "DigiCert他",
+   "target": "決済サイト",
+   "title": "DigiCertやBarnes & Nobleのサイトでカード情報窃取スクリプト",
+   "what": "両社が利用する第三者スクリプトが改ざんされ、DigiCertの決済ページでカード情報が盗まれた。",
+   "who": "該当ページでカード決済をした利用者と、外部JSを読み込むECサイト運営者。",
+   "action": "外部スクリプトの棚卸しとCSP・SRIの導入を行い、該当期間の決済者はカード会社へ確認する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "サプライチェーン"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "NHK ONE",
+   "target": "国内サービス",
+   "title": "NHK ONEのアカウント管理に不正アクセス、1,937件で勝手にPW再設定",
+   "what": "海外IPからのアクセスが急増し、本人操作なしにパスワードが再設定されるなどして個人情報が漏えいした。",
+   "who": "NHK ONEのアカウント保有者（被害は確認済みの1,937件）。",
+   "action": "通知を受けた利用者はパスワード変更を行い、同じパスワードの使い回しを見直す。",
+   "cves": [],
+   "tags": [
+    "国内",
+    "情報漏洩"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194595"
+    },
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "MongoDB OpsMgr",
+   "target": "運用管理",
+   "title": "MongoDB Ops Managerに認証不要で管理者PWを再設定できる欠陥",
+   "what": "ユーザー自己登録が有効な環境で、未認証者が最上位権限のGlobal Ownerを含むアカウントのパスワードを設定できる。",
+   "who": "自己登録が有効（既定）のMongoDB Ops Manager利用環境。",
+   "action": "修正版へ更新し、更新まで自己登録を無効化する。",
+   "cves": [
+    "CVE-2026-155101"
+   ],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "Grafana",
+   "target": "監視基盤",
+   "title": "Grafanaの重大欠陥、閲覧権限だけで任意コード実行の恐れ",
+   "what": "SQL Expressions機能の欠陥により、閲覧者権限のユーザーが任意コードを実行できる可能性があり、修正版が公開された。",
+   "who": "SQL Expressionsを有効にしているGrafana環境。",
+   "action": "修正版へ更新し、更新まで該当機能を無効化する。",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "iPhone攻撃",
+   "target": "iPhone",
+   "title": "iPhone向けDarkSword/Corunaがニュースサイト経由で拡散",
+   "what": "中東・南米・アフリカなど9つのニュースサイトが改ざんされ、閲覧だけでiPhoneのパスワードやウォレット情報を盗む攻撃ツールが配信された。",
+   "who": "未更新のiPhone利用者。",
+   "action": "iOSを最新へ更新し、重要人物はロックダウンモードを検討する。",
+   "cves": [],
+   "tags": [
+    "悪用確認済み"
+   ],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    },
+    {
+     "name": "piyolog",
+     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "incident",
+   "keyword": "Casio/Yotpo",
+   "target": "EC顧客情報",
+   "title": "カシオ、委託先Yotpoの侵害で顧客135万件が流出",
+   "what": "レビュー基盤を提供するYotpoの侵害により、カシオの顧客約135万件の情報が漏えいした。",
+   "who": "カシオ製品の購入者・会員、Yotpoを使う他社サイト。",
+   "action": "フィッシングメールに注意し、自社で委託先を使う場合は影響を確認する。",
+   "cves": [],
+   "tags": [
+    "情報漏洩",
+    "サプライチェーン"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    }
+   ]
+  },
+  {
+   "level": "notable",
+   "kind": "vulnerability",
+   "keyword": "EC-CUBE 3系",
+   "target": "ECサイト",
+   "title": "EC-CUBE 3系に認証回避の脆弱性",
+   "what": "国産ECパッケージEC-CUBE 3系に、代替パスで認証を回避できる脆弱性が公表された。",
+   "who": "EC-CUBE 3系を運用するサイト（サポート終了系列の可能性あり）。",
+   "action": "JVNの案内を確認し、対策版への更新または4系への移行を検討する。",
+   "cves": [],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "JVN",
+     "url": "https://jvn.jp/jp/JVN03446866/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Ivanti侵害",
+   "target": "M365",
+   "title": "Ivanti経由の侵害、攻撃者が独自シークレットで再侵入",
+   "what": "Microsoftによると、攻撃者は盗んだ認証情報で作成した別アプリ用シークレットでも署名しており、認証情報を換えるだけでは不十分。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": true,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Sompo",
+   "target": "保険",
+   "title": "損保ジャパン委託先の漏えい、続報",
+   "what": "2757万件規模の委託先経由漏えいについて海外メディアも報道。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Yazio",
+   "target": "アプリ",
+   "title": "Yazioで2650万人分流出の続報",
+   "what": "ヘルスケアアプリYazioの流出規模が詳細に報じられた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Nestlé",
+   "target": "食品",
+   "title": "Nestléで約100万件のメール流出",
+   "what": "Nestléで約100万件のメールアドレスが流出した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Redis",
+   "target": "DB製品",
+   "title": "Redis、盗まれた認証情報で侵害されたと確認",
+   "what": "Redisは、盗まれた認証情報を使った不正アクセスで侵害が起きたと認めた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "USPS",
+   "target": "米郵政",
+   "title": "USPSがサイバー攻撃を確認",
+   "what": "攻撃グループ「The Cabal」がデータ窃取を主張し、USPSが攻撃を認めた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "W3C",
+   "target": "標準化団体",
+   "title": "W3C、HTML Validator経由の侵害で全PWリセット",
+   "what": "公開HTML Validatorの欠陥から侵入され、パスワードハッシュが盗まれたため全アカウントのPWがリセットされた。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Voya",
+   "target": "金融",
+   "title": "米Voya Financialで数千人分の情報流出",
+   "what": "Voya Financialがアドバイザー情報などの漏えいを公表した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "GROWI",
+   "target": "社内Wiki",
+   "title": "GROWIに情報漏えいの脆弱性",
+   "what": "国産Wiki「GROWI」に情報漏えいの脆弱性がJVNで公表された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "JVN",
+     "url": "https://jvn.jp/jp/JVN29322985/"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "日立 複製管理",
+   "target": "ストレージ",
+   "title": "日立製ストレージ複製管理ソフトにクリティカル脆弱性",
+   "what": "日立製のストレージ複製管理ソフトに複数のクリティカルな脆弱性が公表された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [
+    "国内"
+   ],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194619"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "NVIDIA推論",
+   "target": "AI基盤",
+   "title": "NVIDIAのAI推論フレームワークに深刻な脆弱性",
+   "what": "AI推論処理用フレームワークに深刻な脆弱性が公表された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Security NEXT",
+     "url": "https://www.security-next.com/194613"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "vulnerability",
+   "keyword": "DNSSEC",
+   "target": "DNS",
+   "title": "DNSSECの欠陥で主要リゾルバが偽応答を受理",
+   "what": "主要なDNSリゾルバが偽造応答を検証通過させてしまう欠陥が報告された。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "Demon Cookies",
+   "target": "M365",
+   "title": "フィッシングキットDemon Cookies、MFAを回避しM365乗っ取り",
+   "what": "新たなキットがMFAを回避してMicrosoft 365アカウントを乗っ取る。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    }
+   ]
+  },
+  {
+   "level": "other",
+   "kind": "incident",
+   "keyword": "ShinyHunters",
+   "target": "犯罪組織",
+   "title": "ShinyHuntersの起訴状が公開",
+   "what": "米当局が60社超への侵入に関する起訴状を公開した。",
+   "who": "",
+   "action": "",
+   "cves": [],
+   "tags": [],
+   "is_update": false,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    }
+   ]
+  }
+ ],
+ "source_status": [
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "name": "NVD",
+   "ok": true,
+   "count": 42
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 18
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "count": 23
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "name": "ITmedia",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "AWS Health",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Cloudflare Status",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "GitHub Status",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "EPSS",
+   "ok": true,
+   "count": 29
+  }
+ ],
+ "stats": {
+  "items": 137,
+  "clusters": 119
+ }
+}
