@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "PaperCutがAI生成の多段攻撃でゼロデイ悪用を警告し、Trellix HXの悪用も拡大。国内ではKFC Japan最大1,745万人、サントリー、アイリスプラザなど漏えいが続く。全情報源は正常取得。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "PaperCut",
+      "target": "印刷管理",
+      "title": "PaperCut NG/MFに複数のゼロデイ、AI生成の多段攻撃で悪用中",
+      "what": "PaperCutが、インターネットに公開されたNG/MFサーバで未修正の複数脆弱性が、AIで作られた多段階の攻撃で悪用されていると警告した。",
+      "who": "インターネットからアクセスできるPaperCut NG/MFサーバを運用する企業・学校など。",
+      "action": "公開範囲を絞り、ベンダー情報に従って緩和策を適用。侵害の痕跡（不審なジョブ・管理者操作）を確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Trellix HX",
+      "target": "セキュリティ機器",
+      "title": "Trellix HXの重大欠陥3件が悪用中、CVSS 10.0のコマンド実行も",
+      "what": "Trellix HXアプライアンスの認証回避など重大な脆弱性3件が実際に悪用されており、欧州の公的機関が警告した。",
+      "who": "Trellix HXを運用している組織。",
+      "action": "ベンダーの修正を適用し、管理画面を外部公開していないか確認、侵害有無を調査する。",
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "KFC Japan",
+      "target": "国内飲食",
+      "title": "ケンタッキー日本、外部分析サービス経由で最大1,745万人分が流出の恐れ",
+      "what": "KFC Japanが利用する外部クラウド型データ分析サービスが侵害され、アプリ利用者の個人情報が漏えいした可能性がある。",
+      "who": "KFCアプリの利用者（最大約1,745万人）。",
+      "action": "不審なメールやSMSに注意し、公式発表に従ってパスワード変更などを行う。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Quantum CatDV",
+      "target": "メディア管理",
+      "title": "CatDV ServerのゼロデイをCISAが悪用確認と注意喚起",
+      "what": "Quantum CatDVの2件の脆弱性がKEVに追加され、管理者アカウントを作られる攻撃が確認された。国内でもSecurity NEXTが報じた。",
+      "who": "CatDV Serverを運用する映像・制作関連組織。",
+      "action": "修正版へ更新し、不審な管理者アカウントがないか確認する。",
+      "cves": [
+        "CVE-2026-156441",
+        "CVE-2026-156442"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194644"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ScyllaDB",
+      "target": "DBクラウド",
+      "title": "ScyllaDB Cloudが侵害、顧客データとソースコードが流出",
+      "what": "ゼロデイを悪用され、開発・CI/CD・本番環境に侵入された。盗まれた認証情報で再侵入されたとも報じられている。",
+      "who": "ScyllaDB Cloudの顧客。",
+      "action": "認証情報・APIキーのローテーションを行い、ベンダーの案内を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "サントリー",
+      "target": "国内飲料",
+      "title": "サントリーでシステム侵害、個人情報が流出し出荷にも一時影響",
+      "what": "サントリーのシステムが侵害され、個人情報が流出、出荷にも一時影響が出た。",
+      "who": "サントリーの顧客・取引先。",
+      "action": "不審な連絡に注意し、公式発表を確認する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194656"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Windows SMB",
+      "target": "Windows",
+      "title": "Windows 11/ServerのSMB署名に未修正の欠陥、MSが緩和策を案内",
+      "what": "AES-GMAC署名のSMB通信を中間者が改ざんでき、共有ファイルの読み書きが可能になる未修正の欠陥をMicrosoftが警告した。",
+      "who": "Windows 11およびWindows Serverのファイル共有環境。",
+      "action": "Microsoftの緩和策を適用し、修正パッチの公開を待つ。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "アイリスプラザ",
+      "target": "国内EC",
+      "title": "アイリスオーヤマ通販の侵害、原因はレビュー投稿機能の脆弱性",
+      "what": "調査の結果、レビュー投稿機能の脆弱性を突かれ不正ファイルが設置されたと判明した。",
+      "who": "アイリスプラザの利用者。",
+      "action": "同種のアップロード機能を持つ自社サイトの検証と、公式案内の確認。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194687"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "学研HD",
+      "target": "国内教育",
+      "title": "グループ共通IDサービスに不正アクセス - 学研HD",
+      "what": "グループ共通IDサービスに不正アクセス - 学研HDと報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194699"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "majica",
+      "target": "国内小売",
+      "title": "ドンキ親会社の電子マネーmajica関連サーバに不正アクセス",
+      "what": "ドンキ親会社の電子マネーmajica関連サーバに不正アクセスと報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194602"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ユナイテッドアローズ",
+      "target": "国内小売",
+      "title": "ユナイテッドアローズで複数システムが侵害、個人情報流出",
+      "what": "ユナイテッドアローズで複数システムが侵害、個人情報流出と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194600"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ファンケル",
+      "target": "国内EC",
+      "title": "ファンケルの通販サイトで個人情報が流出",
+      "what": "ファンケルの通販サイトで個人情報が流出と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194539"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "シヤチハタ",
+      "target": "国内EC",
+      "title": "シヤチハタの通販サイトで個人情報流出の可能性",
+      "what": "シヤチハタの通販サイトで個人情報流出の可能性と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194651"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "シンガポール医療",
+      "target": "医療",
+      "title": "シンガポールの医療データ侵害、110万人に影響",
+      "what": "シンガポールの医療データ侵害、110万人に影響と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "itch.io",
+      "target": "ゲーム",
+      "title": "ゲーム販売itch.ioで初期ユーザーのデータ流出",
+      "what": "ゲーム販売itch.ioで初期ユーザーのデータ流出と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ダウンロード改ざん",
+      "target": "ゲーム/DL",
+      "title": "AIを使う攻撃者がゲーム・ソフト配布サイト5件を改ざんしマルウェア配布",
+      "what": "AIを使う攻撃者がゲーム・ソフト配布サイト5件を改ざんしマルウェア配布と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Adobe AEM",
+      "target": "Adobe",
+      "title": "AdobeがAEMなど4製品に更新、深刻な脆弱性を修正",
+      "what": "AdobeがAEMなど4製品に更新、深刻な脆弱性を修正と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194660"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "macOS/Safari",
+      "target": "Apple",
+      "title": "macOSとSafariに脆弱性修正のアップデート",
+      "what": "macOSとSafariに脆弱性修正のアップデートと報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194605"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "IBM認証基盤",
+      "target": "IBM",
+      "title": "IBMの認証基盤に脆弱性、64件がクリティカル相当",
+      "what": "IBMの認証基盤に脆弱性、64件がクリティカル相当と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194667"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "AI攻撃急増",
+      "target": "動向",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告、対応依頼は12月に3000%増",
+      "what": "Cloudflare、AIサイバー攻撃の急増を報告、対応依頼は12月に3000%増と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "豪の年末停止",
+      "target": "政府",
+      "title": "豪州の機関が年末年始にオンライン窓口を停止、攻撃対策",
+      "what": "豪州の機関が年末年始にオンライン窓口を停止、攻撃対策と報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 25
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 20
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 29
+    }
+  ],
+  "stats": {
+    "items": 107,
+    "clusters": 98
+  }
+}

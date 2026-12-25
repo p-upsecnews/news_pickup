@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-25",
+  "headline": "PaperCutがAI生成の多段攻撃でゼロデイ悪用を警告し、Trellix HXの悪用も拡大。国内ではKFC Japan最大1,745万人、サントリー、アイリスプラザなど漏えいが続く。全情報源は正常取得。",
+  "critical": 2,
+  "notable": 6,
+  "other": 13
+ },
+ {
   "date": "2026-12-24",
   "headline": "Movable TypeはRCEもKEV入りし、ServiceNowのゼロデイ悪用もベンダーが正式警告。Trellix HXやQuantum CatDVの悪用、決済スクリプト改ざん、NHK ONE不正アクセスも注目。",
   "critical": 2,
