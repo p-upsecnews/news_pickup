@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "Movable Typeの脆弱性で実際の攻撃が確認され、JPCERT/CCも注意喚起を更新した。マイナポータルの約30万人分の漏えいの可能性やDebianのAnacronバックドアなども注目。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Movable Type",
+      "target": "CMS",
+      "title": "Movable Typeの脆弱性3件で実際の攻撃を確認、JPCERT/CCが注意喚起を更新",
+      "what": "CMSのMovable Typeの脆弱性でOSコマンド実行や情報取得が可能となり、攻撃での悪用が確認された。JPCERT/CCも注意喚起を更新した。",
+      "who": "Movable Typeでサイトを運用している企業・自治体（国内利用が多い）。",
+      "action": "公式の修正版へ更新し、更新できない場合は管理画面へのアクセスを制限して不審なファイルやアカウントがないか確認する。",
+      "cves": [
+        "CVE-2026-139968",
+        "CVE-2026-144980",
+        "CVE-2026-150519",
+        "CVE-2026-154040"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み",
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "JPCERT/CC",
+          "url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+        },
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN87281170/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Anacron",
+      "target": "Linux",
+      "title": "DebianのAnacronパッケージに1年前からバックドア、Googleが発見",
+      "what": "Debian系で配布されたAnacronパッケージに、権限の低いユーザーがroot権限を得られるバックドアが約1年前から混入していたとGoogleが報告した。",
+      "who": "Debian、Ubuntu、Kali Linuxなど該当パッケージを導入しているLinux環境。",
+      "action": "各ディストリビューションの修正パッケージに更新し、該当バージョンが入っていないか確認する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "マイナポータル",
+      "target": "国内行政",
+      "title": "マイナポータルの電子申請システムに不正アクセス、約30万人分が漏えいの可能性",
+      "what": "デジタル庁が、電子申請システムへの不正アクセスで申請中断時のデータなど約30万人分が漏えいした可能性を発表した。一部にマイナンバーや口座番号を含む。",
+      "who": "電子申請を利用した約30万人。サービスは停止中で、2027年1月の復旧を目指す。",
+      "action": "利用者は公式の案内を確認し、不審な連絡やなりすましに注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩",
+        "サービス停止"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Quantum CatDV",
+      "target": "映像管理",
+      "title": "CISAがQuantum CatDVのゼロデイ2件の修正を緊急指示、管理者アカウント作成に悪用",
+      "what": "メディア資産管理のCatDVの脆弱性が悪用され、管理者アカウントの作成やファイル書き込みが行われている。CISAがKEVに追加して対応を求めた。",
+      "who": "CatDV Serverを運用している放送・映像制作関連の組織。",
+      "action": "修正版へ更新し、管理者アカウントの不審な追加がないか確認する。",
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194644"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Adminer",
+      "target": "DB管理",
+      "title": "Adminerに認証不要RCE、公式Dockerイメージは脆弱な版のまま",
+      "what": "DB管理ツールAdminerの重大な認証不要RCEが修正されたが、公式Dockerイメージには脆弱な版が残っていると報じられた。",
+      "who": "AdminerをDockerなどで公開している環境。",
+      "action": "修正版へ更新し、公式イメージを使う場合は版を確認する。管理画面は外部公開しない。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "MongoDB OpsMgr",
+      "target": "DB管理",
+      "title": "MongoDB Ops Managerに管理者パスワードを再設定される重大な脆弱性",
+      "what": "MongoDBが、Ops Managerで管理者パスワードの再設定が可能になる重大な脆弱性を公表した。",
+      "who": "MongoDB Ops Managerを自社運用している組織。",
+      "action": "修正版へ更新し、管理画面へのアクセスを制限する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Adoptium鍵漏洩",
+      "target": "開発基盤",
+      "title": "Eclipse Adoptiumの漏洩した署名鍵で、Temurin 17の配布リンクが改変",
+      "what": "Adoptiumのボットアカウントが漏洩した鍵で署名し、Temurin 17のLinux版ダウンロードURLを外部ホストへ向けた。",
+      "who": "Temurin 17のLinux版を取得した開発者・CI環境。",
+      "action": "該当期間に取得したバイナリのハッシュを公式値と照合し、疑わしければ入れ替える。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Coinbase",
+      "target": "暗号資産",
+      "title": "Coinbaseの入金処理のバグが悪用され、同社資金が窃取された",
+      "what": "攻撃者が入金処理のバグを突き、Coinbase自身の資金を盗んだ。同社は少額としている。",
+      "who": "主にCoinbaseで、顧客資産への影響は示されていない。",
+      "action": "利用者の対応は不要。自社で入金・残高処理を持つ場合は同種の不整合を点検する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Gakken ID",
+      "target": "教育",
+      "title": "学研HDの共通会員ID「Gakken ID」に不正アクセス、個人情報が流出",
+      "what": "学研グループの共通会員IDサービスが不正アクセスを受け、個人情報が流出した。",
+      "who": "Gakken IDの利用者。",
+      "action": "利用者は公式の案内を確認し、同じパスワードを使い回していれば変更する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194699"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ドスパラ",
+      "target": "国内EC",
+      "title": "ドスパラ運営のサードウェーブがサイバー攻撃を受け、顧客情報流出の可能性",
+      "what": "PC専門店「ドスパラ」を運営するサードウェーブが、攻撃により一部顧客情報が外部に流出した可能性を公表した。",
+      "who": "ドスパラの顧客。",
+      "action": "利用者は公式の発表を確認し、不審なメールや電話に注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194653"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Dell更新管理",
+      "target": "PC管理",
+      "title": "Dellのシステム更新管理ツールに深刻な脆弱性、修正版を提供",
+      "what": "Dellの更新管理ツールの深刻な脆弱性が修正された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194709"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "BLINDINGCAN",
+      "target": "国家攻撃",
+      "title": "Lazarusが書き換えたBLINDINGCANでChrome/Edgeのパスワードを窃取",
+      "what": "北朝鮮系Lazarusが新世代のバックドアでブラウザ保存のパスワードを狙っている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "カードスキマー",
+      "target": "決済ページ",
+      "title": "300以上の決済ページにカード情報窃取コードが設置",
+      "what": "納税・社会保障関連を含む300超の決済ページに窃取用ローダーが仕込まれた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "WordPress走査",
+      "target": "WordPress",
+      "title": "大学のFWを悪用しWordPress 35万サイトを走査する攻撃",
+      "what": "インドネシアの大学のFWを踏み台に、35万超のWordPressサイトが走査された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "NHG Health",
+      "target": "医療",
+      "title": "シンガポールの医療機関NHG Healthで約110万人分が漏えい",
+      "what": "当局はAIツールが攻撃に使われた可能性に言及している。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "競輪基幹",
+      "target": "国内公営",
+      "title": "競輪の基幹システムで侵害、開催や決済に影響",
+      "what": "開催や決済に影響が出ており、情報流出のおそれもある。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194711"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "B.LEAGUE",
+      "target": "国内スポーツ",
+      "title": "業務システムから取引先の個人情報が流出",
+      "what": "B.LEAGUEの業務システムから取引先の個人情報が流出した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194719"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "ココス",
+      "target": "国内外食",
+      "title": "テイクアウトサイトの一時保管ファイルから情報流出か",
+      "what": "ココスのテイクアウトサイトで一時保管ファイルから情報が流出した可能性がある。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194597"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "JPKIアプリ",
+      "target": "Android",
+      "title": "Android版「JPKI利用者ソフト」に入力制限不十分の脆弱性",
+      "what": "地方公共団体情報システム機構のアプリに脆弱性があり、JVNが公表した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN42431444/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "楽天証券",
+      "target": "金融",
+      "title": "楽天証券の441万件漏えい、テスト環境の本番データが原因との解説",
+      "what": "ステージング環境に本番データを置き、外部から見つけられた経緯が解説された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "AI攻撃の実態",
+      "target": "AI",
+      "title": "Microsoftが攻撃者のAIエージェント運用の実態を公開",
+      "what": "露出した会話記録の分析で、AI攻撃のコストの低さなどが示された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 15
+    }
+  ],
+  "stats": {
+    "items": 65,
+    "clusters": 61
+  }
+}

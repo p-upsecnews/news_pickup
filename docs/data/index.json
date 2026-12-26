@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-26",
+  "headline": "Movable Typeの脆弱性で実際の攻撃が確認され、JPCERT/CCも注意喚起を更新した。マイナポータルの約30万人分の漏えいの可能性やDebianのAnacronバックドアなども注目。",
+  "critical": 1,
+  "notable": 9,
+  "other": 11
+ },
+ {
   "date": "2026-12-25",
   "headline": "PaperCutがAI生成の多段攻撃でゼロデイ悪用を警告し、Trellix HXの悪用も拡大。国内ではKFC Japan最大1,745万人、サントリー、アイリスプラザなど漏えいが続く。全情報源は正常取得。",
   "critical": 2,
