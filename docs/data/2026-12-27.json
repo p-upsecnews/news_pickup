@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "今日は緊急対応が必要な新規事案はなく、🔴は0件。ベネッセの全デジタルサービス停止、Coinbaseの約8,000万ドル流出、AI攻撃ツールARTEXの拡散に注目。全情報源から取得できた。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Benesse",
+      "target": "教育",
+      "title": "ベネッセが会員サイトへの不正アクセスを検知、個人向け・学校向けの全デジタルサービスを停止",
+      "what": "会員サイトで不正なアクセスが検知され、個人向けと学校向けの全デジタルサービスが停止された。",
+      "who": "ベネッセのサービスを使う家庭・学校の利用者と、学校関係の担当者。",
+      "action": "公式発表を確認し、案内に従ってパスワード変更や不審な連絡への警戒を行う。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "サービス停止",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ARTEX",
+      "target": "AI攻撃",
+      "title": "AI攻撃ツール「ARTEX」が医療機関への攻撃に使われ、GitHub上の複製・派生版も拡散",
+      "what": "AIペンテストツールARTEXによる攻撃でOrlando Healthに障害が出たと報じられ、非公開化後も複製版が残っている。",
+      "who": "医療機関など攻撃対象全般。複製版にはバックドア入りDockerイメージを参照するものがある。",
+      "action": "出所不明のARTEX複製・派生版を使わない。AI型攻撃を想定した検知と対応手順を見直す。",
+      "cves": [
+        "CVE-2026-151911",
+        "CVE-2026-152984"
+      ],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Coinbase",
+      "target": "暗号資産",
+      "title": "Coinbaseの入金処理の不具合が悪用され、約8,000万ドル相当が流出",
+      "what": "クリスマスに入金処理の脆弱性が悪用され、同社の資金が約8,000万ドル分引き出されたと同社が認めた。",
+      "who": "主にCoinbase自身の資金が被害で、顧客資産への影響は現時点で示されていない。",
+      "action": "取引所を利用する場合は公式の続報を確認する。同種の入金・残高処理の不整合を自社サービスで点検する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Supré",
+      "target": "EC・決済",
+      "title": "豪アパレルSupréで決済ページのWebRTCスキマーにより3.2万人超のカード情報が流出の恐れ",
+      "what": "ECサイトに仕込まれたスキマーでカード情報が盗まれた可能性があると公表された。",
+      "who": "Supréの顧客約3.2万人以上。同種のスキマーはECサイト運営者全般に脅威となる。",
+      "action": "決済ページのスクリプト改ざん監視を行い、CSPの設定を見直す。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Nexi",
+      "target": "決済",
+      "title": "イタリア決済大手Nexiで不正アクセス、約4.2万件の取引のカード情報が流出",
+      "what": "不正アクセスにより約4.2万件の決済取引のカード情報が取得され、一部はCVVを含む。",
+      "who": "Nexi経由で決済したカード保有者と加盟店。",
+      "action": "カード会社の通知を確認し、不審な利用明細に注意する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ドスパラ",
+      "target": "国内EC",
+      "title": "ドスパラ運営のサードウェーブがサイバー攻撃を受け、顧客情報が流出した可能性",
+      "what": "同社がサイバー攻撃を受け、一部顧客情報が外部へ流出した可能性が公表された。",
+      "who": "ドスパラの顧客。",
+      "action": "公式発表を確認し、同じパスワードを使う他サービスも変更する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194653"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "競輪基幹",
+      "target": "公営競技",
+      "title": "競輪の車両情報システムが侵害され、開催や決済に影響",
+      "what": "基幹システムの一部サーバがサイバー攻撃を受け、開催や決済処理に影響し、個人情報流出のおそれもある。",
+      "who": "競輪の関係者・投票者。",
+      "action": "公式発表で開催・払戻の状況を確認する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194711"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "マイナポータル",
+      "target": "行政",
+      "title": "マイナポータル電子申請の約30万人分漏えい疑い、復旧は2027年1月の見込み",
+      "what": "電子申請システムへの不正アクセスで約30万人分が漏えいした可能性があり、停止中のサービスは2027年1月の復旧を目指す。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Adminer",
+      "target": "DB管理",
+      "title": "Adminerの認証不要RCEが修正、公式Dockerイメージは脆弱版のまま",
+      "what": "Adminerの深刻な認証不要RCEが修正されたが、公式Dockerイメージに脆弱版が残っていると報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Dell更新管理",
+      "target": "PC管理",
+      "title": "Dellのシステム更新管理ツールに深刻な脆弱性、修正版を提供",
+      "what": "Dellの更新管理ツールに深刻な脆弱性が見つかり、修正版が公開された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194709"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "iOS AirDrop",
+      "target": "iPhone",
+      "title": "iOSの証明書処理の欠陥で近くの攻撃者がAirDrop経由でPDFを開かせられる",
+      "what": "AirDropの証明書の不備により、近くの攻撃者が持ち主になりすましてファイルを開かせられる可能性がある。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "wolfSSL",
+      "target": "TLSライブラリ",
+      "title": "wolfSSLにクライアント証明書検証の回避3件、CVE未付与で修正済み",
+      "what": "wolfSSLでクライアント証明書の検証を回避できる問題が3件見つかり、修正済み。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "BLINDINGCAN",
+      "target": "北朝鮮",
+      "title": "LazarusがBLINDINGCAN新版でChrome/Edgeのパスワードを窃取",
+      "what": "Lazarusが書き換えたバックドアに、ブラウザ保存パスワードの復号ツールが付属していた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Kimsuky",
+      "target": "国内標的攻撃",
+      "title": "北朝鮮系Kimsukyとみられる攻撃が日本の国会関係者・記者を標的",
+      "what": "外交に関わる国会関係者や記者を狙う攻撃が相次いでいると報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "WordPress走査",
+      "target": "WordPress",
+      "title": "大学のFWを悪用しWordPress 35万サイトを走査する攻撃",
+      "what": "攻撃者がインドネシアの大学のファイアウォールを踏み台にして大規模走査を行った。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "楽天証券",
+      "target": "証券",
+      "title": "楽天証券441万件漏えい、テスト環境の本番データが原因との解説",
+      "what": "テスト環境に本番データがあり、3つの侵入経路があったとの専門家解説。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "AI攻撃の実態",
+      "target": "AI",
+      "title": "Microsoftが攻撃者のAIエージェント運用の実態を公開",
+      "what": "露出した会話記録の分析から、攻撃者のAI運用の実態が公開された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "JPKIアプリ",
+      "target": "Android",
+      "title": "Android版「JPKI利用者ソフト」に入力制限不十分の脆弱性",
+      "what": "地方公共団体情報システム機構提供のAndroidアプリに脆弱性が公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN42431444/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 13
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "stats": {
+    "items": 49,
+    "clusters": 47
+  }
+}
