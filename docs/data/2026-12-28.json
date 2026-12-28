@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "今日は緊急対応が必要な新規事案はなく、🔴は0件。Tera Termの脆弱性（JVN）と英Vodafoneの情報漏洩が新規で、ベネッセ停止やCoinbase流出は昨日からの継続。全情報源から取得できた。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Tera Term",
+      "target": "SSHクライアント",
+      "title": "Tera TermとTTSSH2・TProxyプラグインに複数の脆弱性（JVN）",
+      "what": "Windowsで広く使われる端末ソフトTera Termと同梱プラグインに複数の脆弱性が公表された。",
+      "who": "Tera Termを利用する開発者・運用担当者（社内端末や踏み台を含む）。",
+      "action": "JVNの案内を確認し、修正版のTera Termに更新する。",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN95360045/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Vodafone UK",
+      "target": "通信",
+      "title": "英Vodafoneで情報漏洩、英国の顧客2.5万人未満の銀行口座情報などが流出の恐れ",
+      "what": "英Vodafoneが不正アクセスによる漏洩を認め、顧客の個人情報や口座情報、カード番号の一部が含まれる可能性がある。",
+      "who": "英国の顧客2.5万人未満。",
+      "action": "英国に顧客・拠点がある場合は、不審な請求やフィッシングへの注意を周知する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Rogers",
+      "target": "通信",
+      "title": "カナダ通信大手Rogersで社内システムへの侵入により顧客情報漏洩",
+      "what": "内部システムへの不正アクセスで、インターネット・TV契約者の情報が漏れたと同社が通知した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "majica",
+      "target": "小売",
+      "title": "majicaのポイント不正付与で、警視庁が男女を詐欺容疑などで逮捕",
+      "what": "抽選企画システムへの不正な指令で付与されたポイントを使い買い物をしたとして逮捕された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/005831"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 13
+    }
+  ],
+  "stats": {
+    "items": 44,
+    "clusters": 42
+  }
+}
