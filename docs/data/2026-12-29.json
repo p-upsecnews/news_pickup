@@ -1,0 +1,623 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "🔴は3件。SonicWall SMA1000とMovable Typeが悪用確認済み（KEV）、HaloPSAはログイン不要の攻撃コード公開でホスト版が停止した。全情報源から取得できた。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "SonicWall SMA",
+      "target": "VPN機器",
+      "title": "SonicWall SMA1000に認証回避の脆弱性、CISAが悪用確認済みと発表",
+      "what": "SonicWall SMA1000の認証を回避できる脆弱性（CVSS 9.8）がCISAのKEVに追加され、悪用が確認された。",
+      "who": "SMA1000シリーズのリモートアクセス機器を運用している組織。",
+      "action": "ベンダーの修正版・緩和策を確認して適用し、管理画面の公開範囲とログの不審なアクセスを点検する。",
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "HaloPSA",
+      "target": "ITSM/PSA",
+      "title": "HaloPSAにログイン不要の攻撃コード公開、ゼロデイ攻撃を受けホスト版を停止",
+      "what": "HaloPSAのログイン不要の脆弱性の攻撃コードが公開され、攻撃も確認されたため、提供元がホスト版を停止しオンプレ版利用者にもオフライン化を促した。",
+      "who": "HaloPSAを利用する企業（特にセルフホスト運用の組織）。",
+      "action": "セルフホスト環境は提供元の案内に従い公開を止め、修正版が出たら適用し、侵害の痕跡を確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み",
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Movable Type",
+      "target": "CMS",
+      "title": "Movable Typeのコードインジェクション脆弱性がKEVに追加、悪用を確認",
+      "what": "Six Apart Movable Typeのコードインジェクションの脆弱性（CVSS 9.3）がCISAのKEVに追加された。先日報じられた脆弱性で悪用が確認された。",
+      "who": "Movable Typeでサイトを運用している組織（国内の採用例が多い）。",
+      "action": "最新版へ更新し、更新できない場合は管理画面のアクセス制限を行う。改ざんの有無も確認する。",
+      "cves": [
+        "CVE-2026-139968"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み",
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "PaperCut",
+      "target": "印刷管理",
+      "title": "PaperCut NG/MFのゼロデイがAI支援の攻撃で悪用",
+      "what": "PaperCut NG/MFの複数のゼロデイ脆弱性が、AIを活用した攻撃で悪用されていると報じられた。",
+      "who": "PaperCut NG/MFを使う企業・教育機関。",
+      "action": "最新の修正版への更新状況を確認し、管理画面を外部公開していないか点検する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Rocket端末エミュレータ",
+      "target": "端末ソフト",
+      "title": "Rocket Terminal Emulatorの認証欠如がKEVに追加",
+      "what": "Rocket Softwareの端末エミュレータの認証欠如の脆弱性（CVSS 6.9）がCISAのKEVに追加された。",
+      "who": "Rocket Terminal Emulatorを使うメインフレーム等の利用組織。",
+      "action": "修正版・緩和策を確認して適用する。",
+      "cves": [
+        "CVE-2026-155261"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "LiteLLM",
+      "target": "AI基盤",
+      "title": "React2Shell攻撃者がLiteLLMのマスターキーを窃取",
+      "what": "React2Shellの脆弱性を突いた攻撃者がLiteLLMのマスターキーを盗み、巨額の予算枠を持つ仮想キーを作成したと報じられた。",
+      "who": "LiteLLMをReact系の環境で公開運用している組織。",
+      "action": "マスターキーとAPIキーを再発行し、React関連の更新と利用ログの点検を行う。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Mistral AI",
+      "target": "AI基盤",
+      "title": "Mistral AIのVibeサンドボックスが侵害され、認証情報の更新を要請",
+      "what": "Mistral AIのVibeサンドボックスが侵入を受け、顧客コードや秘密情報が影響を受けた可能性があり、認証情報のローテーションが呼びかけられた。",
+      "who": "Mistral AI Vibeの利用者。",
+      "action": "サンドボックスに置いたAPIキー等の秘密情報を再発行し、不審な利用を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "outage",
+      "keyword": "Blackboard",
+      "target": "教育SaaS",
+      "title": "Blackboardが侵害を確認、世界規模の学習基盤障害の原因に",
+      "what": "学習管理システムBlackboardで世界的な障害が発生し、原因がセキュリティ侵害だったと確認された。",
+      "who": "Blackboardを使う学校・教育機関と学習者。",
+      "action": "提供元の発表を確認し、必要に応じてパスワード変更と代替の連絡手段を用意する。",
+      "cves": [],
+      "tags": [
+        "サービス停止",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "マイナポータル",
+      "target": "国内行政",
+      "title": "マイナポータルの侵害で一部オンラインサービスを停止",
+      "what": "マイナポータルで侵害が発覚し、日本政府が一部のオンラインサービスを停止したと報じられた。",
+      "who": "マイナポータルを利用する国民・関連サービスの利用者。",
+      "action": "公式発表を確認し、不審な通知やフィッシングメールに注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "サービス停止",
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Vim",
+      "target": "エディタ",
+      "title": "Vimでテキストを開くだけでコマンド実行される脆弱性",
+      "what": "Vimのモードライン検査を回避し、ファイルを開くだけでコマンドが実行され得る脆弱性（CVSS 8.5）が報じられた。",
+      "who": "Vimで外部から入手したテキストを開く開発者・管理者。",
+      "action": "修正版へ更新し、それまで不審なファイルをVimで開かない。",
+      "cves": [
+        "CVE-2026-160591"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194785"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "AdalFlow",
+      "target": "PyPI",
+      "title": "PyPIのAdalFlowに9つのバックドア版、アンインストール後も残るスティーラー",
+      "what": "PyPI上のAdalFlowの9つのリリースにバックドアが仕込まれ、削除後も残る情報窃取型マルウェアが含まれていたと報じられた。",
+      "who": "AdalFlowを導入したPython環境・CI。",
+      "action": "該当バージョンの導入有無を確認し、あれば環境を作り直して認証情報を再発行する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "イオンネットスーパー",
+      "target": "国内小売",
+      "title": "イオンのネットスーパーがサイバー攻撃でサービス一時停止",
+      "what": "イオンのネットスーパーがサイバー攻撃を受け、サービスを一時停止した。",
+      "who": "ネットスーパーの利用者。",
+      "action": "公式発表を確認し、再開後は不審な請求・連絡に注意する。",
+      "cves": [],
+      "tags": [
+        "国内",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194806"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "ActiveMQ",
+      "target": "メッセージ基盤",
+      "title": "Apache ActiveMQに認証不要RCE、WebSocket有効時",
+      "what": "Apache ActiveMQに認証不要RCE、WebSocket有効時。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Cacti",
+      "target": "監視ツール",
+      "title": "Cactiで一部のNginx構成においてログインなしで管理者作成が可能",
+      "what": "Cactiで一部のNginx構成においてログインなしで管理者作成が可能。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Rogers",
+      "target": "通信",
+      "title": "カナダのRogersが今年2件目の情報漏洩を公表",
+      "what": "カナダのRogersが今年2件目の情報漏洩を公表。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Vodafone UK",
+      "target": "通信",
+      "title": "英Vodafoneで顧客の銀行情報が漏洩",
+      "what": "英Vodafoneで顧客の銀行情報が漏洩。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "メニコン",
+      "target": "国内医療用品",
+      "title": "メニコンのコンタクトレンズ関連システムで侵害",
+      "what": "メニコンのコンタクトレンズ関連システムで侵害。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194463"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "包装資材通販",
+      "target": "国内EC",
+      "title": "包装資材の通販サイトで個人情報流出の可能性",
+      "what": "包装資材の通販サイトで個人情報流出の可能性。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194466"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "三井不動産リアルティ",
+      "target": "国内不動産",
+      "title": "不動産査定システムから顧客情報が流出",
+      "what": "不動産査定システムから顧客情報が流出。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194344"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Tera Term",
+      "target": "Windowsソフト",
+      "title": "Tera Termとプラグインに複数の脆弱性",
+      "what": "Tera Termとプラグインに複数の脆弱性。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/jp/JVN95360045/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "GROWI",
+      "target": "社内Wiki",
+      "title": "GROWIに権限チェック欠如の脆弱性",
+      "what": "GROWIに権限チェック欠如の脆弱性。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "国内"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "JVN",
+          "url": "https://jvn.jp/vu/JVNVU91629745/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Springer Nature",
+      "target": "出版",
+      "title": "学術出版大手Springer Natureがサイバー攻撃を受ける",
+      "what": "学術出版大手Springer Natureがサイバー攻撃を受ける。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Exchange基本認証",
+      "target": "メール",
+      "title": "Exchange Onlineの基本認証が1月に既定で無効化",
+      "what": "Exchange Onlineの基本認証が1月に既定で無効化。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "Cloudflare経路",
+      "target": "CDN",
+      "title": "Cloudflareでネットワーク経路リーク",
+      "what": "Cloudflareでネットワーク経路リーク。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 6
+    }
+  ],
+  "stats": {
+    "items": 54,
+    "clusters": 51
+  }
+}
