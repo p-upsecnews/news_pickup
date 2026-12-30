@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "HaloPSAのゼロデイ悪用が続き、Ansible GalaxyやPyPIのAdalFlowなど開発基盤の侵害も相次いだ。CitrixのクラウドMDM侵害では認証情報の再発行が必要。全情報源の取得は成功。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "HaloPSA",
+      "target": "IT管理SaaS",
+      "title": "HaloPSAに認証不要RCE「Halo2Shell」、自社ホスト版で悪用中、ホスト版は全面停止",
+      "what": "HaloPSAの認証不要で任意コードを実行できる攻撃手法がPoC付きで公開され、すぐに悪用が始まった。提供元はホスト版を一時停止した。",
+      "who": "HaloPSAをオンプレミス等で自社運用しているIT事業者。",
+      "action": "自社運用版は修正適用までネットワークから切り離し、侵害の痕跡を確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み",
+        "PoC公開"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "incident",
+      "keyword": "Ansible Galaxy",
+      "target": "開発基盤",
+      "title": "Red HatのAnsible Galaxyが侵害され停止、収集物に認証トークン狙いのコードが混入",
+      "what": "Ansibleの公開レジストリがゼロデイで侵害され、ログに露出したトークンの流出や、GitHubトークンを狙うコードの混入が報告された。",
+      "who": "Ansible Galaxyのコレクションを利用・公開している開発者と運用チーム。",
+      "action": "最近取得したコレクションを確認し、GitHubトークンやAPIトークンを失効・再発行する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン",
+        "情報漏洩",
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "UI-TARS",
+      "target": "AIエージェント",
+      "title": "ByteDanceのAIエージェントUI-TARSにCVSS 10の欠陥、悪用が進行し3つのnpmパッケージは未修正",
+      "what": "オープンソースのAIエージェントUI-TARSの重大なRCE脆弱性が攻撃で悪用されており、3つのnpmパッケージは修正が出ていない。",
+      "who": "UI-TARS関連のnpmパッケージを使う開発者・利用者。",
+      "action": "該当パッケージを外部公開しない・利用を止めるなどして隔離し、修正版の公開を確認する。",
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "incident",
+      "keyword": "Citrix CEM",
+      "target": "クラウドMDM",
+      "title": "Citrix Endpoint Managementのクラウドが侵害、顧客データが流出",
+      "what": "Apache Axisの既知の欠陥を突かれ、Citrixのクラウド型端末管理サービスから顧客データが盗まれた。",
+      "who": "Citrix Endpoint Managementのクラウド版の利用企業。",
+      "action": "Citrixの案内に従い認証情報をローテーションし、不審なログインを確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Gemini 4流出",
+      "target": "AIモデル",
+      "title": "GoogleのGemini 4モデル2種のコードが盗まれたと公表",
+      "what": "従業員の認証情報に関わる欠陥から、テスト環境に侵入され、Gemini 4の2モデルのコードが持ち出された。重みの有無は不明。",
+      "who": "Googleと同モデルの利用企業。",
+      "action": "利用企業側の対応は現時点で不要だが、続報を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "AdalFlow",
+      "target": "Python環境",
+      "title": "PyPIのAdalFlowに悪意ある9版、アンインストール後も残る情報窃取型",
+      "what": "攻撃者が2時間でAdalFlowの悪意あるバージョン9つをPyPIに公開し、認証情報を盗むマルウェアを仕込んだ。",
+      "who": "AdalFlowをインストール・更新したPython環境。",
+      "action": "該当バージョンの導入有無を確認し、あれば環境を作り直して認証情報を再発行する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "GLPI",
+      "target": "IT資産管理",
+      "title": "GLPIの古い脆弱性CVE-2020-15175がKEVに追加、悪用を確認",
+      "what": "資産管理システムGLPIの、認証なしでファイルにアクセスできる脆弱性が悪用されているとして、CISAのKEVに追加された。",
+      "who": "古いバージョンのGLPIを運用している組織。",
+      "action": "GLPIを最新版に更新し、外部公開の有無を確認する。",
+      "cves": [
+        "CVE-2020-15175"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Livewire",
+      "target": "PHPフレームワーク",
+      "title": "Laravel Livewireに認証不要でPHPを実行される重大な欠陥、修正版公開",
+      "what": "Laravel向けフレームワークLivewireで、認証なしの攻撃者がPHPコードを実行できる重大な欠陥が修正された。",
+      "who": "Livewireを使うLaravelアプリケーション。",
+      "action": "修正版のLivewireに更新する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "QEMU",
+      "target": "仮想化基盤",
+      "title": "QEMUにVM脱出の欠陥、VPS事業者が再起動では不十分と警告",
+      "what": "QEMUのVM脱出につながる欠陥により、VPS事業者が電源の入れ直しを実施し、再起動だけでは不十分と注意している。",
+      "who": "QEMUで仮想マシンを提供するホスティング事業者とその利用者。",
+      "action": "事業者の案内に従い、パッチ適用済みの環境に移行・再起動する。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "mailcow SOGo",
+      "target": "メールサーバ",
+      "title": "mailcowがSOGoの欠陥を狙う攻撃に警告、サーバ全メールボックスが露出し得る",
+      "what": "メールサーバ製品mailcowが、同梱のSOGoの欠陥を突く攻撃を確認したと警告した。",
+      "who": "mailcowを運用している組織。",
+      "action": "mailcowを最新版に更新し、不審なアクセスを確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Phoenix Contact",
+      "target": "製造業",
+      "title": "産業機器大手Phoenix Contactがサイバー攻撃を受けた",
+      "what": "産業オートメーション大手Phoenix Contactが攻撃を受けたと報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "マイナポータル",
+      "target": "国内行政",
+      "title": "マイナポータルの侵害を受け、一部オンラインサービスを停止",
+      "what": "日本政府がマイナポータルの侵害を受け、一部のオンラインサービスを一時停止したと報じられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Lantern VPN",
+      "target": "VPN",
+      "title": "Lantern VPNの署名鍵が流出、直接配布APKが依然同じ鍵",
+      "what": "Lantern VPNの侵害でAndroidとLinuxの署名鍵が流出し、直接配布のAPKに同じ鍵が使われている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "BunkerBuster",
+      "target": "Linuxカーネル",
+      "title": "Linuxカーネルの欠陥でIPv6ファイアウォールの規則を回避可能",
+      "what": "新たに見つかったLinuxカーネルの欠陥により、IPv6のファイアウォール規則で遮断したサービスに到達できる。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Claude Desktop",
+      "target": "PCアプリ",
+      "title": "Claude Desktopの端末情報収集モジュールをAnthropicが削除",
+      "what": "利用者の反発を受け、Claude Desktopの端末フィンガープリント機構を削除したと公表された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Wyoming州",
+      "target": "行政",
+      "title": "米ワイオミング州がサイバー攻撃の多発で非常事態を宣言",
+      "what": "州内への攻撃が相次ぎ、非常事態が宣言された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 25
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 13
+    }
+  ],
+  "stats": {
+    "items": 94,
+    "clusters": 81
+  }
+}

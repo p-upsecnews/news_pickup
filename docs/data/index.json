@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-30",
+  "headline": "HaloPSAのゼロデイ悪用が続き、Ansible GalaxyやPyPIのAdalFlowなど開発基盤の侵害も相次いだ。CitrixのクラウドMDM侵害では認証情報の再発行が必要。全情報源の取得は成功。",
+  "critical": 4,
+  "notable": 6,
+  "other": 6
+ },
+ {
   "date": "2026-12-29",
   "headline": "🔴は3件。SonicWall SMA1000とMovable Typeが悪用確認済み（KEV）、HaloPSAはログイン不要の攻撃コード公開でホスト版が停止した。全情報源から取得できた。",
   "critical": 3,
