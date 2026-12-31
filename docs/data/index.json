@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-31",
+  "headline": "Citrix NetScalerの大規模悪用とPaperCutの連鎖攻撃（KEV追加）が緊急。Trellix HXやvCenterもKEV入りし、Linuxではglibcの権限昇格が話題。全情報源の取得は成功。",
+  "critical": 2,
+  "notable": 9,
+  "other": 8
+ },
+ {
   "date": "2026-12-30",
   "headline": "HaloPSAのゼロデイ悪用が続き、Ansible GalaxyやPyPIのAdalFlowなど開発基盤の侵害も相次いだ。CitrixのクラウドMDM侵害では認証情報の再発行が必要。全情報源の取得は成功。",
   "critical": 4,

@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:05:00+09:00",
+  "window_hours": 48,
+  "headline": "Citrix NetScalerの大規模悪用とPaperCutの連鎖攻撃（KEV追加）が緊急。Trellix HXやvCenterもKEV入りし、Linuxではglibcの権限昇格が話題。全情報源の取得は成功。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "NetScaler",
+      "target": "ADC/VPN機器",
+      "title": "Citrix NetScalerの認証バイパスを悪用した大規模攻撃、数千台が標的に",
+      "what": "パッチ済みのNetScalerの認証バイパス脆弱性を狙った大規模攻撃が確認され、短時間で多数の不正セッションが奪われた。",
+      "who": "未更新のNetScaler ADC/Gatewayを運用している組織。",
+      "action": "修正版へ更新し、既存セッションの無効化と不審なログイン履歴の確認を行う。",
+      "cves": [
+        "CVE-2026-19490"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+      ]
+    },
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "PaperCut",
+      "target": "印刷管理",
+      "title": "PaperCut NG/MFの7件の欠陥が悪用、連鎖でRCEも。KEVにも追加",
+      "what": "印刷管理ソフトPaperCutの複数の欠陥がゼロデイ攻撃で悪用され、組み合わせると遠隔コード実行に至る。緊急パッチが出た。",
+      "who": "PaperCut NG/MFを使う企業・学校などの印刷サーバ。",
+      "action": "緊急パッチを適用し、管理画面を外部に公開していないか確認する。",
+      "cves": [
+        "CVE-2026-160619",
+        "CVE-2026-94182",
+        "CVE-2026-160616",
+        "CVE-2026-160618"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "Trellix HX",
+      "target": "EDR管理画面",
+      "title": "Trellix HX Consoleの認証回避・SSRFがKEVに追加",
+      "what": "Trellix HX Consoleの認証不要の脆弱性3件が悪用確認され、CISAのKEVに掲載された。",
+      "who": "Trellix HX Consoleを運用する組織。",
+      "action": "修正版を適用し、管理コンソールへのネットワーク到達性を制限する。",
+      "cves": [
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-13403"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "vCenter",
+      "target": "仮想基盤",
+      "title": "VMware vCenterのコマンドインジェクションが悪用、KEV追加",
+      "what": "vCenterのメール送信処理にコマンドインジェクションがあり、管理者権限を持つ攻撃者による悪用が確認された。",
+      "who": "Broadcom VMware vCenterを運用する組織。",
+      "action": "ベンダーの修正版に更新し、管理アカウントと管理画面の接続元を見直す。",
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "GLPI/W3C",
+      "target": "資産管理",
+      "title": "GLPIなど悪用確認4件がKEV入り、W3Cの侵害にも関連",
+      "what": "GLPI、CAREL boss、Nu.ValidatorなどがKEVに追加され、W3Cの侵害にこれらの欠陥が使われたと報じられた。",
+      "who": "GLPIおよびプラグイン、Nu.Validatorを使う環境。",
+      "action": "GLPIとプラグインを更新し、外部公開しているValidatorがないか確認する。",
+      "cves": [
+        "CVE-2020-15175",
+        "CVE-2026-161211",
+        "CVE-2026-52728"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194827"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Oscar Health",
+      "target": "医療保険",
+      "title": "米Oscar Healthで3件の漏洩、計810万人に影響",
+      "what": "米医療保険会社Oscar Healthで3件の侵害が起き、連絡先や社会保障番号、保険情報が盗まれた。",
+      "who": "同社の加入者約810万人。",
+      "action": "国内の取引への直接影響は限定的。関連するフィッシングへの注意喚起にとどめる。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Apache財団",
+      "target": "OSS基盤",
+      "title": "Apache Software Foundationが侵害、バックアップと認証情報が露出",
+      "what": "公開デモ環境経由で内部システムやバックアップに侵入され、保存されていた認証情報が影響を受けた。",
+      "who": "Apacheプロジェクトの関係者・利用者。",
+      "action": "財団の告知に従い、関連する認証情報やトークンを再発行する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩",
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "glibc",
+      "target": "Linux",
+      "title": "26年前から存在するglibcの権限昇格、多数のディストリでroot奪取",
+      "what": "glibcにローカル権限昇格の欠陥があり、既定構成の主要ディストリビューションでroot権限を得られる。",
+      "who": "glibcを使う多くのLinuxサーバ・端末。",
+      "action": "ディストリビューションの修正パッケージを適用する。",
+      "cves": [],
+      "tags": [
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "BunkerBuster",
+      "target": "Linuxカーネル",
+      "title": "Linuxカーネルの欠陥「BunkerBuster」、IPv6ファイアウォールを迂回",
+      "what": "IPv6の通信がホスト側ファイアウォールの遮断を回避し、SSHなどの内部サービスに到達できる。",
+      "who": "IPv6を有効にしたLinuxサーバ。",
+      "action": "カーネルを更新し、境界側でもIPv6の遮断を設定する。",
+      "cves": [
+        "CVE-2026-157642"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "UniFi OS",
+      "target": "ルータ",
+      "title": "UniFi OSの認証バイパスなど10件を修正、Ubiquiti",
+      "what": "UniFiのルータ・ゲートウェイ・ファイアウォールで、深刻な認証バイパスを含む10件の欠陥が修正された。",
+      "who": "UniFi OS搭載機器の利用者。",
+      "action": "最新ファームウェアへ更新する。",
+      "cves": [
+        "CVE-2026-162355"
+      ],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "米州政府",
+      "target": "行政",
+      "title": "ワイオミング州が非常事態宣言、12月に米4州がサイバー攻撃で",
+      "what": "複数のサイバー攻撃で州の行政サービスが停止し、個人情報も露出した。AI支援の攻撃も疑われている。",
+      "who": "米国の州政府と住民。",
+      "action": "自組織への直接の対応は不要。行政向けサービスを扱う場合は動向を把握する。",
+      "cves": [],
+      "tags": [
+        "サービス停止",
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "ezTaxReturn",
+      "target": "税務",
+      "title": "米ezTaxReturnで260万人分の情報漏洩",
+      "what": "税務申告サービスで260万人分の個人情報が漏洩した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "CAREL boss",
+      "target": "空調監視",
+      "title": "CAREL boss監視システムの脆弱な認証がKEVに追加",
+      "what": "空調監視機器の弱い認証情報の欠陥が悪用確認され、KEVに掲載された。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2026-149358"
+      ],
+      "tags": [
+        "KEV"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Citrix CEM",
+      "target": "クラウドMDM",
+      "title": "Citrix Endpoint Management、続報で認証情報の再発行を要請",
+      "what": "侵害の続報で、顧客に認証情報の再発行が呼びかけられた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Lantern VPN",
+      "target": "VPN",
+      "title": "Lantern VPNの侵害でAndroid/Linux署名鍵が露出",
+      "what": "侵害でAndroid・Linux向けの署名鍵が露出し、直接配布のAPKが影響を受ける。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "iPhoneマルウェア",
+      "target": "スマホ",
+      "title": "ロゴ画像にC2を隠すマルウェア、iPhone数千台が感染",
+      "what": "ブランドロゴ画像にC2アドレスを隠すマルウェアにiPhone数千台が感染した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "RPG Stealer",
+      "target": "macOS",
+      "title": "Chrome更新を装うmacOS向け情報窃取マルウェア",
+      "what": "Chromeの更新を装い、パスワードやセッションを盗むmacOS向けマルウェアが確認された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Coinbase",
+      "target": "暗号資産",
+      "title": "Coinbase、クリスマスの攻撃で顧客資産に影響なしと説明",
+      "what": "12/25の攻撃について、顧客資産に影響はなかったと同社が説明した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "パスキー調査",
+      "target": "認証",
+      "title": "パスキー対応103サイト、安全基準を全て満たすのはゼロ",
+      "what": "独大学の調査で、パスキー対応103サイトのうち安全基準を全て満たすものはなかった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 21
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 23
+    }
+  ],
+  "stats": {
+    "items": 80,
+    "clusters": 67
+  }
+}
