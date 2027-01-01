@@ -1,0 +1,299 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "本日は🔴緊急なし。ZeroTier・Zoho・Vail Resortsなど大型の侵害・漏洩の公表と、GitHub Actionsの緊急修正に注意。KEV掲載済みのPaperCut・vCenter・Citrix等は昨日の項目を参照（進展なし）。",
+  "items": [
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "ZeroTier",
+      "target": "VPN基盤",
+      "title": "ZeroTierが侵害を公表、未知の脆弱性が原因の疑い。ネットワーク再作成を要請",
+      "what": "旧Central基盤で12月18〜22日に不正アクセスがあり、ゼロデイ脆弱性の悪用が疑われている。",
+      "who": "ZeroTierの旧Centralで管理しているネットワークの利用者。",
+      "action": "公式案内に従い、該当ネットワークを再作成し、関連する認証情報・設定を見直す。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Vail Resorts",
+      "target": "海外スキー場",
+      "title": "Vail Resortsの顧客情報約890万件が流出、恐喝グループがデータを公開",
+      "what": "恐喝グループInceptionが盗んだデータを公開し、約890万件のメールアドレス等が流出した。",
+      "who": "同社の利用客。なりすましメールや詐欺の標的になり得る。",
+      "action": "不審なメールに注意し、同社関連の認証情報を使い回している場合は変更する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Zoho",
+      "target": "SaaS",
+      "title": "Zoho、従業員2名のアカウント乗っ取りで顧客データが流出",
+      "what": "ソーシャルエンジニアリングで従業員アカウントが奪われ、顧客記録のシステムから情報が複製された。",
+      "who": "Zoho製品の利用組織。ログイン認証情報は含まれないとされる。",
+      "action": "同社の通知を確認し、Zohoを名乗る不審な連絡への警戒を周知する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "vulnerability",
+      "keyword": "GitHub Actions",
+      "target": "開発基盤",
+      "title": "GitHub、Actionsのワークフローを侵害され得る問題に緊急対処",
+      "what": "CI/CDワークフローが乗っ取られる可能性のある問題を把握し、GitHubが緊急修正した。一時的にActionsに影響が出た。",
+      "who": "GitHub Actionsを使う開発者・組織。",
+      "action": "GitHubの公表内容を確認し、ワークフローやシークレットに不審な動きがないか点検する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "other",
+      "keyword": "NSA暗号警告",
+      "target": "暗号",
+      "title": "NSAとCISA、AIによる発見を受け3種の暗号方式に早期対応を要請",
+      "what": "AIによる解析でECC・DSA・Diffie-Hellmanの弱点が確認されたとして、米当局が対応を促した。",
+      "who": "これらの暗号方式を使うシステム全般。",
+      "action": "利用箇所を棚卸しし、当局の指針に沿って移行計画を立てる。",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "Vim",
+      "target": "エディタ",
+      "title": "Vimに細工ファイルを開くだけでコマンド実行される欠陥",
+      "what": "細工したテキストファイルを開くとLinux・macOSでコマンドが実行される脆弱性が見つかった。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "偽ITサポート",
+      "target": "ソーシャル",
+      "title": "偽ITサポート犯、80分で44GBをクラウドへ持ち出し",
+      "what": "偽のITサポートを装う攻撃者が、短時間で大量のデータを外部クラウドに転送した事例が報告された。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Princess Cruises",
+      "target": "フィッシング",
+      "title": "Princess Cruises利用客に実予約情報を使ったフィッシング",
+      "what": "実際の予約データを使った巧妙なフィッシングメールが出回っている。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Anthropic攻撃",
+      "target": "AI企業",
+      "title": "Anthropicも攻撃を受けたが失敗、Google AI侵害と同様の手口",
+      "what": "GoogleのAI関連侵害と似たサイバー攻撃をAnthropicが受け、失敗したと公表した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "incident",
+      "keyword": "Wyoming州",
+      "target": "行政",
+      "title": "米ワイオミング州がサイバー緊急事態を宣言、12月で4州目",
+      "what": "AIを使った攻撃の増加を背景に、州のサイバー緊急事態宣言が相次いでいる。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 28
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 13
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 29
+    }
+  ],
+  "stats": {
+    "items": 80,
+    "clusters": 68
+  }
+}

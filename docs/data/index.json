@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-01",
+  "headline": "本日は🔴緊急なし。ZeroTier・Zoho・Vail Resortsなど大型の侵害・漏洩の公表と、GitHub Actionsの緊急修正に注意。KEV掲載済みのPaperCut・vCenter・Citrix等は昨日の項目を参照（進展なし）。",
+  "critical": 0,
+  "notable": 5,
+  "other": 5
+ },
+ {
   "date": "2026-12-31",
   "headline": "Citrix NetScalerの大規模悪用とPaperCutの連鎖攻撃（KEV追加）が緊急。Trellix HXやvCenterもKEV入りし、Linuxではglibcの権限昇格が話題。全情報源の取得は成功。",
   "critical": 2,
