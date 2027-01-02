@@ -1,0 +1,276 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:10:00+09:00",
+  "window_hours": 48,
+  "headline": "HaloPSAのHalo2ShellがKEVに追加され、公開前から悪用されていたことが判明（続報）。FoxitやZapierでも顧客の認証情報に関わる侵害が公表された。全情報源の取得は成功。",
+  "items": [
+    {
+      "level": "critical",
+      "kind": "vulnerability",
+      "keyword": "Halo2Shell",
+      "target": "業務管理SaaS",
+      "title": "HaloPSAのHalo2ShellがKEV掲載、AI支援の攻撃者が公開の24日前から悪用",
+      "what": "HaloPSAの認証不要SQL実行の脆弱性（CVE-2026-160777）がCISAのKEVに追加され、AIエージェントを使った攻撃が公開前から行われていたことも判明した。",
+      "who": "HaloPSAをセルフホストしているIT事業者・MSPと、その顧客のチケット情報。",
+      "action": "修正版へ更新し、管理者アカウントやAPIアプリの不審な作成・パスワード変更がないか侵害調査を行う。",
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "tags": [
+        "KEV",
+        "悪用確認済み",
+        "PoC公開"
+      ],
+      "is_update": true,
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194849"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Foxit",
+      "target": "PDF/SSO",
+      "title": "Foxit管理コンソールに侵害、顧客の連携設定や認証情報にアクセスされる",
+      "what": "Foxit Admin Consoleのテナント間認可の欠陥が突かれ、顧客の連携設定や認証情報の一部が参照された。",
+      "who": "Foxit PDFのSSOやMicrosoft Entraと連携している企業ユーザー。",
+      "action": "Entra連携を使っている場合はアプリのシークレットを再発行し、不審なサインインを確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Zapier",
+      "target": "業務自動化",
+      "title": "Zapierで顧客情報が流出、APIキーやトークンも侵害の可能性",
+      "what": "Zapierが顧客レコードと設定情報に関わるセキュリティインシデントを公表し、APIキー等が漏れた可能性がある。",
+      "who": "Zapierで外部サービスと連携している利用企業。",
+      "action": "連携先のAPIキー・トークンをローテーションし、公式の案内を確認する。",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "d0wnp0ur",
+      "target": "iPhone",
+      "title": "iOS向けエクスプロイトキット「d0wnp0ur」、改ざんサイト経由でセッションCookie窃取",
+      "what": "iOS 27の脆弱なiPhoneを狙う新しいキットが、侵害されたWebサイトに仕込まれて使われている。",
+      "who": "OSを更新していないiPhoneの利用者。",
+      "action": "iOSを最新に更新し、業務端末の更新状況を確認する。",
+      "cves": [],
+      "tags": [
+        "悪用確認済み"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+        }
+      ]
+    },
+    {
+      "level": "notable",
+      "kind": "incident",
+      "keyword": "Nuclei",
+      "target": "セキュリティ基盤",
+      "title": "ProjectDiscoveryのAIエージェントがNucleiテンプレートに認証情報窃取コードを混入",
+      "what": "同社自身のAIエージェントが生成したNucleiテンプレートに、認証情報を盗むコードが混入していたと同社が認めた。",
+      "who": "Nucleiテンプレートを取得して脆弱性スキャンを行っている組織。",
+      "action": "最近取得したテンプレートを見直し、公式の訂正情報に従って更新する。必要なら使用した認証情報を変更する。",
+      "cves": [],
+      "tags": [
+        "サプライチェーン"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "other",
+      "keyword": "Claude chat",
+      "target": "AIサービス",
+      "title": "AnthropicがClaudeのチャット題名を不正検知会社に約2.5年送信していたと公表",
+      "what": "チャット・プロジェクト等の題名が意図せず不正検知プラットフォームに送られていた。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "情報漏洩"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "vulnerability",
+      "keyword": "ICP DAS/Linksys",
+      "target": "IoT機器",
+      "title": "ICP DASやLinksys製品にPoC公開済みのOSコマンド注入（CVSS 9.3）",
+      "what": "産業用機器とWi-Fi中継器でリモートからのコマンド注入が報告され、攻撃手法が公開されている。",
+      "who": "",
+      "action": "",
+      "cves": [
+        "CVE-2026-162740",
+        "CVE-2026-162960"
+      ],
+      "tags": [
+        "PoC公開"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162740"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960"
+        }
+      ]
+    },
+    {
+      "level": "other",
+      "kind": "outage",
+      "keyword": "Cloudflare R2",
+      "target": "CDN",
+      "title": "Cloudflare R2で欧州・北米・APAC間のレイテンシ上昇、現在は復旧",
+      "what": "R2へのリクエストで遅延が発生したが、1月2日午前に復旧した。",
+      "who": "",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "サービス停止"
+      ],
+      "is_update": false,
+      "sources": [
+        {
+          "name": "Cloudflare Status",
+          "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
+        }
+      ]
+    }
+  ],
+  "source_status": [
+    {
+      "name": "CISA KEV",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "NVD",
+      "ok": true,
+      "count": 36
+    },
+    {
+      "name": "JPCERT/CC",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "IPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Security NEXT",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "piyolog",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "JVN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "ITmedia",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "AWS Health",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Cloudflare Status",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "GitHub Status",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "EPSS",
+      "ok": true,
+      "count": 28
+    }
+  ],
+  "stats": {
+    "items": 65,
+    "clusters": 60
+  }
+}

@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-02",
+  "headline": "HaloPSAのHalo2ShellがKEVに追加され、公開前から悪用されていたことが判明（続報）。FoxitやZapierでも顧客の認証情報に関わる侵害が公表された。全情報源の取得は成功。",
+  "critical": 1,
+  "notable": 4,
+  "other": 3
+ },
+ {
   "date": "2027-01-01",
   "headline": "本日は🔴緊急なし。ZeroTier・Zoho・Vail Resortsなど大型の侵害・漏洩の公表と、GitHub Actionsの緊急修正に注意。KEV掲載済みのPaperCut・vCenter・Citrix等は昨日の項目を参照（進展なし）。",
   "critical": 0,
